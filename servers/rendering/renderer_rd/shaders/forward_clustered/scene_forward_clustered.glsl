@@ -2644,6 +2644,7 @@ void fragment_shader(in SceneData scene_data) {
 #endif
 
 			blur_shadow(shadow);
+			shadow = float(dither_shadow(half(shadow), directional_lights.data[i].shadow_dither_width));
 
 #ifdef DEBUG_DRAW_PSSM_SPLITS
 			vec3 tint = vec3(1.0);

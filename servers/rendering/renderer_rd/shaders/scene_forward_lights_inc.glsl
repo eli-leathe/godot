@@ -15,6 +15,23 @@
 #define SPEC_CONSTANT_LOOP_ANNOTATION
 #endif
 
+// Turn filtered shadow visibility into a stable, screen-space stipple pattern.
+// This affects received lighting, not the opacity of the surface or shadow caster.
+half dither_shadow(half visibility, float width) {
+	if (width <= 0.0) {
+		return visibility;
+	}
+	const float bayer[16] = float[16](
+			0.0, 8.0, 2.0, 10.0,
+			12.0, 4.0, 14.0, 6.0,
+			3.0, 11.0, 1.0, 9.0,
+			15.0, 7.0, 13.0, 5.0);
+	width = max(width, 1.0);
+	ivec2 pixel = ivec2(mod(floor(gl_FragCoord.xy / width), 4.0));
+	float threshold = (bayer[pixel.y * 4 + pixel.x] + 0.5) / 16.0;
+	return half(step(threshold, float(visibility)));
+}
+
 half D_GGX(half NoH, half roughness, hvec3 n, hvec3 h) {
 	half a = NoH * roughness;
 #ifdef EXPLICIT_FP16
@@ -729,6 +746,7 @@ void light_process_omni(uint idx, vec3 vertex, hvec3 eye_vec, hvec3 normal, vec3
 	}
 
 	vec3 light_rel_vec_norm = light_rel_vec / light_length;
+	shadow = dither_shadow(shadow, omni_lights.data[idx].shadow_dither_width);
 	light_compute(normal, hvec3(light_rel_vec_norm), eye_vec, size, hvec3(color), false, omni_attenuation * shadow, f0, roughness, metallic, half(omni_lights.data[idx].specular_amount), albedo, alpha, screen_uv, energy_compensation,
 #ifdef LIGHT_BACKLIGHT_USED
 			backlight,
@@ -931,6 +949,7 @@ void light_process_spot(uint idx, vec3 vertex, hvec3 eye_vec, hvec3 normal, vec3
 		}
 	}
 
+	shadow = dither_shadow(shadow, spot_lights.data[idx].shadow_dither_width);
 	light_compute(normal, hvec3(light_rel_vec_norm), eye_vec, size, hvec3(color), false, spot_attenuation * shadow, f0, roughness, metallic, half(spot_lights.data[idx].specular_amount), albedo, alpha, screen_uv, energy_compensation,
 #ifdef LIGHT_BACKLIGHT_USED
 			backlight,
@@ -1122,6 +1141,7 @@ void light_process_area(uint idx, vec3 vertex, hvec3 eye_vec, hvec3 normal, vec3
 		}
 	}
 #endif
+	shadow = dither_shadow(shadow, area_lights.data[idx].shadow_dither_width);
 	light_attenuation_ltc = light_attenuation_ltc * shadow;
 	half light_attenuation = light_attenuation_raw * shadow;
 	hvec3 color = hvec3(area_lights.data[idx].color);

@@ -113,6 +113,10 @@
 		<member name="shadow_bias" type="float" setter="set_param" getter="get_param" default="0.1">
 			Used to adjust shadow appearance. Too small a value results in self-shadowing ("shadow acne"), while too large a value causes shadows to separate from casters ("peter-panning"). Adjust as needed.
 		</member>
+		<member name="shadow_dither_width" type="float" setter="set_param" getter="get_param" default="2.0">
+			Width of each screen-space Bayer dither cell in render pixels. Larger values produce coarser shadow patterns. Set to [code]0.0[/code] to disable shadow dithering. This does not change the shadow penumbra width; use [member shadow_blur] for that.
+			[b]Note:[/b] Only supported in the Forward+ and Mobile renderers.
+		</member>
 		<member name="shadow_blur" type="float" setter="set_param" getter="get_param" default="1.0">
 			Blurs the edges of the shadow. Can be used to hide pixel artifacts in low-resolution shadow maps. A high value can impact performance, make shadows appear grainy and can cause other unwanted artifacts. Try to keep as near default as possible.
 		</member>
@@ -198,7 +202,10 @@
 		<constant name="PARAM_INTENSITY" value="20" enum="Param">
 			Constant for accessing [member light_intensity_lumens] and [member light_intensity_lux]. Only used when [member ProjectSettings.rendering/lights_and_shadows/use_physical_light_units] is [code]true[/code].
 		</constant>
-		<constant name="PARAM_MAX" value="21" enum="Param">
+		<constant name="PARAM_SHADOW_DITHER_WIDTH" value="21" enum="Param">
+			Constant for accessing [member shadow_dither_width].
+		</constant>
+		<constant name="PARAM_MAX" value="22" enum="Param">
 			Represents the size of the [enum Param] enum.
 		</constant>
 		<constant name="BAKE_DISABLED" value="0" enum="BakeMode">
