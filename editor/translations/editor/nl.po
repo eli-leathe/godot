@@ -97,12 +97,14 @@
 # Hosted Weblate user 139216 <alialobidm@users.noreply.hosted.weblate.org>, 2026.
 # Fedde Boersma <feddeboersma123@gmail.com>, 2026.
 # Mou <moumekie@users.noreply.hosted.weblate.org>, 2026.
+# Flying Piano <flyingpiano@users.noreply.hosted.weblate.org>, 2026.
+# Hosted Weblate user 139216 <Alisuleman1100@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine editor interface\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-10-27 02:01+0000\n"
+"PO-Revision-Date: 2026-12-05 16:16+0000\n"
 "Last-Translator: Luka van der Plas "
 "<lukavdplas@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/godot-engine/godot/"
@@ -112,7 +114,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "OK"
 msgstr "Oké"
@@ -648,6 +650,9 @@ msgstr "KleurenKiezer: Verwijder Preset"
 msgid "Accessibility: Keyboard Drag and Drop"
 msgstr "Toegankelijkheid: Verslepen Met Toetsenbord"
 
+msgid "Toggle Fullscreen"
+msgstr "Volledig scherm aan-/uitzetten"
+
 msgid "Invalid input %d (not passed) in expression"
 msgstr "Ongeldige invoer %d (niet doorgegeven) in uitdrukking"
 
@@ -861,6 +866,9 @@ msgstr "Geen"
 msgid "Cyclic Mutable"
 msgstr "Cyclisch wijzigbaar"
 
+msgid "Cyclic Constant"
+msgstr "Cyclische Constante"
+
 msgid "Cyclic Length"
 msgstr "Cyclische length"
 
@@ -874,28 +882,17 @@ msgstr ""
 msgid "Blend"
 msgstr "Mengen"
 
-msgid "Open Editor"
-msgstr "Editor openen"
+msgid "Open"
+msgstr "Openen"
+
+msgid "Open in editor."
+msgstr "In editor openen."
 
 msgid "Index"
 msgstr "Index"
 
-msgid "Blend Point Index"
-msgstr "Blend Point Index"
-
-msgid ""
-"Index of the blend point.\n"
-"Values outside of the valid range will be clamped to the nearest index."
-msgstr ""
-"Index van het mengselpunt.\n"
-"Mogelijkheden buiten het geldige bereik worden geclampt naar de "
-"dichtstbijzijnde index."
-
 msgid "Position"
-msgstr "Positie"
-
-msgid "Blend Value"
-msgstr "Mengwaarde"
+msgstr "…Positie"
 
 msgid "Min"
 msgstr "Min"
@@ -951,11 +948,11 @@ msgstr "Raster X Stap"
 msgid "Grid Y Step"
 msgstr "Raster Y Stap"
 
-msgid "Blend X Value"
-msgstr "Meng X Waarde"
+msgid "Blend Point X Position"
+msgstr "X-positie Mengpunt"
 
-msgid "Blend Y Value"
-msgstr "Meng Y Waarde"
+msgid "Blend Point Y Position"
+msgstr "Y-positie Mengpunt"
 
 msgid "Max Y"
 msgstr "Max Y"
@@ -1491,11 +1488,11 @@ msgstr "Kan niet overgaan van \"Einde\"!"
 msgid "Transition from \"%s\" to \"%s\" already exists!"
 msgstr "Overgang van \"%s\" naar \"%s\" bestaat al!"
 
-msgid "Play/Travel to %s"
-msgstr "Play/Travel to lach"
+msgid "Play/Travel to %s."
+msgstr "Afspelen/Ga naar %s."
 
-msgid "Edit %s"
-msgstr "Bewerk %s"
+msgid "Open %s in editor."
+msgstr "Open %s in editor."
 
 msgid "Add Node and Transition"
 msgstr "Voeg Knoop en Overgang toe"
@@ -1738,6 +1735,18 @@ msgstr "Uit-handgreep:"
 msgctxt "Bezier Handle Mode"
 msgid "Free"
 msgstr "Open"
+
+msgctxt "Bezier Handle Mode"
+msgid "Linear"
+msgstr "Lineair"
+
+msgctxt "Bezier Handle Mode"
+msgid "Balanced"
+msgstr "Gebalanceerd"
+
+msgctxt "Bezier Handle Mode"
+msgid "Mirrored"
+msgstr "Gespiegeld"
 
 msgid "Handle mode: %s"
 msgstr "Hendel-modus: %s"
@@ -2046,26 +2055,21 @@ msgstr ""
 "tracks toe te voegen, schakel je \"Opslaan naar bestand\" en\n"
 "\"Aangepaste tracks behouden\" in."
 
-msgid ""
-"Some AnimationPlayerEditor's options are disabled since this is the dummy "
-"AnimationPlayer for preview.\n"
-"\n"
-"The dummy player is forced active, non-deterministic and doesn't have the "
-"root motion track. Furthermore, the original node is inactive temporary."
-msgstr ""
-"Sommige opties voor de AnimationPlayerEditor zijn uitgeschakeld omdat dit een "
-"dummy AnimationPlayer ter voorbeeld is.\n"
-"\n"
-"De dummy-speler wordt geforceerd actief gezet, is niet-deterministisch en "
-"heeft geen root-bewegings-spoor. Hiernaast is de oorspronkelijke knoop "
-"tijdelijk inactief."
-
 msgid "AnimationPlayer is inactive. The playback will not be processed."
 msgstr "AnimationPlayer is inactief. Het afspelen ervan wordt niet uitgevoerd."
 
 msgid "Select an AnimationPlayer node to create and edit animations."
 msgstr ""
 "Selecteer een AnimationPlayer-knoop om animaties aan te maken en te bewerken."
+
+msgid "Add AnimationPlayer"
+msgstr "AnimationPlayer Toevoegen"
+
+msgid "Add a new AnimationPlayer node to the scene."
+msgstr "Voeg een nieuwe AnimationPlayer-knoop toe aan de scène."
+
+msgid "Imported Animation"
+msgstr "Geïmporteerde Animatie"
 
 msgid "Warning: Editing imported animation"
 msgstr "Waarschuwing: Je bewerkt een geïmporteerde animatie"
@@ -2105,6 +2109,9 @@ msgstr ""
 
 msgid "Group tracks by node or display them as plain list."
 msgstr "Sporen groeperen op knoop of als een normale lijst tonen."
+
+msgid "Insert at current time."
+msgstr "Invoegen op huidige tijd."
 
 msgid "Apply snapping to timeline cursor."
 msgstr "Uitlijnen met tijdlijncursor toe aanzetten."
@@ -2385,6 +2392,9 @@ msgstr "%s bij "
 msgid "'%s':"
 msgstr "'%s':"
 
+msgid "input %d '%s'."
+msgstr "invoer %d '%s'."
+
 msgid "Error: "
 msgstr "Fout: "
 
@@ -2393,6 +2403,9 @@ msgstr "Root"
 
 msgid "AnimationTree"
 msgstr "Animatie­boom"
+
+msgid "Toggle AnimationTree Dock"
+msgstr "AnimationTree-paneel In-/Uitschakelen"
 
 msgid "Path:"
 msgstr "Pad:"
@@ -2418,8 +2431,23 @@ msgstr "Licentie"
 msgid "No changelog provided for this version."
 msgstr "Geen changelog beschikbaar voor deze versie."
 
+msgid "This release is only compatible with Godot versions between %s and %s."
+msgstr "Deze release is alleen compatibel met Godot-versies tussen %s en %s."
+
+msgid "This release is only compatible with Godot version %s and newer."
+msgstr "Deze release is alleen compatibel met Godot-versies %s en nieuwer."
+
+msgid "This release is only compatible with Godot version %s and older."
+msgstr "Deze release is alleen compatibel met Godot-versies %s en ouder."
+
+msgid "Using it may result in errors and crashes."
+msgstr "Gebruik ervan kan leiden tot fouten en crashes."
+
 msgid "Loading..."
 msgstr "Bezig met laden…"
+
+msgid "Tags:"
+msgstr "Labels:"
 
 msgid "Download"
 msgstr "Download"
@@ -2433,6 +2461,9 @@ msgstr "Installeer.."
 msgid "Version:"
 msgstr "Versie:"
 
+msgid "Download other versions."
+msgstr "Andere versies downloaden."
+
 msgid "Open the web browser to show the asset in the online store page."
 msgstr ""
 "Open de webbrowser om het item op de pagina van de online winkel te bekijken."
@@ -2445,6 +2476,9 @@ msgstr "Open de webbrowser om een pagina met de bronbestanden te bekijken."
 
 msgid "Description"
 msgstr "Beschrijving"
+
+msgid "Changelog"
+msgstr "Wijzigingslog"
 
 msgid "Toggle full view of preview images."
 msgstr "Volledige weergave van voorvertoningsbeelden aan-/uitzetten."
@@ -2512,6 +2546,9 @@ msgstr "SHA256-hash controle mislukt"
 msgid "Asset Download Error:"
 msgstr "Asset-downloadfout:"
 
+msgid "Ready to install."
+msgstr "Klaar om te installeren."
+
 msgid "Downloading (%s / %s)..."
 msgstr "Bezig met downloaden (%s / %s)…"
 
@@ -2551,6 +2588,9 @@ msgstr "Recensies (hoogste score eerst)"
 msgid "Reviews (Lowest Score First)"
 msgstr "Recensies (laagste score eerst)"
 
+msgid "Created (Newest First)"
+msgstr "Aanmaakdatum (Nieuwste Eerst)"
+
 msgid "Created (Oldest First)"
 msgstr "Aanmaak­datum (oudste eerst)"
 
@@ -2580,6 +2620,9 @@ msgstr ""
 msgid "Go Online"
 msgstr "Online gaan"
 
+msgid "Failed to verify repository."
+msgstr "Verifiëren van repository mislukt."
+
 msgid "All"
 msgstr "Alle"
 
@@ -2588,6 +2631,15 @@ msgstr "Repository heeft ongeldige gegevens geretourneerd."
 
 msgid "No results for \"%s\"."
 msgstr "Geen resultaten voor “%s”."
+
+msgid "No results compatible with %s %s."
+msgstr "Geen resultaten compatibel met %s %s."
+
+msgid "Unstable"
+msgstr "Instabiel"
+
+msgid "Asset Store"
+msgstr "Asset-winkel"
 
 msgid "Search templates. Use tags by including \"#tagname\"."
 msgstr "Zoek naar sjablonen. Gebruik tags door \"#tagnaam\" op te nemen."
@@ -2616,9 +2668,6 @@ msgstr "Licenties"
 
 msgid "Assets ZIP File"
 msgstr "Asset-zipbestand"
-
-msgid "Asset Store"
-msgstr "Asset-winkel"
 
 msgid "Error opening asset file for \"%s\" (not in ZIP format)."
 msgstr "Fout bij het openen van het asset-bestand \"%s\" (niet in ZIP-formaat)."
@@ -2671,6 +2720,9 @@ msgid ""
 msgstr ""
 "De map wijzigen waar de inhoud van de asset naar geïnstalleerd zal worden."
 
+msgid "No files conflict with your project."
+msgstr "Geen bestanden conflicteren met je project."
+
 msgid "Show contents of the asset and conflicting files."
 msgstr "Inhoud van de asset en conflicterende bestanden tonen."
 
@@ -2691,6 +2743,9 @@ msgstr "Asset instellen alvorens te installeren"
 
 msgid "Install"
 msgstr "Installeren"
+
+msgid "Dynamic"
+msgstr "Dynamisch"
 
 msgid "Audio Preview Play/Pause"
 msgstr "Audio voorbeeld Afspelen/Pauzeren"
@@ -2755,6 +2810,9 @@ msgstr "Volume"
 msgid "Channel %d, Left VU"
 msgstr "Kanaal %d, VU links"
 
+msgid "Channel %d, Right VU"
+msgstr "Kanaal %d, VU rechts"
+
 msgid "Effects"
 msgstr "Geluidseffecten"
 
@@ -2812,29 +2870,20 @@ msgstr "Audiopaneel aan-/uitzetten"
 msgid "Layout:"
 msgstr "Lay-out:"
 
+msgid "New Layout..."
+msgstr "Nieuwe Lay-out..."
+
+msgid "Load Default Layout"
+msgstr "Standaard Lay-out Laden"
+
+msgid "Save As..."
+msgstr "Opslaan als..."
+
 msgid "Add Bus"
 msgstr "Bus toevoegen"
 
 msgid "Add a new Audio Bus to this layout."
 msgstr "Nieuwe geluidsbus toevoegen aan deze lay-out."
-
-msgid "Load"
-msgstr "Laden"
-
-msgid "Load an existing Bus Layout."
-msgstr "Bestaande buslay-out laden."
-
-msgid "Save this Bus Layout to a file."
-msgstr "Buslay-out opslaan in een bestand."
-
-msgid "Load Default"
-msgstr "Standaardwaarden laden"
-
-msgid "Load the default Bus Layout."
-msgstr "De standaardbuslay-out laden."
-
-msgid "Create a new Bus Layout."
-msgstr "Een nieuwe buslay-out aanmaken."
 
 msgid "Audio Bus Layout"
 msgstr "Geluidsbuslay-out"
@@ -2844,6 +2893,9 @@ msgstr "Instappen"
 
 msgid "Step Over"
 msgstr "Overheen stappen"
+
+msgid "Step Out"
+msgstr "Uitstappen"
 
 msgid "Break"
 msgstr "Onderbreken"
@@ -2857,37 +2909,8 @@ msgstr "Debug met Externe Editor"
 msgid "Deploy with Remote Debug"
 msgstr "Uitrollen met debugging op afstand"
 
-msgid ""
-"When this option is enabled, using one-click deploy will make the executable "
-"attempt to connect to this computer's IP so the running project can be "
-"debugged.\n"
-"This option is intended to be used for remote debugging (typically with a "
-"mobile device).\n"
-"You don't need to enable it to use the GDScript debugger locally."
-msgstr ""
-"Als deze optie geactiveerd is, zal het programma met behulp van één-klik "
-"uitrol proberen een verbinding te maken met het IP-adres van deze computer.\n"
-"Deze optie is bedoeld om op afstand fouten op te sporen (gewoonlijk met een "
-"mobiel toestel).\n"
-"Je hebt dit niet nodig om het draaiende programma lokaal te inspecteren."
-
 msgid "Small Deploy with Network Filesystem"
 msgstr "Kleine uitrol met netwerkbestandssysteem"
-
-msgid ""
-"When this option is enabled, using one-click deploy for Android will only "
-"export an executable without the project data.\n"
-"The filesystem will be provided from the project by the editor over the "
-"network.\n"
-"On Android, deploying will use the USB cable for faster performance. This "
-"option speeds up testing for projects with large assets."
-msgstr ""
-"Wanneer deze optie is ingeschakeld, zal op Android een uitvoerbaar bestand "
-"zonder de project data geëxporteerd worden.\n"
-"Het bestandssysteem wordt beschikbaar gesteld aan het project door de editor "
-"over het netwerk.\n"
-"Op Android zal de USB verbinding gebruikt worden voor hogere prestaties. Deze "
-"optie versnelt het testen van spellen met veel data."
 
 msgid "Visible Collision Shapes"
 msgstr "Botsingsvormen tonen"
@@ -2899,8 +2922,44 @@ msgstr ""
 "Wanneer deze optie aan staat zullen botsingsdetectievormen en raycast knopen "
 "(voor 2D en 3D) zichtbaar zijn in het draaiend spel."
 
+msgid "Visible Paths"
+msgstr "Paden Zichtbaar"
+
+msgid ""
+"When this option is enabled, curve resources used by path nodes will be "
+"visible in the running project."
+msgstr ""
+"Als deze optie is ingeschakeld, zijn curvebronnen die door padknopen worden "
+"gebruikt, zichtbaar in het draaiende project."
+
 msgid "Visible Navigation"
 msgstr "Navigatie zichtbaar"
+
+msgid ""
+"When this option is enabled, navigation meshes, and polygons will be visible "
+"in the running project."
+msgstr ""
+"Als deze optie is ingeschakeld, zijn navigatiemeshes en -polygons zichtbaar "
+"in het draaiende project."
+
+msgid "Visible Avoidance"
+msgstr "Vermijding Zichtbaar"
+
+msgid ""
+"When this option is enabled, avoidance object shapes, radiuses, and "
+"velocities will be visible in the running project."
+msgstr ""
+"Als deze optie is ingeschakeld, zijn de vormen, stralen en snelheden van "
+"vermijdingsobjecten zichtbaar in het draaiende project."
+
+msgid ""
+"When this option is enabled, redraw requests of 2D objects will become "
+"visible (as a short flash) in the running project.\n"
+"This is useful to troubleshoot low processor mode."
+msgstr ""
+"Als deze optie is ingeschakeld, worden hertekenverzoeken van 2D objecten "
+"zichtbaar (als een korte flits) in het draaiende project.\n"
+"Dit is nuttig om problemen in lage processormodus te sporen."
 
 msgid "Synchronize Scene Changes"
 msgstr "Veranderingen in de scène synchroniseren"
@@ -3001,6 +3060,9 @@ msgid ""
 msgstr ""
 "Om de tak als scène op te slaan mag je maximaal een enkele knoop geselecteerd "
 "hebben, maar je hebt %d knopen geselecteerd."
+
+msgid "Expression to evaluate (Up/Down: Navigate history)"
+msgstr "Expressie om te evalueren (Omhoog/Omlaag: Door geschiedenis navigeren)"
 
 msgid "Expression to evaluate"
 msgstr "Expressie om te evalueren"
@@ -3441,6 +3503,14 @@ msgstr "Iconen"
 msgid "Styles"
 msgstr "Stijlen"
 
+msgid "Sounds"
+msgstr "Geluiden"
+
+msgid "This theme property may be changed or removed in future versions."
+msgstr ""
+"Deze thema-eigenschap kan in toekomstige versies worden gewijzigd of "
+"verwijderd."
+
 msgid "There is currently no description for this theme property."
 msgstr "Er is momenteel geen beschrijving voor deze thema-eigenschap."
 
@@ -3525,20 +3595,21 @@ msgstr "Bewerker"
 msgid "Click to copy."
 msgstr "Klik om te kopiëren."
 
-msgid "Toggle Files Panel"
-msgstr "Bestandspaneel aan-/uitzetten"
+msgid "Important:"
+msgstr "Belangrijk:"
 
-msgid "Scripts"
-msgstr "Scripts"
+msgid "Tip:"
+msgstr "Tip:"
+
+msgid "Click to open in browser."
+msgstr "Klik om in een browser te openen."
 
 msgid "No description available."
 msgstr "Geen beschrijving beschikbaar."
 
-msgid "Open"
-msgstr "Openen"
-
-msgid "Open in File Manager"
-msgstr "In bestandenverkenner openen"
+msgid "This annotation may be changed or removed in future versions."
+msgstr ""
+"Deze annotatie kan in toekomstige versies worden gewijzigd of verwijderd."
 
 msgid "This property can only be set in the Inspector."
 msgstr "Deze eigenschap kan alleen worden ingesteld in het infopaneel."
@@ -3594,6 +3665,21 @@ msgstr "Bestand"
 
 msgid "Path"
 msgstr "Pad"
+
+msgid "Directory"
+msgstr "Map"
+
+msgid "Invalid UID"
+msgstr "Ongeldig UID"
+
+msgid "This UID does not point to any valid Resource."
+msgstr "Dit UID verwijst niet naar een geldige Bron."
+
+msgid "Invalid path"
+msgstr "Ongeldig pad"
+
+msgid "This path does not exist."
+msgstr "Dit pad bestaat niet."
 
 msgid "Search"
 msgstr "Zoeken"
@@ -3856,6 +3942,9 @@ msgstr[1] "%d geselecteerde items naar \"%s\" verplaatsen?"
 msgid "Open Scene"
 msgstr "Scène openen"
 
+msgid "Play Scene"
+msgstr "Scène Afspelen"
+
 msgid "New Inherited Scene"
 msgstr "Nieuwe overgeërfde scène"
 
@@ -3876,21 +3965,6 @@ msgstr "Afhankelijkheden aanpassen..."
 
 msgid "Create New"
 msgstr "Aanmaken"
-
-msgid "Folder..."
-msgstr "Map…"
-
-msgid "Scene..."
-msgstr "Scène…"
-
-msgid "Script..."
-msgstr "Script…"
-
-msgid "Resource..."
-msgstr "Bron…"
-
-msgid "TextFile..."
-msgstr "Tekstbestand…"
 
 msgid "Expand Folder"
 msgstr "Map uitklappen"
@@ -3928,20 +4002,41 @@ msgstr "In terminal openen"
 msgid "Open Folder in Terminal"
 msgstr "Map in terminal openen"
 
+msgid "Download Folder as ZIP"
+msgstr "Map als ZIP Downloaden"
+
+msgid "Download File"
+msgstr "Bestand Downloaden"
+
 msgid "New Folder..."
 msgstr "Nieuwe map..."
+
+msgid "Folder..."
+msgstr "Map…"
 
 msgid "New Scene..."
 msgstr "Nieuwe scène..."
 
+msgid "Scene..."
+msgstr "Scène…"
+
 msgid "New Script..."
 msgstr "Nieuw script…"
+
+msgid "Script..."
+msgstr "Script…"
 
 msgid "New Resource..."
 msgstr "Nieuwe bron..."
 
+msgid "Resource..."
+msgstr "Bron…"
+
 msgid "New TextFile..."
 msgstr "Nieuw tekst­bestand…"
+
+msgid "TextFile..."
+msgstr "Tekstbestand…"
 
 msgid "Sort Files"
 msgstr "Bestanden sorteren"
@@ -3981,6 +4076,9 @@ msgstr "UID kopiëren"
 
 msgid "Open in External Program"
 msgstr "In extern programma openen"
+
+msgid "Download File(s)"
+msgstr "Bestand(en) Downloaden"
 
 msgid "Red"
 msgstr "Rood"
@@ -4024,11 +4122,14 @@ msgstr "Bestanden filteren"
 msgid "Directories"
 msgstr "Mappen"
 
-msgid "Display Mode"
-msgstr "Weergavemodus"
-
 msgid "Files"
 msgstr "Bestanden"
+
+msgid "Thumbnail Size"
+msgstr "Miniatuurgrootte"
+
+msgid "Display Mode"
+msgstr "Weergavemodus"
 
 msgid ""
 "Scanning Files,\n"
@@ -4187,6 +4288,9 @@ msgstr "Standaard"
 msgid "Set as Default for '%s'"
 msgstr "Als standaard voor '%s' instellen"
 
+msgid "Load Default"
+msgstr "Standaardwaarden laden"
+
 msgid "Clear Default for '%s'"
 msgstr "Standaard voor '%s' wissen"
 
@@ -4237,11 +4341,8 @@ msgstr ""
 "Selecteer een bronbestand in de bestandenverkenner of het infopaneel om de "
 "importinstellingen aan te passen."
 
-msgid ""
-"The following resources will be duplicated and embedded within this resource/"
-"object."
-msgstr ""
-"De volgende bronnen zullen worden gedupliceerd en geëmbed in deze bron/object."
+msgid "Resource \"%s\" was made unique."
+msgstr "Bron \"%s\" was al uniek gemaakt."
 
 msgid "This object has no resources to duplicate."
 msgstr "Dit object heeft geen bronnen om te dupliceren."
@@ -4254,6 +4355,10 @@ msgstr "Bron laden mislukt."
 
 msgid "(Current)"
 msgstr "(huidige)"
+
+msgid "Right-click to show history of edited objects."
+msgstr ""
+"Klik met de rechtermuisknop om geschiedenis van bewerkte objecten te tonen."
 
 msgid "Expand Non-Default"
 msgstr "Niet-Standaard Uitklappen"
@@ -4285,20 +4390,26 @@ msgstr "Infopaneel"
 msgid "Open Inspector Dock"
 msgstr "Infopaneel openen"
 
-msgid "Create a new resource in memory and edit it."
-msgstr "Maak een nieuwe bron in het geheugen en bewerk het."
-
-msgid "Load an existing resource from disk and edit it."
-msgstr "Laad een bestaande bron van de schijf en bewerk het."
-
 msgid "Save the currently edited resource."
 msgstr "De zojuist bewerkte bron opslaan."
 
-msgid "Save As..."
-msgstr "Opslaan als..."
-
 msgid "Extra resource options."
 msgstr "Extra broninstellingen."
+
+msgid "New Resource"
+msgstr "Nieuwe bron"
+
+msgid "Create a new resource in memory and edit it."
+msgstr "Maak een nieuwe bron in het geheugen en bewerk het."
+
+msgid "Load Resource..."
+msgstr "Bron laden..."
+
+msgid "Save Resource"
+msgstr "Bron opslaan"
+
+msgid "Save Resource As..."
+msgstr "Bron opslaan als..."
 
 msgid "Edit Resource from Clipboard"
 msgstr "Bron vanuit klembord bewerken"
@@ -4306,17 +4417,11 @@ msgstr "Bron vanuit klembord bewerken"
 msgid "Copy Resource"
 msgstr "Bron kopiëren"
 
-msgid "Make Resource Built-In"
-msgstr "Naar ingebouwde bron omzetten"
-
-msgid "History of recently edited objects."
-msgstr "Geschiedenis van recent bewerkte objecten."
-
-msgid "Open documentation for this object."
-msgstr "Documentatie over dit object openen."
-
 msgid "Open Documentation"
 msgstr "Documentatie openen"
+
+msgid "Make Resource Built-In"
+msgstr "Naar ingebouwde bron omzetten"
 
 msgid "Filter Properties"
 msgstr "Eigenschappen filteren"
@@ -4326,6 +4431,12 @@ msgstr "Beheer objecteigenschappen."
 
 msgid "Information"
 msgstr "Informatie"
+
+msgid ""
+"The following resources will be duplicated and embedded within this resource/"
+"object:"
+msgstr ""
+"De volgende bronnen zullen worden gedupliceerd en ingebed in deze bron/object:"
 
 msgid "No parent to instantiate a child at."
 msgstr "Geen ouder om kind onder te instantiëren."
@@ -4346,18 +4457,14 @@ msgstr ""
 "Kan scène '%s' niet instantiëren omdat de huidige scène in één van zijn nodes "
 "bestaat."
 
-msgid "Instantiate Scene"
-msgid_plural "Instantiate Scenes"
-msgstr[0] "Scène instantiëren"
-msgstr[1] "Scènes instantiëren"
+msgid "Instantiate Scenes"
+msgstr "Scènes instantiëren"
 
 msgid "Error loading audio stream from %s"
 msgstr "Fout bij het laden van audiostream uit %s"
 
-msgid "Create AudioStreamPlayer"
-msgid_plural "Create AudioStreamPlayers"
-msgstr[0] "AudioStreamPlayer aanmaken"
-msgstr[1] "AudioStreamPlayers aanmaken"
+msgid "Create AudioStreamPlayers"
+msgstr "AudioStreamPlayers aanmaken"
 
 msgid "Replace with Branch Scene"
 msgstr "Met vertakte scène vervangen"
@@ -4448,9 +4555,6 @@ msgstr ""
 "oorspronkelijke scène, klik je met de rechtermuisknop op deze vertakking en "
 "selecteer je \"Vertakking opslaan als scène\"."
 
-msgid "Save New Scene As..."
-msgstr "Nieuwe scène opslaan als..."
-
 msgid "Make Local"
 msgstr "Lokaal maken"
 
@@ -4520,6 +4624,9 @@ msgstr "Node(s) knippen"
 msgid "Remove Node(s)"
 msgstr "Node(s) verwijderen"
 
+msgid "Create Node(s)"
+msgstr "Kno(o)p(en) aanmaken"
+
 msgid "Change type of node(s)"
 msgstr "Nodetype(s) wijzigen"
 
@@ -4566,11 +4673,17 @@ msgstr "Erfenis wissen"
 msgid "Editable Children"
 msgstr "Bewerkbare kinderen"
 
+msgid "Load as Placeholder"
+msgstr "Als Plaatsvervanger Laden"
+
 msgid "Access as Unique Name"
 msgstr "Als unieke naam benaderen"
 
 msgid "Open in Editor"
 msgstr "In editor openen"
+
+msgid "Center Node on Reparent"
+msgstr "Knoop Centreren bij Hertoewijzing Ouder"
 
 msgid ""
 "If enabled, Reparent to New Node will create the new node in the center of "
@@ -4578,6 +4691,12 @@ msgid ""
 msgstr ""
 "Indien ingeschakeld, maakt Opnieuw koppelen aan nieuw knooppunt het nieuwe "
 "knooppunt indien mogelijk in het midden van de geselecteerde knooppunten."
+
+msgid "Hide Filtered Out Parents"
+msgstr "Uitgefilterde Ouders Verbergen"
+
+msgid "Show Accessibility Warnings"
+msgstr "Toegankelijkheidswaarschuwingen Tonen"
 
 msgid ""
 "Filter nodes by entering a part of their name, type (if prefixed with \"type:"
@@ -4623,8 +4742,17 @@ msgstr ""
 msgid "Can't paste root node into the same scene."
 msgstr "Kan de wortelknoop niet in dezelfde scène plakken."
 
+msgid "Paste Node(s) as Child of %s"
+msgstr "Kno(o)p(en) Plakken als Kind van %s"
+
+msgid "Paste Node(s) as Root"
+msgstr "Kno(o)p(en) Plakken als Wortel"
+
 msgid "Paste Node(s) as Replacement"
 msgstr "Knopen Plakken als Vervanging"
+
+msgid "(used %d times)"
+msgstr "(%d keer gebruikt)"
 
 msgid "Open Scene Dock"
 msgstr "Scènepaneel openen"
@@ -4637,6 +4765,9 @@ msgstr "Kindknoop toevoegen..."
 
 msgid "Instantiate Child Scene..."
 msgstr "Kindscène instantiëren..."
+
+msgid "Paste (as Child)"
+msgstr "Plakken (als Kind)"
 
 msgid "Paste as Sibling"
 msgstr "Op zelfde niveau plakken"
@@ -4693,6 +4824,9 @@ msgstr "Een nieuw of bestaand script aan de geselecteerde node toevoegen."
 msgid "Detach the script from the selected node."
 msgstr "Script van geselecteerde knoop losmaken."
 
+msgid "Extend the script of the selected node."
+msgstr "Script van geselecteerde knoop uitbreiden."
+
 msgid "Extra scene options."
 msgstr "Extra scène­opties."
 
@@ -4701,6 +4835,9 @@ msgstr "Remote"
 
 msgid "Local"
 msgstr "Lokaal"
+
+msgid "Save New Scene As..."
+msgstr "Nieuwe scène opslaan als..."
 
 msgid "Clear Inheritance? (No Undo!)"
 msgstr "Erfenis wissen? (Kan niet ongedaan worden gemaakt!)"
@@ -4741,6 +4878,9 @@ msgstr "Uitvoer"
 msgid "Toggle Output Dock"
 msgstr "Uitvoerpaneel aan-/uitzetten"
 
+msgid "Clear Log"
+msgstr "Log Wissen"
+
 msgid "Clear Output"
 msgstr "Uitvoer wissen"
 
@@ -4768,15 +4908,6 @@ msgstr "Wijzig de zichtbaarheid van waarschuwingen."
 msgid "Toggle visibility of editor messages."
 msgstr "Wijzig de zichtbaarheid van editor-berichten."
 
-msgid ""
-"The Android build template is already installed in this project and it won't "
-"be overwritten.\n"
-"Remove the \"%s\" directory manually before attempting this operation again."
-msgstr ""
-"Het Android bouwsjabloon is al geïnstalleerd in dit project en zal niet "
-"worden overschreven.\n"
-"Verwijder de map \"%s\" handmatig voor je deze operatie opnieuw probeert."
-
 msgid "Unnamed Project"
 msgstr "Naamloos Project"
 
@@ -4794,6 +4925,18 @@ msgstr ""
 
 msgid "Spins when the editor window redraws."
 msgstr "Draait wanneer het editor venster wordt hertekend."
+
+msgid ""
+"Cannot save resource at path \"%s\", as it is imported.\n"
+"Imported resources can't be saved. Instead, modify the source file or change "
+"options in the Import dock."
+msgstr ""
+"Kan bron niet op pad \"%s\" opslaan, omdat deze geïmporteerd is.\n"
+"Geïmporteerde bronnen kunnen niet worden opgeslagen. Wijzig in plaats daarvan "
+"het bronbestand of verander opties in het Importeerpaneel."
+
+msgid "Error saving resource at path \"%s\": %s."
+msgstr "Fout bij opslaan van bron naar pad: \"%s\": %s."
 
 msgid ""
 "The text-based resource at path \"%s\" is large on disk (%s), likely because "
@@ -4826,9 +4969,6 @@ msgid ""
 msgstr ""
 "Deze hulpbron kan niet opgeslagen worden omdat het niet bij de bewerkte scène "
 "hoort. Maak het eerst uniek."
-
-msgid "Save Resource As..."
-msgstr "Bron opslaan als..."
 
 msgid "Can't open file for writing:"
 msgstr "Kan bestand niet openen voor schrijven:"
@@ -5001,6 +5141,19 @@ msgid_plural "%d hours ago"
 msgstr[0] "%d uur geleden"
 msgstr[1] "%d uur geleden"
 
+msgid "Scene opened: %s."
+msgstr "Scène geopend: %s."
+
+msgid "Last saved: %s."
+msgstr "Laatst opgeslagen: %s."
+
+msgid ""
+"Scene \"%s\" has unsaved changes.\n"
+"%s"
+msgstr ""
+"Scène \"%s\" heeft onopgeslagen wijzigingen.\n"
+"%s"
+
 msgid "Open Base Scene"
 msgstr "Basisscène openen"
 
@@ -5013,13 +5166,6 @@ msgid ""
 msgstr ""
 "De huidige scène heeft geen wortelknoop, maar %d aangepaste externe bron(nen) "
 "en/of plugingegevens zijn wel opgeslagen."
-
-msgid ""
-"A root node is required to save the scene. You can add a root node using the "
-"Scene tree dock."
-msgstr ""
-"Een wortelknoop is nodig om de scène op te slaan. Je kunt een wortelknoop "
-"toevoegen in het scènepaneel."
 
 msgid "Save Scene As..."
 msgstr "Scène opslaan als..."
@@ -5063,6 +5209,9 @@ msgstr "Een scène die nooit opgeslagen is kan niet opnieuw laden worden."
 msgid "Save & Reload"
 msgstr "Opslaan & herladen"
 
+msgid "Save before reloading the scene?"
+msgstr "Opslaan voor het herladen van de scène?"
+
 msgid "Stop running project before reloading the current project?"
 msgstr "Lopende projecten stoppen voor het huidige project herladen wordt?"
 
@@ -5074,6 +5223,9 @@ msgstr "Lopende projecten stoppen voor de editor wordt afgesloten?"
 
 msgid "Stop & Quit"
 msgstr "Stoppen & afsluiten"
+
+msgid "The export templates are still being downloaded."
+msgstr "De exportsjablonen zijn nog bezig met downloaden."
 
 msgid "Save modified resources before reloading?"
 msgstr "Sla gewijzigde bestanden op voor het afsluiten?"
@@ -5189,6 +5341,9 @@ msgstr ""
 "Ondersteuning voor meerdere vensters is niet beschikbaar omdat Interface > "
 "Multi Window > Is uitgeschakeld in de editorinstellingen."
 
+msgid "No Recent Scenes"
+msgstr "Geen Recente Scènes"
+
 msgid "Clear Recent Scenes"
 msgstr "Recente scènes wissen"
 
@@ -5218,6 +5373,15 @@ msgstr ""
 "Er is nooit een startscène gekozen. Wil je er een selecteren?\n"
 "Je kan dit later nog aanpassen in \"Projectinstellingen\" onder de categorie "
 "\"Applicatie\"."
+
+msgid ""
+"Selected scene '%s' does not exist. Select a valid one?\n"
+"You can change it later in \"Project Settings\" under the 'application' "
+"category."
+msgstr ""
+"De geselecteerde scene '%s' bestaat niet. Selecteer een geldige?\n"
+"Je kan dit later nog aanpassen in \"Projectinstellingen\" onder de categorie "
+"'Applicatie'."
 
 msgid "User data dir '%s' is not valid. Change to a valid one?"
 msgstr "Gebruikersgegevensmap '%s' is ongeldig. Naar een geldige wijzigen?"
@@ -5319,9 +5483,6 @@ msgstr "Versiebeheerinstellingen…"
 msgid "Pack Project as ZIP..."
 msgstr "Project als ZIP inpakken..."
 
-msgid "Install Android Build Template..."
-msgstr "Android-bouw­sjabloon installeren…"
-
 msgid "Open User Data Folder"
 msgstr "Gebruikersgegevensmap openen"
 
@@ -5356,6 +5517,9 @@ msgstr "Exportsjablonen beheren..."
 msgid "Copies the system info as a single-line text into the clipboard."
 msgstr ""
 "Kopiëert de systeeminformatie als een enkele regel tekst naar het klembord."
+
+msgid "Main Menu"
+msgstr "Hoofdmenu"
 
 msgid "Lock Selected Node(s)"
 msgstr "Vergrendel geselecteerde knop(en)"
@@ -5429,6 +5593,9 @@ msgstr "Project­instellingen"
 msgid "Find in Files..."
 msgstr "In bestanden zoeken..."
 
+msgid "Replace in Files..."
+msgstr "In bestanden vervangen..."
+
 msgid "Export..."
 msgstr "Exporteren…"
 
@@ -5444,6 +5611,9 @@ msgstr "Enginecompilatieconfiguratie-editor..."
 msgid "Upgrade Project Files..."
 msgstr "Project­bestanden upgraden…"
 
+msgid "Clear Project Cache..."
+msgstr "Projectcache Wissen..."
+
 msgid "Reload Current Project"
 msgstr "Huidig project herladen"
 
@@ -5455,9 +5625,6 @@ msgstr "Opdracht­palet…"
 
 msgid "Take Screenshot"
 msgstr "Scherm­afdruk maken"
-
-msgid "Toggle Fullscreen"
-msgstr "Volledig scherm aan-/uitzetten"
 
 msgid "Search Help..."
 msgstr "Hulp doorzoeken…"
@@ -5563,8 +5730,17 @@ msgstr "Sjabloon­pakket"
 msgid "Export Library"
 msgstr "Bibliotheek exporteren"
 
+msgid "Files have been modified outside Godot"
+msgstr "Bestanden zijn buiten Godot gewijzigd"
+
 msgid "The following files are newer on disk:"
 msgstr "De volgende bestanden zijn nieuwer op de schijf:"
+
+msgid "Reload from disk"
+msgstr "Herladen van schijf"
+
+msgid "Ignore external changes"
+msgstr "Externe wijzigingen negeren"
 
 msgid "Project data folder (.godot) is missing. Please restart editor."
 msgstr "Projectgegevensmap (.godot) ontbreekt. Gelieve de editor te herstarten."
@@ -5584,11 +5760,26 @@ msgstr "Laadfouten"
 msgid "Select Current"
 msgstr "Huidige selecteren"
 
-msgid "Ok"
-msgstr "Oké"
-
 msgid "Warning!"
 msgstr "Waarschuwing!"
+
+msgid "Downloading Android SDK..."
+msgstr "Android SDK downloaden..."
+
+msgid "Downloading Java SDK..."
+msgstr "Java SDK downloaden..."
+
+msgid "Installing Android SDK..."
+msgstr "Android SDK installeren..."
+
+msgid "Installing Java SDK..."
+msgstr "Java SDK installeren..."
+
+msgid "Invalid Java SDK path in Editor Settings."
+msgstr "Ongeldig Android SDK-pad in editor-instellingen."
+
+msgid "Invalid Android SDK path in Editor Settings."
+msgstr "Ongeldig Android SDK-pad in editor-instellingen."
 
 msgid "Can't get filesystem access."
 msgstr "Kan geen toegang krijgen tot het bestandssysteem."
@@ -5679,23 +5870,20 @@ msgstr "Inpakken"
 msgid "Save PCK"
 msgstr "PCK opslaan"
 
+msgid "No files or changes to export."
+msgstr "Geen bestanden of wijzigingen om te exporteren."
+
 msgid "Can't create encrypted file."
 msgstr "Kon versleuteld bestand niet aanmaken."
 
 msgid "Save ZIP"
 msgstr "ZIP opslaan"
 
+msgid "Failed to move temporary file \"%s\" to \"%s\"."
+msgstr "Verplaatsen van tijdelijk bestand \"%s\" naar \"%s\" mislukt."
+
 msgid "Invalid Identifier:"
 msgstr "Ongeldige identifier:"
-
-msgid ""
-"The editor is currently using a different renderer than what the target "
-"platform will use. \"Shader Baker\" won't be able to include core shaders. "
-"Switch to \"%s\" renderer temporarily to fix this."
-msgstr ""
-"De editor gebruikt momenteel een andere renderer dan het doelplatform gaat "
-"gebruiken. \"Shader Baker\" zal kernshaders niet kunnen meegeven. Schakel "
-"tijdelijk om naar renderer \"%s\" om dit op te lossen."
 
 msgid "Target folder does not exist or is inaccessible: \"%s\""
 msgstr "Doelmap bestaat niet of is niet beschikbaar: \"%s\""
@@ -5760,6 +5948,12 @@ msgstr ""
 msgid "Invalid additional PList content: "
 msgstr "Invalide extra inhoud PList: "
 
+msgid "Export Icons"
+msgstr "Iconen exporteren"
+
+msgid "Could not open a directory at path \"%s\"."
+msgstr "Kon map niet openen op pad \"%s\"."
+
 msgid "Select device from the list"
 msgstr "Selecteer apparaat uit de lijst"
 
@@ -5782,8 +5976,17 @@ msgstr ""
 "Een texture-bestandsformaat moet geselecteerd worden om het project te "
 "exporteren. Selecteer teminste een texture-bestandsformaat."
 
+msgid "Failed to copy file \"%s\"."
+msgstr "Kopiëren van bestand \"%s\" mislukt."
+
 msgid "On 32-bit exports the embedded PCK cannot be bigger than 4 GiB."
 msgstr "Bij 32-bit export mag de ingebouwde PCK niet groter zijn dan 4 GiB."
+
+msgid "GDExtension"
+msgstr "GDExtension"
+
+msgid "Failed to copy shared object \"%s\"."
+msgstr "Kopiëren van gedeeld object \"%s\" mislukt."
 
 msgid "Plugin \"%s\" is not supported on \"%s\""
 msgstr "Plugin \"%s\" is niet ondersteund op \"%s\""
@@ -5953,6 +6156,9 @@ msgstr ""
 "Alle presets moeten een export-pad gedefinieerd hebben zodat Exporteer Alles "
 "kan werken."
 
+msgid "Advanced settings are always shown when searching."
+msgstr "Geavanceerde instellingen worden altijd weergegeven bij het zoeken."
+
 msgid "Delete preset '%s'?"
 msgstr "Verwijder voorinstelling '%s'?"
 
@@ -5976,13 +6182,6 @@ msgstr "Voorinstelling"
 
 msgid "Add..."
 msgstr "Toevoegen…"
-
-msgid ""
-"If checked, the preset will be available for use in one-click deploy.\n"
-"Only one preset per platform may be marked as runnable."
-msgstr ""
-"Indien aangevinkt, zal deze preset beschikbaar zijn voor one-click deploy.\n"
-"Per platform kan maar een preset als runnable gekozen worden."
 
 msgid "Advanced Options"
 msgstr "Geavanceerde opties"
@@ -6109,6 +6308,9 @@ msgstr ""
 "Belangrijk: Versleutelings-sleutel moet worden opgeslagen in het binaire "
 "bestand.\n"
 "Je moet de export-templates bouwen van de bron."
+
+msgid "Scripts"
+msgstr "Scripts"
 
 msgid "Text (easier debugging)"
 msgstr "Tekst (makkelijker debuggen)"
@@ -6561,11 +6763,17 @@ msgstr "Verplaatsen"
 msgid "No sub-resources found."
 msgstr "Geen deel-hulpbronnen gevonden."
 
-msgid "Open a list of sub-resources."
-msgstr "Open een lijst van deel-hulpbronnen."
+msgid "Search files..."
+msgstr "Bestanden doorzoeken…"
 
 msgid "Select Resource"
 msgstr "Bron selecteren"
+
+msgid "Select Scene"
+msgstr "Scène selecteren"
+
+msgid "Select %s"
+msgstr "%s selecteren"
 
 msgid "Selected resource will be previewed in the editor before accepting."
 msgstr "Geselecteerde bron wordt voorvertoond in de editor voor het accepteren."
@@ -6576,6 +6784,9 @@ msgstr "Add-ons"
 msgid "Include files from addons"
 msgstr "Bestanden uit add-ons meenemen"
 
+msgid "No results found"
+msgstr "Geen resultaten gevonden"
+
 msgid " (recently opened)"
 msgstr " (recent geopend)"
 
@@ -6584,6 +6795,21 @@ msgstr "Rasterweergave"
 
 msgid "List view"
 msgstr "Lijstweergave"
+
+msgid "Hold %s to round to integers."
+msgstr "Houdt %s ingedrukt om op gehele getallen af te ronden."
+
+msgid "Hold Shift for more precise changes."
+msgstr "Houdt Shift ingedrukt voor preciezere veranderingen."
+
+msgid "No notifications."
+msgstr "Geen meldingen."
+
+msgid "Show notifications."
+msgstr "Meldingen tonen."
+
+msgid "Notifications:"
+msgstr "Meldingen:"
 
 msgid "Remove Item"
 msgstr "Item verwijderen"
@@ -6746,14 +6972,6 @@ msgstr "Lus:"
 
 msgid "BPM:"
 msgstr "BPM:"
-
-msgid ""
-"Configure the Beats Per Measure (tempo) used for the interactive streams.\n"
-"This is required in order to configure beat information."
-msgstr ""
-"Stel de Beats Per Maat (tempo) in die wordt gebruikt voor de interactieve "
-"streams.\n"
-"Dit is vereist om beat-informatie in te kunnen stellen."
 
 msgid "Bar Beats:"
 msgstr "Tellen per maat:"
@@ -6925,6 +7143,15 @@ msgid_plural "(%d changes)"
 msgstr[0] "(%d wijziging)"
 msgstr[1] "(%d wijzigingen)"
 
+msgid "Copy Value"
+msgstr "Waarde kopiëren"
+
+msgid "Paste Value"
+msgstr "Waarde plakken"
+
+msgid "Copy Property Path"
+msgstr "Kopieer Eigenschap Pad"
+
 msgid "Add element to property array with prefix %s."
 msgstr "Element aan array-eigenschap met prefix %s toevoegen."
 
@@ -7001,15 +7228,6 @@ msgstr "%s losgemaakt"
 msgid "Add metadata %s"
 msgstr "Metadata %s toevoegen"
 
-msgid "Copy Value"
-msgstr "Waarde kopiëren"
-
-msgid "Paste Value"
-msgstr "Waarde plakken"
-
-msgid "Copy Property Path"
-msgstr "Kopieer Eigenschap Pad"
-
 msgid "Edit Text:"
 msgstr "Tekst bewerken:"
 
@@ -7069,17 +7287,20 @@ msgstr "Tijdelijke Euler"
 msgid "Temporary Euler %s"
 msgstr "Tijdelijke Euler %s"
 
-msgid "Assign..."
-msgstr "Toewijzen…"
-
-msgid "Assign Node"
-msgstr "Knoop Toewijzen"
+msgid "Invalid node path \"%s\" (relative to %s)."
+msgstr "Ongeldig knooppad \"%s\" (relatief aan %s)"
 
 msgid "Copy as Text"
 msgstr "Kopiëren als Tekst"
 
 msgid "Show Node in Tree"
 msgstr "Knoop in Boom Tonen"
+
+msgid "Assign..."
+msgstr "Toewijzen…"
+
+msgid "Assign Node"
+msgstr "Knoop Toewijzen"
 
 msgid "Node Path"
 msgstr "Knooppad"
@@ -7230,8 +7451,17 @@ msgstr "Omzetten naar %s"
 msgid "Select resources to make unique:"
 msgstr "Bronnen selecteren om uniek te maken:"
 
+msgid "Duplicate resources"
+msgstr "Bronnen dupliceren"
+
 msgid "New"
 msgstr "Nieuw"
+
+msgid "Assign Resource"
+msgstr "Bron toewijzen"
+
+msgid "Quick Load"
+msgstr "Snel Laden"
 
 msgid "New Shader..."
 msgstr "Nieuwe Shader..."
@@ -7251,14 +7481,14 @@ msgstr "Duur: %0.1fs"
 msgid "Length: %0.3fs"
 msgstr "Duur: %0.3fs"
 
-msgid "Advanced settings are always shown when searching."
-msgstr "Geavanceerde instellingen worden altijd weergegeven bij het zoeken."
-
 msgid "Configure"
 msgstr "Configureren"
 
 msgid "Set %s on %d nodes"
 msgstr "Stel %s in op %d knopen"
+
+msgid "%s (%d Selected)"
+msgstr "%s (%d Geselecteerd)"
 
 msgid "Select Property"
 msgstr "Selecteer Eigenschap"
@@ -7300,6 +7530,9 @@ msgstr ""
 msgid "Installed Plugins:"
 msgstr "Geïnstalleerde Plug-ins:"
 
+msgid "Create New Plugin"
+msgstr "Nieuwe Plug-in Aanmaken"
+
 msgid "Enabled"
 msgstr "Ingeschakeld"
 
@@ -7308,6 +7541,12 @@ msgstr "Versie"
 
 msgid "Plugin name cannot be blank."
 msgstr "Plug-innaam mag niet leeg zijn."
+
+msgid "Subfolder name is not a valid folder name."
+msgstr "Submapnaam is geen geldige mapnaam."
+
+msgid "Subfolder cannot be one which already exists."
+msgstr "Submap kan er niet een zijn die al bestaat."
 
 msgid "Script extension must match chosen language extension (.%s)."
 msgstr ""
@@ -7424,9 +7663,30 @@ msgstr "Klik om naar de download pagina te openen."
 msgid "It would be a good idea to name your project."
 msgstr "Het zou een goed idee zijn om uw project een naam te geven."
 
+msgid "Invalid \".zip\" project file; it is not in ZIP format."
+msgstr "Ongeldig \".zip\"-projectbestand; het is niet in ZIP-formaat."
+
 msgid ""
 "Invalid \".zip\" project file; it doesn't contain a \"project.godot\" file."
-msgstr "Ongeldig '.zip' projectbestand, bevat geen 'project.godot' bestand."
+msgstr ""
+"Ongeldig \".zip\"-projectbestand; het bevat geen \"project.godot\"-bestand."
+
+msgid "Valid project found at path."
+msgstr "Geldig project gevonden op pad."
+
+msgid ""
+"Please choose a \"project.godot\", a directory with one, or a \".zip\" file."
+msgstr ""
+"Kies een \"project.godot\", een project waar er een in zit, of een \".zip\"-"
+"bestand."
+
+msgid "The path specified is invalid."
+msgstr "Het opgegeven pad is ongeldig."
+
+msgid ""
+"The directory name specified contains invalid characters or trailing "
+"whitespace."
+msgstr "De opgegeven mapnaam bevat ongeldige tekens of eindigt met witruimte."
 
 msgid ""
 "Creating a project at the engine's working directory or executable directory "
@@ -7441,6 +7701,12 @@ msgid ""
 msgstr ""
 "Je kunt geen project opslaan op het geselecteerde pad. Maak een submap aan of "
 "kies een nieuw pad."
+
+msgid "The parent directory of the path specified doesn't exist."
+msgstr "De bovenliggende map van het opgegeven pad bestaat niet."
+
+msgid "The project folder already exists and is empty."
+msgstr "De projectmap bestaat al en is leeg."
 
 msgid "The project folder will be automatically created."
 msgstr "De projectmap wordt automatisch aangemaakt."
@@ -7457,6 +7723,9 @@ msgid ""
 msgstr ""
 "Het geselecteerde pad is niet leeg. Het is sterk aangeraden om een lege map "
 "te kiezen."
+
+msgid "Cannot duplicate a project into itself."
+msgstr "Kan een project niet in zichzelf kopiëren."
 
 msgid "New Game Project"
 msgstr "Nieuw gameproject"
@@ -7517,14 +7786,26 @@ msgstr ""
 "\n"
 "Weet je zeker dat je wilt doorgaan?"
 
+msgid "Couldn't create project directory, check permissions."
+msgstr "Kon projectmap niet aanmaken, controleer toestemmingen."
+
 msgid "Couldn't create project.godot in project path."
 msgstr "Kan project.godot niet in projectpad maken."
+
+msgid "Couldn't create icon.svg in project path."
+msgstr "Kon icon.svg niet aamaken in projectpad."
 
 msgid "Error opening package file, not in ZIP format."
 msgstr "Fout bij het openen van het pakketbestand, geen zip-formaat."
 
 msgid "The following files failed extraction from package:"
 msgstr "De volgende bestanden konden niet worden uitgepakt:"
+
+msgid "Couldn't duplicate project (error %d)."
+msgstr "Kon project niet dupliceren (foutmelding %d)."
+
+msgid "Couldn't save project at '%s' (error %d)."
+msgstr "Kon project niet opslaan op '%s' (foutmelding %d)."
 
 msgid "Rename Project"
 msgstr "Project hernoemen"
@@ -7597,9 +7878,6 @@ msgstr "Als je het opent, wordt het gedowngraded naar Godot %s.%s."
 msgid "Downgrading projects is not recommended."
 msgstr "Het downgraden van projecten wordt niet aanbevolen."
 
-msgid "Unknown version"
-msgstr "Onbekende versie"
-
 msgid "This project uses an unknown version of Godot."
 msgstr "Dit project gebruikt een onbekende versie van Godot."
 
@@ -7613,9 +7891,6 @@ msgstr "Error: Project ontbreekt in het bestandssysteem."
 
 msgid "Toggle Favorite"
 msgstr "Als favoriet (de)markeren"
-
-msgid "Open in file manager"
-msgstr "In bestandenverkenner openen"
 
 msgid "Last edited timestamp"
 msgstr "Laatste bewerkingstijd"
@@ -7884,6 +8159,12 @@ msgstr ""
 "die de engine crashen bij de initialisatie. Deze modus zet tijdelijk de "
 "volgende functionaliteiten uit:"
 
+msgid "Tool scripts"
+msgstr "Toolscripts"
+
+msgid "Editor plugins"
+msgstr "Editorplug-ins"
+
 msgid "GDExtension addons"
 msgstr "GDExtension-add-ons"
 
@@ -7918,6 +8199,9 @@ msgstr "Deze tekens zijn niet toegestaan in labels: %s."
 
 msgid "About Godot"
 msgstr "Over Godot"
+
+msgid "Window"
+msgstr "Venster"
 
 msgid "Settings"
 msgstr "Instellingen"
@@ -7996,14 +8280,17 @@ msgstr "Selecteer een map om te doorzoeken"
 msgid "Remove All"
 msgstr "Alles verwijderen"
 
+msgid "Edit normally"
+msgstr "Normaal bewerken"
+
 msgid "Edit in Recovery Mode"
 msgstr "In herstelmodus bewerken"
 
-msgid "Backup project first"
-msgstr "Project eerst back-uppen"
-
 msgid "Convert Full Project"
 msgstr "Volledig Project Converteren"
+
+msgid "See Migration Guide"
+msgstr "Zie Migratiehandleiding"
 
 msgid ""
 "This option will perform full project conversion, updating scenes, resources "
@@ -8078,9 +8365,6 @@ msgstr "Stijl"
 
 msgid "Color Preset"
 msgstr "Kleurpalet"
-
-msgid "Custom preset can be further configured in the editor."
-msgstr "Aangepast palet kan verder worden ingesteld in de editor."
 
 msgid "Display Scale"
 msgstr "Weergaveschaal"
@@ -8308,12 +8592,6 @@ msgstr "Game starten..."
 msgid "Game running not embedded."
 msgstr "Draaiende game niet ingebed."
 
-msgid "Press play to start the game."
-msgstr "Druk op afspelen om de game te starten."
-
-msgid "Embedding is disabled."
-msgstr "Inbedding is uitgeschakeld."
-
 msgid "Game embedding not available on your OS."
 msgstr "Game-inbedding is niet beschikbaar op dit besturingssysteem."
 
@@ -8347,9 +8625,6 @@ msgid "Game embedding not available when the game starts in fullscreen."
 msgstr ""
 "Game-inbedding niet beschikbaar wanneer de game in volledig scherm begint."
 
-msgid "Game embedding not available in single window mode."
-msgstr "Game-inbedding is niet beschikbaar in enkelvenstermodus."
-
 msgid "Game embedding not available when the game starts in headless mode."
 msgstr ""
 "Game-inbedding niet beschikbaar wanneer de game in headless-modus start."
@@ -8368,6 +8643,12 @@ msgstr ""
 
 msgid "SDR"
 msgstr "SDR"
+
+msgid "Show selection indicators."
+msgstr "Selectie-indicators tonen."
+
+msgid "Hide selection indicators."
+msgstr "Selectie-indicators verbergen."
 
 msgid "Unmute game audio."
 msgstr "Gameaudio ontdempen."
@@ -8412,18 +8693,48 @@ msgstr ""
 "rendering/rendering_device/driver naar een\n"
 "stuurprogramma dat HDR-uitvoer ondersteunt."
 
-msgid "%s+Alt+RMB: Show list of all nodes at position clicked."
-msgstr "%s+Alt+RMB: Toont een lijst van alle knopen op de aangeklikte positie."
+msgid "%s+Drag: Rotate selected node around pivot."
+msgstr "%s+Slepen: Roteer geselecteerde knoop rondom draaipunt."
+
+msgid "%s+Drag: Move selected node."
+msgstr "%s+Slepen: Geselecteerde knoop verplaatsen."
+
+msgid "%s+%s+Drag: Scale selected node."
+msgstr "%s+%s+Slepen: Geselecteerde knoop schalen."
+
+msgid "V: Set selected node's pivot position."
+msgstr "V: Draaipunt van geselecteerde knoop instellen."
+
+msgid "Shift: Scale proportionally."
+msgstr "Shift: Proportioneel schalen."
+
+msgid "Show list of selectable nodes at position clicked."
+msgstr "Toon lijst van selecteerbare knopen op de aangeklikte positie."
+
+msgid "Click to change object's pivot."
+msgstr "Klik om draaipunt van object te veranderen."
+
+msgid "Shift: Set temporary pivot."
+msgstr "Shift: Tijdelijk draaipunt instellen."
+
+msgid ""
+"Click this button while holding Shift to put the temporary pivot in the "
+"center of the selected nodes."
+msgstr ""
+"Klik op deze knop terwijl Shift is ingedrukt om het tijdelijke draaipunt in "
+"het midden van de geselecteerde knopen te zetten."
+
+msgid ""
+"You can also use Pan View shortcut (Space by default) to pan in any mode."
+msgstr ""
+"Je kunt ook de \"Weergave Pannen\"-sneltoets gebruiken (standaard Spatie) om "
+"in elke modus te pannen."
+
+msgid "Game"
+msgstr "Game"
 
 msgid "Suspend"
 msgstr "Onderbreken"
-
-msgid ""
-"Force pause at SceneTree level. Stops all processing, but you can still "
-"interact with the project."
-msgstr ""
-"Forceert pauzeren op Scèneboom-niveau. Stopt alle verwerking, maar je kunt "
-"nog wel interacties uitvoeren met het project."
 
 msgid "Change the game speed."
 msgstr "Gamesnelheid wijzigen."
@@ -8431,48 +8742,30 @@ msgstr "Gamesnelheid wijzigen."
 msgid "Speed State"
 msgstr "Snelheidstoestand"
 
-msgid "Reset the game speed."
-msgstr "De gamesnelheid resetten."
-
-msgid "Reset Speed"
-msgstr "Reset Snelheid"
-
 msgid "Input"
 msgstr "Invoer"
 
-msgid "Allow game input."
-msgstr "Game-invoer toestaan."
+msgid "Allow game input as usual."
+msgstr "Game-invoer toestaan zoals gewoonlijk."
 
 msgid ""
-"Disable game input and allow to select Node2Ds, Controls, and manipulate the "
-"2D camera."
+"Disable game input to allow selecting Node2Ds and Controls, as well as "
+"manipulate the 2D camera."
 msgstr ""
-"Gameinvoer uitschakelen en toestaan om Node2D's en Controls te selecteren en "
-"de 2D camera te besturen."
+"Game-invoer uitschakelen zodat Node2D's en Controls kunnen worden "
+"geselecteerd, en de 2D camera kan worden bestuurd."
 
 msgid ""
-"Disable game input and allow to select Node3Ds and manipulate the 3D camera."
+"Disable game input to allow selecting Node3Ds and manipulating the 3D camera."
 msgstr ""
-"Gameinvoer uitschakelen en toestaan om Node3D's te selecteren en de 3D camera "
-"te besturen."
-
-msgid "Show list of selectable nodes at position clicked."
-msgstr "Toon lijst van selecteerbare knopen op de aangeklikte positie."
-
-msgid "Toggle Selection Visibility"
-msgstr "Selectiezichtbaarheid omschakelen"
-
-msgid "Selection Options"
-msgstr "Selectieopties"
-
-msgid "Don't Select Locked Nodes"
-msgstr "Vergrendelde Knopen Niet Selecteren"
+"Game-invoer uitschakelen zodat Node3D's kunnen worden geselecteerd en de 3D "
+"camera kan worden bestuurd."
 
 msgid "Override the in-game camera."
 msgstr "In-gamecamera overschrijven."
 
-msgid "Camera Override Options"
-msgstr "Camera-overschrijvingsopties"
+msgid "Camera override options."
+msgstr "Camera-overschrijvingsopties."
 
 msgid "Reset 2D Camera"
 msgstr "2D-camera resetten"
@@ -8486,29 +8779,17 @@ msgstr "In-game aanpassen"
 msgid "Manipulate From Editors"
 msgstr "Vanuit editors aanpassen"
 
-msgid "Game Window Options"
-msgstr "Gamevensterinstellingen"
+msgid "Selection options."
+msgstr "Selectieopties."
 
-msgid "Embed Game on Next Play"
-msgstr "Game Inbedden bij Volgende Start"
-
-msgid "Make Game Workspace Floating on Next Play"
-msgstr "Gamewerkruimte Zwevend maken bij Volgende Start"
+msgid "Don't Select Locked Nodes"
+msgstr "Vergrendelde Knopen Niet Selecteren"
 
 msgid "Embedded Window Sizing"
 msgstr "Grootte Ingebed Venster"
 
 msgid "Fixed Size"
 msgstr "Vaste Grootte"
-
-msgid ""
-"Embedded game size is based on project settings.\n"
-"The 'Keep Aspect' mode is used when the Game Workspace is smaller than the "
-"desired size."
-msgstr ""
-"De grootte van het ingebedde venster wordt gebaseerd op projectinstellingen.\n"
-"De modus 'Hoogte-breedteverhouding Behouden' wordt gebruikt wanneer de "
-"Gamewerkruimte kleiner is dan de gewenste grootte."
 
 msgid "Keep Aspect Ratio"
 msgstr "Hoogte-breedteverhouding Behouden"
@@ -8519,16 +8800,8 @@ msgstr "Behoud de hoogte-breedteverhouding van de ingebedde game."
 msgid "Stretch to Fit"
 msgstr "Rek om te Passen"
 
-msgid "Embedded game size stretches to fit the Game Workspace."
-msgstr ""
-"De grootte van de ingebedde game wordt gerekt om te passen in de "
-"Gamewerkruimte."
-
 msgid "Game Workspace"
 msgstr "Gamewerkruimte"
-
-msgid "Game"
-msgstr "Game"
 
 msgid "Clear All"
 msgstr "Alles verwijderen"
@@ -8695,6 +8968,9 @@ msgstr "Verplaats In-Control in Curve"
 msgid "Move Out-Control in Curve"
 msgstr "Verplaats Uit-Controle in Curve"
 
+msgid "Clear Curve Points"
+msgstr "Curvepunten Wissen"
+
 msgid "Select Points"
 msgstr "Punten selecteren"
 
@@ -8716,11 +8992,14 @@ msgstr "Punt verwijderen"
 msgid "Close Curve"
 msgstr "Sluit Curve"
 
+msgid "Clear Points"
+msgstr "Punten Wissen"
+
 msgid "Please Confirm..."
 msgstr "Bevestig alstublieft…"
 
 msgid "Remove all curve points?"
-msgstr "Verwiijder alle curve punten?"
+msgstr "Verwijder alle curvepunten?"
 
 msgid "Mirror Handle Angles"
 msgstr "Spiegel Hoekhendels"
@@ -8788,6 +9067,18 @@ msgstr "UV"
 
 msgid "Bones"
 msgstr "Botten"
+
+msgid "Move Points"
+msgstr "Punten Verplaatsen"
+
+msgid "%s: Rotate"
+msgstr "%s: Roteren"
+
+msgid "Shift: Move All"
+msgstr "Shift: Alles Verplaatsen"
+
+msgid "%s + Shift: Scale"
+msgstr "%s + Shift: Schalen"
 
 msgid "Move Polygon"
 msgstr "Beweeg Polygon"
@@ -8886,13 +9177,6 @@ msgid "Advanced Settings"
 msgstr "Geavanceerde instellingen"
 
 msgid ""
-"Hold Alt while painting to temporarily switch to the previously used paint "
-"snap mode."
-msgstr ""
-"Houd Alt ingedrukt tijdens het tekenen om tijdelijk te schakelen naar de "
-"hiervoor gebruikte tekenuitlijnmodus."
-
-msgid ""
 "When enabled, the painting parent node will not change when selecting other "
 "nodes in the scene."
 msgstr ""
@@ -8989,853 +9273,6 @@ msgstr "Voorbeeld bijwerken"
 msgid "Settings:"
 msgstr "Instellingen:"
 
-msgid "Merge TileSetAtlasSource"
-msgstr "TileSetAtlasSource samenvoegen"
-
-msgid "%s (ID: %d)"
-msgstr "%s (ID: %d)"
-
-msgid "Atlas Merging"
-msgstr "Atlassen Samenvoegen"
-
-msgid "Merge (Keep original Atlases)"
-msgstr "Samenvoegen (oorspronkelijke atlassen behouden)"
-
-msgid "Merge"
-msgstr "Samen­voegen"
-
-msgid "Next Line After Column"
-msgstr "Volgende regel na kolom"
-
-msgid "Please select two atlases or more."
-msgstr "Selecteer twee atlassen of meer."
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: 0"
-msgstr ""
-"Bron: %d\n"
-"Atlascoördinaten: %s\n"
-"Alternatief: 0"
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"Bron: %d\n"
-"Atlascoördinaten: %s\n"
-"Alternatief: %d"
-
-msgid "Center View"
-msgstr "Weergave centreren"
-
-msgid ""
-"The selected atlas source has no valid texture. Assign a texture in the "
-"TileSet bottom tab."
-msgstr ""
-"De geselecteerde atlasbron heeft geen geldige texture. Wijs een texture toe "
-"in het onderste paneel Tileset."
-
-msgid "Base Tiles"
-msgstr "Basistegels"
-
-msgid "Flip Polygons Horizontally"
-msgstr "Polygons Horizontaal Spiegelen"
-
-msgid "Flip Polygons Vertically"
-msgstr "Polygons Verticaal Spiegelen"
-
-msgid "Edit points tool"
-msgstr "Puntenbewerkingstool"
-
-msgid "Advanced"
-msgstr "Geavanceerd"
-
-msgid "Rotate Right"
-msgstr "Naar rechts draaien"
-
-msgid "Rotate Left"
-msgstr "Naar links draaien"
-
-msgid "Flip Horizontally"
-msgstr "Horizontaal Spiegelen"
-
-msgid "Flip Vertically"
-msgstr "Verticaal Spiegelen"
-
-msgid "Toggle Grid Snap"
-msgstr "Uitlijnen met Raster Aan/-uitschakelen"
-
-msgid "Disable Snap"
-msgstr "Uitlijnen met Raster Uitschakelen"
-
-msgid "Half-Pixel Snap"
-msgstr "Uitlijnen met Halve Pixel"
-
-msgid "Grid Snap"
-msgstr "Uitlijnen met Raster"
-
-msgid "Subdivision"
-msgstr "Onderverdeling"
-
-msgid "Painting Tiles Property"
-msgstr "Tegeleigenschap Schilderen"
-
-msgid "Painting:"
-msgstr "Tekenen:"
-
-msgid "Polygon %d"
-msgstr "Polygonen %d"
-
-msgid "One Way"
-msgstr "Één richting"
-
-msgid "Linear Velocity"
-msgstr "Lineaire snelheid"
-
-msgid "No terrains"
-msgstr "Geen terreinen"
-
-msgid "No terrain"
-msgstr "Geen terrein"
-
-msgid "Painting Terrain Set"
-msgstr "Terreinset Schilderen"
-
-msgid "Painting Terrain"
-msgstr "Terrein Schilderen"
-
-msgid "Pick"
-msgstr "Kiezen"
-
-msgid "Drawing Rect:"
-msgstr "Tekenrechthoek:"
-
-msgid "Can't rotate patterns when using non-square tile grid."
-msgstr "Kan patronen niet roteren met een niet-vierkant tegelraster."
-
-msgid "Shift: Draw line."
-msgstr "Shift: Lijn tekenen."
-
-msgid "%s+Shift: Draw rectangle."
-msgstr "%s+Shift: Rechthoek tekenen."
-
-msgid "No Texture Atlas Source (ID: %d)"
-msgstr "Geen Texture-atlasbron (ID: %d)"
-
-msgid "Scene Collection Source (ID: %d)"
-msgstr "Scènecollectiebron (ID: %d)"
-
-msgid "Empty Scene Collection Source (ID: %d)"
-msgstr "Lege Scènecollectiebron (ID: %d)"
-
-msgid "Unknown Type Source (ID: %d)"
-msgstr "Onbekende Typebron (ID: %d)"
-
-msgid "Add TileSet pattern"
-msgstr "TileSet-patroon Toevoegen"
-
-msgid "Remove TileSet patterns"
-msgstr "TileSet-patronen Verwijderen"
-
-msgid "Index: %d"
-msgstr "Index: %d"
-
-msgid "Tile with Invalid Scene"
-msgstr "Tegel met Ongeldige Scène"
-
-msgid ""
-"The selected scene collection source has no scenes. Add scenes in the TileSet "
-"bottom tab."
-msgstr ""
-"De geselecteerde scènecollectiebron bevat geen scènes. Voeg scènes toe in het "
-"onderste paneel TileSet."
-
-msgid "Delete tiles"
-msgstr "Tegels Verwijderen"
-
-msgid "Change selection"
-msgstr "Selectie Wijzigen"
-
-msgid "Move tiles"
-msgstr "Tegels Verplaatsen"
-
-msgid "Paint tiles"
-msgstr "Tegels schilderen"
-
-msgid "Paste tiles"
-msgstr "Tegels Plakken"
-
-msgid "Selection Tool"
-msgstr "Selectiegereedschap"
-
-msgid "Paint Tool"
-msgstr "Schildergereedschap"
-
-msgid "Line Tool"
-msgstr "Lijngereedschap"
-
-msgid "Rect Tool"
-msgstr "Rechthoekgereedschap"
-
-msgid "Bucket Tool"
-msgstr "Emmergereedschap"
-
-msgid "Alternatively hold %s with other tools to pick tile."
-msgstr "Of houd %s ingedrukt met ander gereedschap om tegel te kiezen."
-
-msgid "Alternatively use RMB to erase tiles."
-msgstr "Of gebruik RMK om tegels te wissen."
-
-msgid "Rotate Tile Left"
-msgstr "Tegel Linksom Roteren"
-
-msgid "Rotate Tile Right"
-msgstr "Tegel Rechtsom Roteren"
-
-msgid "Flip Tile Horizontally"
-msgstr "Tegel Horizontaal Spiegelen"
-
-msgid "Flip Tile Vertically"
-msgstr "Tegel Verticaal Spiegelen"
-
-msgid "Contiguous"
-msgstr "Aangrenzend"
-
-msgid "Place Random Tile"
-msgstr "Willekeurige Tegel Plaatsen"
-
-msgid ""
-"Modifies the chance of painting nothing instead of a randomly selected tile."
-msgstr ""
-"Wijzigt de kans om niets te tekenen in plaats van een willekeurig gekozen "
-"tegel."
-
-msgid "Scattering:"
-msgstr "Verspreiding:"
-
-msgid "Tiles"
-msgstr "Tegels"
-
-msgid ""
-"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
-"bottom panel to add one."
-msgstr ""
-"De TileSet van deze TileMap heeft geen Tile-bron ingesteld. Ga naar het "
-"TileSet-paneel onderaan om er een toe te voegen."
-
-msgid "Sort sources"
-msgstr "Bronnen sorteren"
-
-msgid "Sort by ID (Ascending)"
-msgstr "Sorteren op ID (Oplopend)"
-
-msgid "Sort by ID (Descending)"
-msgstr "Sorteren op ID (Aflopend)"
-
-msgid "Invalid source selected."
-msgstr "Ongeldige bron geselecteerd."
-
-msgid "Patterns"
-msgstr "Patronen"
-
-msgid "Drag and drop or paste a TileMap selection here to store a pattern."
-msgstr "Sleep of plak een TileMap-selectie hierin om een patroon op te slaan."
-
-msgid "Paint terrain"
-msgstr "Terrein Schilderen"
-
-msgid "Matches Corners and Sides"
-msgstr "Matcht Hoeken en Zijkanten"
-
-msgid "Matches Corners Only"
-msgstr "Matcht Alleen Hoeken"
-
-msgid "Matches Sides Only"
-msgstr "Matcht Alleen Zijkanten"
-
-msgid "Terrain Set %d (%s)"
-msgstr "Terreinset %d (%s)"
-
-msgid ""
-"Connect mode: paints a terrain, then connects it with the surrounding tiles "
-"with the same terrain."
-msgstr ""
-"Verbindingsmodus: tekent een terrein, en verbindt het dan met de omringende "
-"tegels met hetzelfde terrein."
-
-msgid ""
-"Path mode: paints a terrain, then connects it to the previous tile painted "
-"within the same stroke."
-msgstr ""
-"Padmodus: tekent een terrein, en verbindt het dan met de vorige tegel die in "
-"dezelfde streek is getekend."
-
-msgid "Terrains"
-msgstr "Terreinen"
-
-msgid "No Layers"
-msgstr "Geen Lagen"
-
-msgid "Replace Tiles with Proxies"
-msgstr "Tegels Vervangen door Proxy's"
-
-msgid "Extract TileMap layers as individual TileMapLayer nodes"
-msgstr "Extraheer Tilemap lagen als individuele TilMapLayer nodes"
-
-msgid "Can't edit multiple layers at once."
-msgstr "Kan niet meerdere lagen tegelijk bewerken."
-
-msgid "The selected TileMap has no layer to edit."
-msgstr "De geselecteerde TileMap heeft geen laag om te bewerken."
-
-msgid "The edited layer is disabled or invisible"
-msgstr "De bewerkte laag is uitgeschakeld of onzichtbaar"
-
-msgid ""
-"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
-"Create or load a TileSet resource in the Tile Set property in the inspector."
-msgstr ""
-"De bewerkte TileMap of TileMapLayer heeft geen TileSet-bron.\n"
-"Maak of laad een TileSet-bron in de Tile Set-eigenschap in het infopaneel."
-
-msgid "TileMap"
-msgstr "TileMap"
-
-msgid "Open TileMap Dock"
-msgstr "TileMap-paneel Openen"
-
-msgid "Select Next Tile Map Layer"
-msgstr "Volgende TileMap-laag Selecteren"
-
-msgid "Select Previous Tile Map Layer"
-msgstr "Vorige TileMap-laag Selecteren"
-
-msgid "TileMap Layers"
-msgstr "TileMap-lagen"
-
-msgid "Select previous layer"
-msgstr "Selecteer vorige laag"
-
-msgid "Select next layer"
-msgstr "Selecteer volgende laag"
-
-msgid "Select all TileMapLayers in scene"
-msgstr "Alle TileMapLayers in scène selecteren"
-
-msgid "Highlight Selected TileMap Layer"
-msgstr "Geselecteerde TileMap-laag markeren"
-
-msgid "Toggle grid visibility."
-msgstr "Het raster (on)zichtbaar maken."
-
-msgid "Advanced settings."
-msgstr "Geavanceerde instellingen."
-
-msgid "Automatically Replace Tiles with Proxies"
-msgstr "Automatisch Tegels Vervangen door Proxy's"
-
-msgid "Remove Tile Proxies"
-msgstr "Tegelproxy's Verwijderen"
-
-msgid "Delete All Invalid Tile Proxies"
-msgstr "Alle Ongeldige Tegelproxy's Verwijderen"
-
-msgid "Delete All Tile Proxies"
-msgstr "Alle Tegelproxy's Verwijderen"
-
-msgid "Tile Proxies Management"
-msgstr "Tegelproxybeheer"
-
-msgid "Add a new tile proxy:"
-msgstr "Voeg een nieuwe tegelproxy toe:"
-
-msgid "From Source"
-msgstr "Uit Bron"
-
-msgid "From Coords"
-msgstr "Uit Coördinaten"
-
-msgid "From Alternative"
-msgstr "Uit Alternatief"
-
-msgid "To Source"
-msgstr "Naar Bron"
-
-msgid "To Coords"
-msgstr "Naar Coördinaten"
-
-msgid "To Alternative"
-msgstr "Naar Alternatief"
-
-msgid "Global actions:"
-msgstr "Globale acties:"
-
-msgid "Clear Invalid"
-msgstr "Ongeldige wissen"
-
-msgid "Atlas"
-msgstr "Atlas"
-
-msgid "Base Tile"
-msgstr "Basistegel"
-
-msgid "Alternative Tile"
-msgstr "Alternatieve tegel"
-
-msgid ""
-"Selected tile:\n"
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"Geselecteerde tegel:\n"
-"Bron: %d\n"
-"Atlascoördinaten: %s\n"
-"Alternatief: %d"
-
-msgid "Rendering"
-msgstr "Renderen"
-
-msgid "Texture Origin"
-msgstr "Texture-oorsprong"
-
-msgid "Modulate"
-msgstr "Moduleren"
-
-msgid "Z Index"
-msgstr "Z-index"
-
-msgid "Y Sort Origin"
-msgstr "Oorsprong Y-sorteren"
-
-msgid "Probability"
-msgstr "Waarschijnlijkheid"
-
-msgid "Physics"
-msgstr "Fysica"
-
-msgid "Physics Layer %d"
-msgstr "Physicslaag %d"
-
-msgid "No physics layers"
-msgstr "Geen physicslagen"
-
-msgid ""
-"Create and customize physics layers in the inspector of the TileSet resource."
-msgstr "Maak en bewerk physicslagen in het infopaneel of de TileSet-bron."
-
-msgid "Navigation"
-msgstr "Navigatie"
-
-msgid "Navigation Layer %d"
-msgstr "Navigatielaag %d"
-
-msgid "No navigation layers"
-msgstr "Geen navigatielagen"
-
-msgid ""
-"Create and customize navigation layers in the inspector of the TileSet "
-"resource."
-msgstr "Maak en bewerk navigatielagen in het infopaneel of de TileSet-bron."
-
-msgid ""
-"Create and customize custom data layers in the inspector of the TileSet "
-"resource."
-msgstr ""
-"Maak en bewerk zelfgedefinieerde datalagen in het infopaneel of de TileSet-"
-"bron."
-
-msgid ""
-"TileSet is in read-only mode. Make the resource unique to edit TileSet "
-"properties."
-msgstr ""
-"TileSet is in alleen-lezenmodus. Maak de bron uniek om TileSet-eigenschappen "
-"te bewerken."
-
-msgid "Paint properties."
-msgstr "Eigenschappen schilderen."
-
-msgid "Create tiles"
-msgstr "Tegels aanmaken"
-
-msgid "Create a tile"
-msgstr "Een tegel aanmaken"
-
-msgid "Remove tiles"
-msgstr "Tegels verwijderen"
-
-msgid "Move a tile"
-msgstr "Een tegel verplaatsen"
-
-msgid "Remove tile"
-msgstr "Tegel verwijderen"
-
-msgid "Create tile alternatives"
-msgstr "Tegelalternatieven aanmaken"
-
-msgid "Remove Tiles Outside the Texture"
-msgstr "Tegels Buiten de Texture Verwijderen"
-
-msgid "Create tiles in non-transparent texture regions"
-msgstr "Tegels aanmaken in niet-transparante texture-regio's"
-
-msgid "Remove tiles in fully transparent texture regions"
-msgstr "Tegels in volledig transparante textureregio's verwijderen"
-
-msgid ""
-"The tile's unique identifier within this TileSet. Each tile stores its source "
-"ID, so changing one may make tiles invalid."
-msgstr ""
-"De unieke aanduiding van de tegel binnen deze TileSet. Iedere tegel slaat "
-"zijn eigen bron-ID op, dus het aanpassen ervan kan tegels ongeldig maken."
-
-msgid ""
-"The human-readable name for the atlas. Use a descriptive name here for "
-"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
-msgstr ""
-"De voor mensen leesbare naam van de atlas. Gebruik hier een beschrijvende "
-"naam voor organisatorische doeleinden (zoals \"terrein\", \"decoratie\", "
-"enz.)."
-
-msgid "The image from which the tiles will be created."
-msgstr "De afbeelding op basis waarvan tegels worden aangemaakt."
-
-msgid ""
-"The margins on the image's edges that should not be selectable as tiles (in "
-"pixels). Increasing this can be useful if you download a tilesheet image that "
-"has margins on the edges (e.g. for attribution)."
-msgstr ""
-"De marges langs de randen van de afbeelding die niet selecteerbaar moeten "
-"zijn (in pixels). Het kan nuttig zijn om dit te verhogen als je een tilesheet-"
-"afbeelding downloadt die marges langs de randen heeft (bijv. voor "
-"auteursinformatie)."
-
-msgid ""
-"The separation between each tile on the atlas in pixels. Increasing this can "
-"be useful if the tilesheet image you're using contains guides (such as "
-"outlines between every tile)."
-msgstr ""
-"De ruimte tussen elke tegel op de atlas in pixels. Het kan nuttig zijn om dit "
-"te verhogen als de tilesheet-afbeelding die je gebruikt, hulplijnen bevat "
-"(zoals omlijningen tussen elke tegel)."
-
-msgid ""
-"The size of each tile on the atlas in pixels. In most cases, this should "
-"match the tile size defined in the TileMap property (although this is not "
-"strictly necessary)."
-msgstr ""
-"De grootte van elke tegel op de atlas in pixels. In de meeste gevallen moet "
-"dit overeenkomen met de tegelgrootte zoals gedefinieerd in de TileMapLayer-"
-"eigenschap (hoewel dit niet strikt vereist is)."
-
-msgid ""
-"If checked, adds a 1-pixel transparent edge around each tile to prevent "
-"texture bleeding when filtering is enabled. It's recommended to leave this "
-"enabled unless you're running into rendering issues due to texture padding."
-msgstr ""
-"Indien aangevinkt, wordt er rond iedere tegel een transparante rand van 1 "
-"pixel toegevoegd, om het uitvloeien van textures te voorkomen als filteren is "
-"ingeschakeld. Het is aangeraden om dit ingeschakeld te laten, tenzij je tegen "
-"renderproblemen aanloopt vanwege texture-padding."
-
-msgid ""
-"The position of the tile's top-left corner in the atlas. The position and "
-"size must be within the atlas and can't overlap another tile.\n"
-"Each painted tile has associated atlas coords, so changing this property may "
-"cause your TileMaps to not display properly."
-msgstr ""
-"De positie van de linkerbovenhoek van de tegel in de atlas. De positie en "
-"grootte moeten binnen de atlas vallen en mogen geen andere tegel overlappen.\n"
-"Elke getekende tegel heeft bijbehorende atlascoördinaten, dus het wijzigen "
-"van deze eigenschap kan ertoe leiden dat je TileMaps niet correct worden "
-"weergegeven."
-
-msgid ""
-"Number of columns for the animation grid. If number of columns is lower than "
-"number of frames, the animation will automatically adjust row count."
-msgstr ""
-"Aantal kolommen voor het animatieraster. Als het aantal kolommen lager is dan "
-"het aantal frames, past de animatie automatisch het aantal rijen aan."
-
-msgid "The space (in tiles) between each frame of the animation."
-msgstr "De ruimte (in tegels) tussen elk frame van de animatie."
-
-msgid "Animation speed in frames per second."
-msgstr "Animatiesnelheid in frames per seconde."
-
-msgid "If [code]true[/code], the tile is horizontally flipped."
-msgstr "Indien [code]true[/code], wordt de tegel horizontaal gespiegeld."
-
-msgid "If [code]true[/code], the tile is vertically flipped."
-msgstr "Indien [code]true[/code], wordt de tegel verticaal gespiegeld."
-
-msgid ""
-"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
-"and then flipped vertically. In practice, this means that to rotate a tile by "
-"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
-"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
-"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
-"[b]Flip V[/b] and [b]Transpose[/b]."
-msgstr ""
-"Als [code]true[/code] is, wordt de tegel 90 graden [i]tegen de klok in[/i] "
-"gedraaid en vervolgens verticaal gespiegeld. In de praktijk betekent dit dat "
-"je [b]H spiegelen[/b] en [b]Transponeren[/b] moet inschakelen om een tegel 90 "
-"graden met de klok mee te draaien zonder deze te spiegelen. Schakel [b]H "
-"spiegelen[/b] en [b]V spiegelen[/b] in om een tegel 180 graden met de klok "
-"mee te draaien. Schakel [b]V spiegelen[/b] en [b]Transponeren[/b] in om een "
-"tegel 270 graden met de klok mee te draaien."
-
-msgid ""
-"The origin to use for drawing the tile. This can be used to visually offset "
-"the tile compared to the base tile."
-msgstr ""
-"De oorsprong om te gebruiken voor het tekenen van de tegel. Dit kan worden "
-"gebruikt om de tegel visueel te verschuiven ten opzichte van de basistegel."
-
-msgid "The color multiplier to use when rendering the tile."
-msgstr ""
-"De vermenigvuldigingsfactor voor de kleur om te gebruiken bij het renderen "
-"van de tegel."
-
-msgid ""
-"The material to use for this tile. This can be used to apply a different "
-"blend mode or custom shaders to a single tile."
-msgstr ""
-"Het materiaal om te gebruiken voor deze tegel. Dit kan worden gebruikt om een "
-"andere mengmodus of zelfgedefinieerde shaders toe te passen op één enkele "
-"tegel."
-
-msgid ""
-"The sorting order for this tile. Higher values will make the tile render in "
-"front of others on the same layer. The index is relative to the TileMap's own "
-"Z index."
-msgstr ""
-"De sorteervolgorde voor deze tegel. Bij hogere waarden wordt de tegel vóór "
-"andere op dezelfde laag gerenderd. De index is relatief ten opzichte van de Z-"
-"index van de TileMap zelf."
-
-msgid ""
-"The vertical offset to use for tile sorting based on its Y coordinate (in "
-"pixels). This allows using layers as if they were on different height for top-"
-"down games. Adjusting this can help alleviate issues with sorting certain "
-"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
-"is placed on."
-msgstr ""
-"De verticale offset die wordt gebruikt voor het sorteren van tegels op basis "
-"van hun Y-coördinaat (in pixels). Hiermee kunnen lagen worden gebruikt alsof "
-"ze zich op verschillende hoogtes bevinden in top-downspellen. Door dit aan te "
-"passen kunnen problemen met het sorteren van bepaalde tegels worden "
-"verminderd. Alleen effectief als Y-sortering ingeschakeld is op de TileMap-"
-"laag waarop de tegel is geplaatst."
-
-msgid ""
-"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
-"will not be used in terrains."
-msgstr ""
-"De index van de terreinset waartoe deze tegel behoort. [code]-1[/code] "
-"betekent dat die niet in terreinen wordt gebruikt."
-
-msgid ""
-"The index of the terrain inside the terrain set this tile belongs to. "
-"[code]-1[/code] means it will not be used in terrains."
-msgstr ""
-"De index van het terrein binnen de terreinset waartoe deze tegel behoort. "
-"[code]-1[/code] betekent dat die niet in terreinen wordt gebruikt."
-
-msgid ""
-"The relative probability of this tile appearing when painting with \"Place "
-"Random Tile\" enabled."
-msgstr ""
-"De relatieve waarschijnlijk dat deze tegel verschijnt, bij tekenen met "
-"\"Willekeurige Tegel Plaatsen\" ingeschakeld."
-
-msgid ""
-"The current atlas source has tiles outside the texture.\n"
-"You can clear it using \"%s\" option in the 3 dots menu."
-msgstr ""
-"De huidige atlasbron heeft tegels buiten de texture.\n"
-"Je kunt deze wissen met de optie \"%s\" in het drie-stippenmenu."
-
-msgid "Setup"
-msgstr "Opzetten"
-
-msgid ""
-"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
-"control for rectangle editing)."
-msgstr ""
-"Atlas opzetten. Gereedschap voor toevoegen/verwijderen tegels (gebruik de "
-"shifttoets om grote tegels aan te maken, control voor rechthoekbewerking)."
-
-msgid "Select tiles."
-msgstr "Tegels selecteren."
-
-msgid "Paint"
-msgstr "Tekenen"
-
-msgid ""
-"No tiles selected.\n"
-"Select one or more tiles from the palette to edit its properties."
-msgstr ""
-"Geen tegels geselecteerd.\n"
-"Selecteer één of meer tegels uit het palet om de eigenschappen ervan te "
-"bewerken."
-
-msgid "Paint Properties:"
-msgstr "Eigenschappen Schilderen:"
-
-msgid "Create Tiles in Non-Transparent Texture Regions"
-msgstr "Tegels Aanmaken in Niet-transparante Textureregio's"
-
-msgid "Remove Tiles in Fully Transparent Texture Regions"
-msgstr "Tegels Verwijderen in Volledig Transparante Textureregio's"
-
-msgid "Create an Alternative Tile"
-msgstr "Een Alternatieve Tegel Aanmaken"
-
-msgid "Create a Tile"
-msgstr "Een tegel aanmaken"
-
-msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
-msgstr "Automatisch Tegels Aanmaken in Niet-transparante Textureregio's?"
-
-msgid ""
-"The atlas's texture was modified.\n"
-"Would you like to automatically create tiles in the atlas?"
-msgstr ""
-"De texture van de atlas is gewijzigd.\n"
-"Wil je automatisch tegels aanmaken in de atlas?"
-
-msgid "Yes"
-msgstr "Ja"
-
-msgid "No"
-msgstr "Nee"
-
-msgid "Invalid texture selected."
-msgstr "Ongeldige texture geselecteerd."
-
-msgid "Add a new atlas source"
-msgstr "Een nieuwe atlasbron toevoegen"
-
-msgid "Remove source"
-msgstr "Bron verwijderen"
-
-msgid "Add atlas source"
-msgstr "Atlasbron toevoegen"
-
-msgid "TileSet"
-msgstr "TileSet"
-
-msgid "Open TileSet Dock"
-msgstr "TileSet-paneel Openen"
-
-msgid "Tile Sources"
-msgstr "Tegelbronnen"
-
-msgid "Sort Sources"
-msgstr "Bronnen Sorteren"
-
-msgid "A palette of tiles made from a texture."
-msgstr "Een palet van tegels gebaseerd op een texture."
-
-msgid "Scenes Collection"
-msgstr "Scènecollectie"
-
-msgid "A collection of scenes that can be instantiated and placed as tiles."
-msgstr ""
-"Een collectie van scènes die als tegels kunnen worden geïnstantieerd en "
-"geplaatst."
-
-msgid "Open Atlas Merging Tool"
-msgstr "Atlassamenvoegingstool openen"
-
-msgid "Manage Tile Proxies"
-msgstr "Tegelproxy's Beheren"
-
-msgid ""
-"No TileSet source selected. Select or create a TileSet source.\n"
-"You can create a new source by using the Add button on the left or by "
-"dropping a tileset texture onto the source list."
-msgstr ""
-"Geen TileSet-bron geselecteerd. Selecteer of maak een TileSet-bron.\n"
-"Je kunt een nieuwe bron aanmaken met de knop Toevoegen aan de linkerkant, of "
-"door een TileSet-bron naar de bronnenlijst te slepen."
-
-msgid "Add new patterns in the TileMap editing mode."
-msgstr "Voeg nieuwe patronen toe in de bewerkmodus van de TileMap."
-
-msgid ""
-"Warning: Modifying a source ID will result in all TileMaps using that source "
-"to reference an invalid source instead. This may result in unexpected data "
-"loss. Change this ID carefully."
-msgstr ""
-"Waarschuwing: Het aanpassen van een bron-ID heeft als gevolg dat alle "
-"TileMaps die naar die bron refereren, daarna naar een ongeldige bron "
-"refereren. Dit kan zorgen voor onbedoeld dataverlies. Wees voorzichtig met "
-"het aanpassen van dit ID."
-
-msgid "Add a Scene Tile"
-msgstr "Een Scènetegel toevoegen"
-
-msgid "Remove a Scene Tile"
-msgstr "Een Scènetegel verwijderen"
-
-msgid "Drag and drop scenes here or use the Add button."
-msgstr "Sleep scènes hiernaartoe of gebruik de \"Toevoegen\"-knop."
-
-msgid ""
-"The human-readable name for the scene collection. Use a descriptive name here "
-"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
-msgstr ""
-"De voor mensen leesbare naam voor de scènecollectie. Gebruik hier een "
-"beschrijvende naam voor organisatorisch gebruik (zoals \"obstakels\", "
-"\"decoratie\", enz.)."
-
-msgid ""
-"ID of the scene tile in the collection. Each painted tile has associated ID, "
-"so changing this property may cause your TileMaps to not display properly."
-msgstr ""
-"ID van de scènetegel in de collectie. Iedere getekende tegel heeft "
-"bijbehorend ID, dus het aanpassen van deze eigenschap kan ervoor zorgen dat "
-"je TileMaps niet meer juist worden weergegeven."
-
-msgid "Absolute path to the scene associated with this tile."
-msgstr "Absolute pad naar de scène gekoppeld aan deze tegel."
-
-msgid ""
-"If [code]true[/code], a placeholder marker will be displayed on top of the "
-"scene's preview. The marker is displayed anyway if the scene has no valid "
-"preview."
-msgstr ""
-"Indien [code]true[/code], wordt een plaatsvervangende markeerder getoond "
-"bovenop de voorvertoning van de scène. De markeerder wordt nog steeds getoond "
-"als de scène geen geldige voorvertoning heeft."
-
-msgid "Scenes collection properties:"
-msgstr "Scènecollectie-eigenschappen:"
-
-msgid "Tile properties:"
-msgstr "Tegeleigenschappen:"
-
-msgid "Eraser Tool"
-msgstr "Gumgereedschap"
-
-msgid "Picker Tool"
-msgstr "Pipetgereedschap"
-
-msgid ""
-"Source ID: %d\n"
-"Texture path: %s"
-msgstr ""
-"Bron-ID: %d\n"
-"Texturepad: %s"
-
-msgid "Source ID: %d"
-msgstr "Bron-ID: %d"
-
 msgid "Clear mappings in current group."
 msgstr "Toewijzingen wissen voor de huidige groep."
 
@@ -9887,6 +9324,9 @@ msgstr "Onderverdelingen: %s"
 msgid "Cell size: %s"
 msgstr "Celgrootte: %s"
 
+msgid "Video RAM size: %s MB (%s)"
+msgstr "Video-RAM-grootte: %s MB (%s)"
+
 msgid "Bake SDF"
 msgstr "SDF bakken"
 
@@ -9930,6 +9370,9 @@ msgstr "Cilinder"
 msgid "Sphere"
 msgstr "Bol"
 
+msgid "Primitive"
+msgstr "Primitieve"
+
 msgid "Mesh is empty!"
 msgstr "Mesh is leeg!"
 
@@ -9946,10 +9389,16 @@ msgid "No mesh to debug."
 msgstr "Geen mesh om te debuggen."
 
 msgid "Mesh has no UV in layer %d."
-msgstr "Model heeft geen UV in deze laag."
+msgstr "Mesh heeft geen UV in laag %d."
 
 msgid "Create Navigation Mesh"
 msgstr "Creëer Navigation Mesh"
+
+msgid "MeshInstance3D lacks a Mesh."
+msgstr "MeshInstance3D bevat geen Mesh."
+
+msgid "Mesh has no surface to create outlines from."
+msgstr "Mesh heeft geen oppervlakte om omlijning van te maken."
 
 msgid "Create Outline"
 msgstr "Creëer Omlijning"
@@ -9985,14 +9434,29 @@ msgstr ""
 "Maakt een polygoon-gebaseerde botsingsvorm.\n"
 "Dit is de meest preciese (maar langzaamste) optie voor botsingsberekeningen."
 
+msgid "Longest Axis"
+msgstr "Langste As"
+
+msgid "Create the shape along the longest axis of the mesh's AABB."
+msgstr "Maak de vorm langs de langste as van de AABB van de mesh."
+
 msgid "X-Axis"
 msgstr "X-As"
+
+msgid "Create the shape along the local X-Axis."
+msgstr "Maak de vorm langs de lokale X-as."
 
 msgid "Y-Axis"
 msgstr "Y-As"
 
+msgid "Create the shape along the local Y-Axis."
+msgstr "Maak de vorm langs de lokale Y-as."
+
 msgid "Z-Axis"
 msgstr "Z-As"
+
+msgid "Create the shape along the local Z-Axis."
+msgstr "Maak de vorm langs de lokale Z-as."
 
 msgid "UV Channel Debug"
 msgstr "UV-kanaal debug"
@@ -10015,17 +9479,6 @@ msgstr "Importeren uit Scène (Transformaties Toepassen)"
 
 msgid "Update from Scene"
 msgstr "Bijwerken vanuit scène"
-
-msgid "The transform to apply to the item's mesh."
-msgstr "De transformatie om toe te passen op de mesh van het object."
-
-msgid "The transform to apply to the item's navigation mesh."
-msgstr "De transformatie om toe te passen op de navigatiemesh van het object."
-
-msgid "The texture to use as the item's preview icon in the editor."
-msgstr ""
-"De texture om te gebruiken als het voorvertoningsicoon van het object in de "
-"editor."
 
 msgid "Apply without Transforms"
 msgstr "Toepassen zonder Transformaties"
@@ -10073,7 +9526,7 @@ msgid "Target Surface:"
 msgstr "Doel Oppervlakte:"
 
 msgid "Source Mesh:"
-msgstr "Bron Mesh:"
+msgstr "Bronmesh:"
 
 msgid "Mesh Up Axis:"
 msgstr "Mesh Boven As:"
@@ -10092,239 +9545,6 @@ msgstr "Hoeveelheid:"
 
 msgid "Populate"
 msgstr "Bevolken"
-
-msgid "Transform Aborted."
-msgstr "Transformatie Afgebroken."
-
-msgid "Vertex Snap"
-msgstr "Uitlijnen met Vertex"
-
-msgid "Vertex Snap Canceled."
-msgstr "Uitlijnen met Vertex Geannuleerd."
-
-msgid "Grouped"
-msgstr "Gegroepeerd"
-
-msgid "X-Axis Transform."
-msgstr "X-As Transformatie."
-
-msgid "Y-Axis Transform."
-msgstr "Y-As Transformatie."
-
-msgid "Z-Axis Transform."
-msgstr "Z-As Transformatie."
-
-msgid "View Plane Transform."
-msgstr "Bekijk Vlak Transformatie."
-
-msgid "Vertex Snap (Snapped)"
-msgstr "Uitlijnen met Vertex (Uitgelijnd)"
-
-msgid "Keying is disabled (no key inserted)."
-msgstr "Sleutelinvoer is uitgeschakeld (geen sleutel ingevoegd)."
-
-msgid "Animation Key Inserted."
-msgstr "Animatiesleutel Ingevoegd."
-
-msgid "Rotating %s degrees."
-msgstr "Roteren %s graden."
-
-msgid ""
-"This debug draw mode is only supported when using the Forward+ or Mobile "
-"renderer."
-msgstr ""
-"Deze foutopsporingsweergavemodus wordt alleen ondersteund bij gebruik van de "
-"Vooruit+- of Mobiele renderer."
-
-msgid "This debug draw mode is only supported when using the Forward+ renderer."
-msgstr ""
-"Deze foutopsporingsweergavemodus wordt alleen ondersteund bij gebruik van de "
-"Vooruit+-renderer."
-
-msgid "CPU Time: %s ms"
-msgstr "CPU-tijd: %s ms"
-
-msgid "GPU Time: %s ms"
-msgstr "GPU-tijd: %s ms"
-
-msgid "Instantiating: %s"
-msgstr "Aan het instantiëren: %s"
-
-msgid "Top View."
-msgstr "Bovenaanzicht."
-
-msgid "Bottom View."
-msgstr "Onderaanzicht."
-
-msgid "Left View."
-msgstr "Linkeraanzicht."
-
-msgid "Right View."
-msgstr "Rechteraanzicht."
-
-msgid "Front View."
-msgstr "Vooraanzicht."
-
-msgid "Rear View."
-msgstr "Achteraanzicht."
-
-msgid "Align Transform with View"
-msgstr "Uitlijnen Transform met aanzicht"
-
-msgid "Align Rotation with View"
-msgstr "Arrangeer Rotatie naar Aanzicht"
-
-msgid "Can't drop the file..."
-msgid_plural "Can't drop the files..."
-msgstr[0] "Kan het bestand niet verwijderen..."
-msgstr[1] "Kan de bestanden niet verwijderen..."
-
-msgid "Circular dependency found at %s."
-msgstr "Circulaire afhankelijkheid gevonden bij %s."
-
-msgid "Rotate"
-msgstr "Roteren"
-
-msgid "Translate"
-msgstr "Transleren"
-
-msgid "Rotating %f degrees."
-msgstr "Roteren %f graden."
-
-msgid "Freelook Left"
-msgstr "Vrijekijk Links"
-
-msgid "Freelook Right"
-msgstr "Vrijekijk Rechts"
-
-msgid "Freelook Forward"
-msgstr "Vrijekijk Vooruit"
-
-msgid "Freelook Backwards"
-msgstr "Vrijekijk Achteruit"
-
-msgid "Freelook Up"
-msgstr "Vrijekijk Omhoog"
-
-msgid "Freelook Down"
-msgstr "Vrijekijk Omlaag"
-
-msgid "Freelook Speed Modifier"
-msgstr "Vrijekijk Snelheid Modificator"
-
-msgid "View"
-msgstr "Weergave"
-
-msgid "Perspective"
-msgstr "Perspectief"
-
-msgid "Orthogonal"
-msgstr "Orthogonaal"
-
-msgid "Auto Orthogonal Enabled"
-msgstr "Auto-orthogonaal ingeschakeld"
-
-msgid "Lock View Rotation"
-msgstr "Beeldrotatie vergrendelen"
-
-msgid "Display Normal"
-msgstr "Weergave Normaalvector"
-
-msgid "Display Wireframe"
-msgstr "Weergave Wireframe"
-
-msgid "Display Overdraw"
-msgstr "Weergave Overdraw"
-
-msgid "Display Unshaded"
-msgstr "Weergave Zonder Shading"
-
-msgid "Normal Buffer"
-msgstr "Normale Buffer"
-
-msgid "VoxelGI Albedo"
-msgstr "VoxelGI-albedo"
-
-msgid "SSAO"
-msgstr "SSAO"
-
-msgid "SSIL"
-msgstr "SSIL"
-
-msgid "VoxelGI/SDFGI Buffer"
-msgstr "VoxelGI/SDFGI-buffer"
-
-msgid "OmniLight3D Cluster"
-msgstr "OmniLight3D-cluster"
-
-msgid "SpotLight3D Cluster"
-msgstr "SpotLight3D-cluster"
-
-msgid "Decal Cluster"
-msgstr "Decal-cluster"
-
-msgid "View Environment"
-msgstr "Bekijk Omgeving"
-
-msgid "View Gizmos"
-msgstr "Gizmo's tonen"
-
-msgid "View Grid"
-msgstr "Raster Weergeven"
-
-msgid "View Information"
-msgstr "Bekijk Informatie"
-
-msgid "Half Resolution"
-msgstr "Halve Resolutie"
-
-msgid "Audio Listener"
-msgstr "Audio Luisteraar"
-
-msgid "Enable Doppler"
-msgstr "Activeer Doppler"
-
-msgid "Cinematic Preview"
-msgstr "Bioscoop Preview"
-
-msgid "Lock Transformation to X axis"
-msgstr "Transformatie op X-as vastzetten"
-
-msgid "Lock Transformation to Y axis"
-msgstr "Transformatie op Y-as vastzetten"
-
-msgid "Lock Transformation to Z axis"
-msgstr "Transformatie op Z-as vastzetten"
-
-msgid "Lock Transformation to YZ plane"
-msgstr "Transformatie op YZ-vlak vastzetten"
-
-msgid "Lock Transformation to XZ plane"
-msgstr "Transformatie op XZ-vlak vastzetten"
-
-msgid "Lock Transformation to XY plane"
-msgstr "Transformatie op XY-vlak vastzetten"
-
-msgid "Cancel Transformation"
-msgstr "Transformatie Annuleren"
-
-msgid "Begin Translate Transformation"
-msgstr "Begin Translatie-Transformatie"
-
-msgid "Begin Rotate Transformation"
-msgstr "Begin Rotatie-Transformatie"
-
-msgid "Begin Scale Transformation"
-msgstr "Begin Schaal-Transformatie"
-
-msgid "Toggle Camera Preview"
-msgstr "Camera-voorbeeld aan-/uitzetten"
-
-msgid "Pilot"
-msgstr "Piloot"
-
-msgid "View Rotation Locked"
-msgstr "Beeldrotatie vergrendeld"
 
 msgid ""
 "Hold %s to highlight a vertex on the currently selected node,\n"
@@ -10396,14 +9616,6 @@ msgstr "Voorvertoningszon Toevoegen aan Scène"
 
 msgid "Add Preview Environment to Scene"
 msgstr "Voorvertoningsomgeving Toevoegen aan Scène"
-
-msgid "Alt+RMB: Show list of all nodes at position clicked, including locked."
-msgstr ""
-"Alt+RMB: Toont een lijst van alle nodes op de aangeklikte positie, inclusief "
-"vergrendeld."
-
-msgid "%s+Drag: Rotate selected node around pivot."
-msgstr "%s+Slepen: Roteer geselecteerde knoop rondom draaipunt."
 
 msgid "%s+Drag: Use snap."
 msgstr "%s+Slepen: Uitlijnen gebruiken."
@@ -10483,6 +9695,9 @@ msgstr "Selecteermodus"
 msgid "Show List of Selectable Nodes"
 msgstr "Toon Lijst van Selecteerbare Knopen"
 
+msgid "Ruler Mode"
+msgstr "Meetlatmodus"
+
 msgid "Lock selected node, preventing selection and movement."
 msgstr ""
 "Vergrendel de geselecteerde knoop, om selectie en beweging tegen te gaan."
@@ -10517,14 +9732,8 @@ msgstr ""
 msgid "Ungroup"
 msgstr "Degroeperen"
 
-msgid "Ruler Mode"
-msgstr "Meetlatmodus"
-
 msgid "Use Local Space"
 msgstr "Gebruik Lokale Ruimte"
-
-msgid "Use Snap"
-msgstr "Uitlijnen Gebruiken"
 
 msgid "Use Trackball"
 msgstr "Trackball Gebruiken"
@@ -10541,6 +9750,24 @@ msgstr ""
 "van de kinderen ervan.\n"
 "Dit is ook van toepassing bij het bewerken van transformatie-eigenschappen in "
 "het Infopaneel."
+
+msgid "Use Snap"
+msgstr "Uitlijnen Gebruiken"
+
+msgid "Snap Vertex to Vertex"
+msgstr "Vertex Uitlijnen met Vertex"
+
+msgid "Snap Origin to Vertex"
+msgstr "Oorsprong Uitlijnen met Vertex"
+
+msgid "Snap to Mesh Vertices"
+msgstr "Uitlijnen met Mesh-vertices"
+
+msgid "Snap to Collision Vertices"
+msgstr "Uitlijnen met Botsvorm-vertices"
+
+msgid "Configure Snap..."
+msgstr "Uitlijninstellingen..."
 
 msgid ""
 "Toggle preview sunlight.\n"
@@ -10614,6 +9841,12 @@ msgstr "Focus op Oorsprongspunt"
 msgid "Focus Selection"
 msgstr "Focus op Selectie"
 
+msgid "Align Transform with View"
+msgstr "Uitlijnen Transform met aanzicht"
+
+msgid "Align Rotation with View"
+msgstr "Arrangeer Rotatie naar Aanzicht"
+
 msgid "Toggle Freelook"
 msgstr "Vrijekijk Aan-/uitzetten"
 
@@ -10635,20 +9868,14 @@ msgstr "Object Uitlijnen met Vloer"
 msgid "Transform Dialog..."
 msgstr "Transformatiedialoog..."
 
-msgid "Snap Vertex to Vertex"
-msgstr "Vertex Uitlijnen met Vertex"
+msgid "Vertex Snap"
+msgstr "Uitlijnen met Vertex"
 
-msgid "Snap Origin to Vertex"
-msgstr "Oorsprong Uitlijnen met Vertex"
+msgid "View"
+msgstr "Weergave"
 
-msgid "Snap to Mesh Vertices"
-msgstr "Uitlijnen met Mesh-vertices"
-
-msgid "Snap to Collision Vertices"
-msgstr "Uitlijnen met Botsvorm-vertices"
-
-msgid "Configure Snap..."
-msgstr "Uitlijninstellingen..."
+msgid "Textures"
+msgstr "Textures"
 
 msgid "1 Viewport"
 msgstr "1 Beeldvenster"
@@ -10673,6 +9900,9 @@ msgstr "Gizmo's"
 
 msgid "View Origin"
 msgstr "Bekijk Oorsprongspunt"
+
+msgid "View Grid"
+msgstr "Raster Weergeven"
 
 msgid "Preview Translation"
 msgstr "Vertaling voorvertonen"
@@ -10810,8 +10040,292 @@ msgstr ""
 "Houd Shift ingedrukt tijdens het klikken om ook de voorvertoningszon toe te "
 "voegen aan de huidige scène."
 
+msgid "Very Low"
+msgstr "Erg Laag"
+
+msgid "Medium"
+msgstr "Midden"
+
+msgid "Very High"
+msgstr "Erg Hoog"
+
+msgid "Save to Project Settings"
+msgstr "Opslaan in Projectinstellingen"
+
+msgid "Transform Aborted."
+msgstr "Transformatie Afgebroken."
+
+msgid "Grouped"
+msgstr "Gegroepeerd"
+
+msgid "X-Axis Transform."
+msgstr "X-As Transformatie."
+
+msgid "Y-Axis Transform."
+msgstr "Y-As Transformatie."
+
+msgid "Z-Axis Transform."
+msgstr "Z-As Transformatie."
+
+msgid "View Plane Transform."
+msgstr "Bekijk Vlak Transformatie."
+
+msgid "Vertex Snap (Snapped)"
+msgstr "Uitlijnen met Vertex (Uitgelijnd)"
+
+msgid "Keying is disabled (no key inserted)."
+msgstr "Sleutelinvoer is uitgeschakeld (geen sleutel ingevoegd)."
+
+msgid "Animation Key Inserted."
+msgstr "Animatiesleutel Ingevoegd."
+
+msgid "Rotating %s degrees."
+msgstr "Roteren %s graden."
+
+msgid ""
+"This debug draw mode is only supported when using the Forward+ or Mobile "
+"renderer."
+msgstr ""
+"Deze foutopsporingsweergavemodus wordt alleen ondersteund bij gebruik van de "
+"Vooruit+- of Mobiele renderer."
+
+msgid "This debug draw mode is only supported when using the Forward+ renderer."
+msgstr ""
+"Deze foutopsporingsweergavemodus wordt alleen ondersteund bij gebruik van de "
+"Vooruit+-renderer."
+
+msgid "Following %s"
+msgstr "Volg %s"
+
+msgid "X: %s"
+msgstr "X: %s"
+
+msgid "Y: %s"
+msgstr "Y: %s"
+
+msgid "Z: %s"
+msgstr "Z: %s"
+
+msgid "Size: %s (%.1fMP)"
+msgstr "Grootte: %s (%.1fMP)"
+
+msgid "Objects: %d"
+msgstr "Objecten: %d"
+
+msgid "Primitives: %d"
+msgstr "Primitieven: %d"
+
+msgid "Draw Calls: %d"
+msgstr "Tekenaanroepingen: %d"
+
+msgid "CPU Time: %s ms"
+msgstr "CPU-tijd: %s ms"
+
+msgid "GPU Time: %s ms"
+msgstr "GPU-tijd: %s ms"
+
+msgid "FPS: %d"
+msgstr "FPS: %d"
+
+msgid "Translating: %s"
+msgstr "Translatie: %s"
+
+msgid "Instantiating: %s"
+msgstr "Aan het instantiëren: %s"
+
+msgid "Top View."
+msgstr "Bovenaanzicht."
+
+msgid "Bottom View."
+msgstr "Onderaanzicht."
+
+msgid "Left View."
+msgstr "Linkeraanzicht."
+
+msgid "Right View."
+msgstr "Rechteraanzicht."
+
+msgid "Front View."
+msgstr "Vooraanzicht."
+
+msgid "Rear View."
+msgstr "Achteraanzicht."
+
+msgid "Set Material Override"
+msgstr "Materiaaloverschrijving Instellen"
+
+msgid "Error instantiating scene from %s."
+msgstr "Fout bij het instantiëren van scène vanaf %s."
+
+msgid "This script is not a valid node."
+msgstr "Dit script is geen geldige knoop."
+
+msgid "Circular dependency found at %s."
+msgstr "Circulaire afhankelijkheid gevonden bij %s."
+
+msgid "File format is not supported."
+msgstr "Bestandsformaat wordt niet ondersteund."
+
+msgid "[b]Hold Shift:[/b] Add as child of selected node."
+msgstr ""
+"[b]Shift ingedrukt houden:[/b] Als kind van geselecteerde knoop toevoegen."
+
+msgid "[b]Hold Shift:[/b] Add as children of selected node."
+msgstr ""
+"[b]Shift ingedrukt houden:[/b] Als kinderen van geselecteerde knoop toevoegen."
+
+msgid "[b]Hold %s:[/b] Add as child of root node."
+msgstr "[b]%s ingedrukt houden:[/b] Als kind van wortelknoop toevoegen."
+
+msgid "[b]Hold %s:[/b] Add as children of root node."
+msgstr "[b]%s ingedrukt houden:[/b] Als kinderen van wortelknoop toevoegen."
+
+msgid "Rotate"
+msgstr "Roteren"
+
+msgid "Translate"
+msgstr "Transleren"
+
+msgid "Rotating %f degrees."
+msgstr "Roteren %f graden."
+
+msgid "Freelook Left"
+msgstr "Vrijekijk Links"
+
+msgid "Freelook Right"
+msgstr "Vrijekijk Rechts"
+
+msgid "Freelook Forward"
+msgstr "Vrijekijk Vooruit"
+
+msgid "Freelook Backwards"
+msgstr "Vrijekijk Achteruit"
+
+msgid "Freelook Up"
+msgstr "Vrijekijk Omhoog"
+
+msgid "Freelook Down"
+msgstr "Vrijekijk Omlaag"
+
+msgid "Freelook Speed Modifier"
+msgstr "Vrijekijk Snelheid Modificator"
+
+msgid "Perspective"
+msgstr "Perspectief"
+
+msgid "Orthogonal"
+msgstr "Orthogonaal"
+
+msgid "Auto Orthogonal Enabled"
+msgstr "Auto-orthogonaal ingeschakeld"
+
+msgid "Lock View Rotation"
+msgstr "Beeldrotatie vergrendelen"
+
+msgid "Display Normal"
+msgstr "Weergave Normaalvector"
+
+msgid "Display Wireframe"
+msgstr "Weergave Wireframe"
+
+msgid "Display Overdraw"
+msgstr "Weergave Overdraw"
+
+msgid "Display Lighting"
+msgstr "Weergave Belichting"
+
+msgid "Display Unshaded"
+msgstr "Weergave Zonder Shading"
+
+msgid "Normal Buffer"
+msgstr "Normaalbuffer"
+
+msgid "Shadow Atlas"
+msgstr "Schaduwatlas"
+
+msgid "VoxelGI Albedo"
+msgstr "VoxelGI-albedo"
+
+msgid "SSAO"
+msgstr "SSAO"
+
+msgid "SSIL"
+msgstr "SSIL"
+
+msgid "VoxelGI/SDFGI Buffer"
+msgstr "VoxelGI/SDFGI-buffer"
+
+msgid "OmniLight3D Cluster"
+msgstr "OmniLight3D-cluster"
+
+msgid "SpotLight3D Cluster"
+msgstr "SpotLight3D-cluster"
+
+msgid "Decal Cluster"
+msgstr "Decal-cluster"
+
+msgid "View Environment"
+msgstr "Bekijk Omgeving"
+
+msgid "View Gizmos"
+msgstr "Gizmo's tonen"
+
+msgid "View Information"
+msgstr "Bekijk Informatie"
+
+msgid "Half Resolution"
+msgstr "Halve Resolutie"
+
+msgid "Audio Listener"
+msgstr "Audio Luisteraar"
+
+msgid "Enable Doppler"
+msgstr "Activeer Doppler"
+
+msgid "Cinematic Preview"
+msgstr "Bioscoop Preview"
+
+msgid "Lock Transformation to X axis"
+msgstr "Transformatie op X-as vastzetten"
+
+msgid "Lock Transformation to Y axis"
+msgstr "Transformatie op Y-as vastzetten"
+
+msgid "Lock Transformation to Z axis"
+msgstr "Transformatie op Z-as vastzetten"
+
+msgid "Lock Transformation to YZ plane"
+msgstr "Transformatie op YZ-vlak vastzetten"
+
+msgid "Lock Transformation to XZ plane"
+msgstr "Transformatie op XZ-vlak vastzetten"
+
+msgid "Lock Transformation to XY plane"
+msgstr "Transformatie op XY-vlak vastzetten"
+
+msgid "Cancel Transformation"
+msgstr "Transformatie Annuleren"
+
+msgid "Begin Translate Transformation"
+msgstr "Begin Translatie-Transformatie"
+
+msgid "Begin Rotate Transformation"
+msgstr "Begin Rotatie-Transformatie"
+
+msgid "Begin Scale Transformation"
+msgstr "Begin Schaal-Transformatie"
+
+msgid "Toggle Camera Preview"
+msgstr "Camera-voorbeeld aan-/uitzetten"
+
+msgid "Pilot"
+msgstr "Piloot"
+
+msgid "View Rotation Locked"
+msgstr "Beeldrotatie vergrendeld"
+
 msgid "Generate Visibility AABB"
-msgstr "Genereer Zichtbaarheid AABB"
+msgstr "Genereer Zichtbaarheids-AABB"
 
 msgid "\"%s\" doesn't contain geometry."
 msgstr "\"%s\" bevat geen geometrie."
@@ -10820,7 +10334,7 @@ msgid "\"%s\" doesn't contain face geometry."
 msgstr "\"%s\" bevat geen vlak geometrie."
 
 msgid "Create Emission Points From Node"
-msgstr "Produceer emissiepunt vanuit knoop"
+msgstr "Emissiepunten Aanmaken Uit Knoop"
 
 msgid "The geometry's faces don't contain any area."
 msgstr "De vlakken van de geometrie bevatten geen enkel gebied."
@@ -10845,6 +10359,9 @@ msgstr "Oppervlakte Punten"
 
 msgid "Surface Points+Normal (Directed)"
 msgstr "Oppervlakte Punten+Normaal (Gericht)"
+
+msgid "Create Emission Points"
+msgstr "Emissiepunten Aanmaken"
 
 msgid "GPUParticles3D"
 msgstr "GPUParticles3D"
@@ -10967,9 +10484,6 @@ msgstr "Primaire Lijn Elke:"
 msgid "X Primary Step"
 msgstr "X Primaire Stapgrootte"
 
-msgid "steps"
-msgstr "stappen"
-
 msgid "Y Primary Step"
 msgstr "Y Primaire Stapgrootte"
 
@@ -10981,44 +10495,6 @@ msgstr "Rotatie Stap:"
 
 msgid "Scale Step:"
 msgstr "Schaal stap:"
-
-msgid ""
-"Children of a container get their position and size determined only by their "
-"parent."
-msgstr ""
-"Voor kinderen van een Container wordt de positie en grootte alleen door de "
-"ouder bepaald."
-
-msgid "Move Node(s) to Position"
-msgstr "Verplaats Kno(o)p(en) naar Positie"
-
-msgid "Move Vertical Guide"
-msgstr "Verplaats verticale gids"
-
-msgid "Create Vertical Guide"
-msgstr "Maak nieuwe verticale gids"
-
-msgid "Remove Vertical Guide"
-msgstr "Verwijder de verticale gids"
-
-msgid "Move Horizontal Guide"
-msgstr "Verplaats de horizontale gids"
-
-msgid "Create Horizontal Guide"
-msgstr "Maak nieuwe horizontale gids"
-
-msgid "Remove Horizontal Guide"
-msgstr "Verwijder de horizontale gids"
-
-msgid "Create Horizontal and Vertical Guides"
-msgstr "Maak nieuwe horizontale en verticale gidsen"
-
-msgid ""
-"Can't modify anchor offsets when the parent has a size of 0. Disable the "
-"anchors mode in the toolbar."
-msgstr ""
-"Kan ankerverschuivingen niet aanpassen als de ouder een grootte van 0 heeft. "
-"Schakel de ankermodus uit in de werkbalk."
 
 msgid "Add 2D Node Here..."
 msgstr "Hier 2D Knoop Toevoegen..."
@@ -11032,35 +10508,11 @@ msgstr "Kno(o)p(en) Hier Plakken"
 msgid "Move Node(s) Here"
 msgstr "Kno(o)p(en) Hier Naartoe Verplaatsen"
 
-msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
-msgstr "CanvasItem \"%s\" draaipunt verschuiving instellen als (%d, %d)"
+msgid "Paste Node(s) at Position"
+msgstr "Kno(o)p(en) Plakken op Positie"
 
-msgid "Rotate %d CanvasItems"
-msgstr "%d CanvasItems roteren"
-
-msgid "Rotate CanvasItem \"%s\" to %d degrees"
-msgstr "CanvasItem \"%s\" roteren tot %d graden"
-
-msgid "Move CanvasItem \"%s\" Anchor"
-msgstr "Verplaats Anker van CanvasItem \"%s\""
-
-msgid "Scale Node2D \"%s\" to (%s, %s)"
-msgstr "Node2D \"%s\" verschalen naar (%s, %s)"
-
-msgid "Resize Control \"%s\" to (%d, %d)"
-msgstr "Control \"%s\" vergrootten tot (%d, %d)"
-
-msgid "Scale %d CanvasItems"
-msgstr "Schaal %d CanvasItems"
-
-msgid "Scale CanvasItem \"%s\" to (%s, %s)"
-msgstr "Schaal CanvasItem \"%s\" naar (%s, %s)"
-
-msgid "Move %d CanvasItems"
-msgstr "Verplaats %d CanvasItems"
-
-msgid "Move CanvasItem \"%s\" to (%d, %d)"
-msgstr "CanvasItem \"%s\" naar (%d, %d) verplaatsen"
+msgid "Move Node(s) to Position"
+msgstr "Verplaats Kno(o)p(en) naar Positie"
 
 msgid "px"
 msgstr "px"
@@ -11077,21 +10529,6 @@ msgstr "Roteren:"
 msgid "Scaling:"
 msgstr "Schaal:"
 
-msgid "Alt+Drag: Move selected node."
-msgstr "Alt+slepen: Geselecteerde node verplaatsen."
-
-msgid "%s+Alt+Drag: Scale selected node."
-msgstr "%s+Alt+Slepen: Geselecteerde knoop schalen."
-
-msgid "Shift: Scale proportionally."
-msgstr "Shift: Proportioneel schalen."
-
-msgid ""
-"You can also use Pan View shortcut (Space by default) to pan in any mode."
-msgstr ""
-"Je kunt ook de \"Weergave Pannen\"-sneltoets gebruiken (standaard Spatie) om "
-"in elke modus te pannen."
-
 msgid "Paste Pose"
 msgstr "Plak Houding"
 
@@ -11107,8 +10544,17 @@ msgstr "Naar 6.25% zoomen"
 msgid "Zoom to 12.5%"
 msgstr "Naar 12.5% zoomen"
 
+msgid "Zoom to 25%"
+msgstr "Naar 25% zoomen"
+
+msgid "Zoom to 50%"
+msgstr "Naar 50% zoomen"
+
 msgid "Zoom to 1600%"
 msgstr "Zoom naar 1600%"
+
+msgid "Center View"
+msgstr "Weergave centreren"
 
 msgid "Scene Paint Mode"
 msgstr "Scèneschildermodus"
@@ -11121,6 +10567,14 @@ msgstr "Draaipunt Veranderen"
 
 msgid "Pan Mode"
 msgstr "Panmodus"
+
+msgid ""
+"Groups the selected node with its children. This causes the parent to be "
+"selected when any child node is clicked in 2D and 3D view."
+msgstr ""
+"Groepeert de geselecteerde knoop met zijn kinderen. Dit zorgt ervoor dat de "
+"ouder wordt geselecteerd als er op een kindknoop wordt geklikt in 2D- en 3D-"
+"weergave."
 
 msgid "Use Smart Snap"
 msgstr "Slim Uitlijnen Gebruiken"
@@ -11164,14 +10618,6 @@ msgstr "Uitlijnen met Gidslijnen"
 msgid "Smart Snapping"
 msgstr "Slim Uitlijnen"
 
-msgid ""
-"Groups the selected node with its children. This causes the parent to be "
-"selected when any child node is clicked in 2D and 3D view."
-msgstr ""
-"Groepeert de geselecteerde knoop met zijn kinderen. Dit zorgt ervoor dat de "
-"ouder wordt geselecteerd als er op een kindknoop wordt geklikt in 2D- en 3D-"
-"weergave."
-
 msgid "Skeleton Options"
 msgstr "Skeletinstellingen"
 
@@ -11204,6 +10650,9 @@ msgstr "Oorsprong tonen"
 
 msgid "Show Viewport"
 msgstr "Beeldvenster tonen"
+
+msgid "Show Information"
+msgstr "Informatie Tonen"
 
 msgid "Transformation"
 msgstr "Transformatie"
@@ -11274,13 +10723,6 @@ msgstr "Dit bestandsformaat wordt niet ondersteund."
 msgid "Instantiating: "
 msgstr "Instantiëren: "
 
-msgid ""
-"All selected CanvasItems are either invisible or locked in some way and can't "
-"be transformed."
-msgstr ""
-"Alle geselecteerde CanvasItems zijn ofwel onzichtbaar, ofwel op de een of "
-"andere manier vergrendeld en kunnen niet worden getransformeerd."
-
 msgid "Method in target node must be specified."
 msgstr "Methode in doelknoop moet opgegeven worden."
 
@@ -11346,6 +10788,12 @@ msgstr "Ontvangende methode:"
 
 msgid "Receiver Method"
 msgstr "Ontvangende methode"
+
+msgid "Pick"
+msgstr "Kiezen"
+
+msgid "Advanced"
+msgstr "Geavanceerd"
 
 msgid "Deferred"
 msgstr "Uitgesteld"
@@ -11460,6 +10908,12 @@ msgstr "Uitvloeien"
 msgid "Smoothstep"
 msgstr "Vloeiend"
 
+msgid "Toggle Grid Snap"
+msgstr "Uitlijnen met Raster Aan/-uitschakelen"
+
+msgid "Snap Step"
+msgstr "Stapgrootte Uitlijning"
+
 msgid "Play This Scene"
 msgstr "Deze scène afspelen"
 
@@ -11543,6 +10997,9 @@ msgstr "Aangepast"
 
 msgid "Expand"
 msgstr "Uitvouwen"
+
+msgid "Maximize"
+msgstr "Maximaliseren"
 
 msgid "Top Left"
 msgstr "Links Boven"
@@ -11667,58 +11124,66 @@ msgstr "Marges voorvertoningsraster aan-/uitzetten."
 msgid "Styleboxes"
 msgstr "StyleBoxen"
 
-msgid "1 color"
-msgid_plural "{num} colors"
-msgstr[0] "1 kleur"
-msgstr[1] "{num} kleuren"
+msgid "%d color"
+msgid_plural "%d colors"
+msgstr[0] "%d kleur"
+msgstr[1] "%d kleuren"
 
 msgid "No colors found."
 msgstr "Geen kleuren gevonden."
 
-msgid "1 constant"
-msgid_plural "{num} constants"
-msgstr[0] "1 constante"
-msgstr[1] "{num} constantes"
+msgid "%d constant"
+msgid_plural "%d constants"
+msgstr[0] "%d constante"
+msgstr[1] "%d constantes"
 
 msgid "No constants found."
 msgstr "Geen constantes gevonden."
 
-msgid "1 font"
-msgid_plural "{num} fonts"
-msgstr[0] "1 lettertype"
-msgstr[1] "{num} lettertypes"
+msgid "%d font"
+msgid_plural "%d fonts"
+msgstr[0] "%d lettertype"
+msgstr[1] "%d lettertypes"
 
 msgid "No fonts found."
 msgstr "Geen lettertypes gevonden."
 
-msgid "1 font size"
-msgid_plural "{num} font sizes"
-msgstr[0] "1 lettergrootte"
-msgstr[1] "{num} lettergroottes"
+msgid "%d font size"
+msgid_plural "%d font sizes"
+msgstr[0] "%d lettergrootte"
+msgstr[1] "%d lettergroottes"
 
 msgid "No font sizes found."
 msgstr "Geen lettergroottes gevonden."
 
-msgid "1 icon"
-msgid_plural "{num} icons"
-msgstr[0] "1 icoon"
-msgstr[1] "{num} iconen"
+msgid "%d icon"
+msgid_plural "%d icons"
+msgstr[0] "%d icoon"
+msgstr[1] "%d iconen"
 
 msgid "No icons found."
 msgstr "Geen iconen gevonden."
 
-msgid "1 stylebox"
-msgid_plural "{num} styleboxes"
-msgstr[0] "1 StyleBox"
-msgstr[1] "{num} StyleBoxen"
+msgid "%d stylebox"
+msgid_plural "%d styleboxes"
+msgstr[0] "%d StyleBox"
+msgstr[1] "%d StyleBoxen"
 
 msgid "No styleboxes found."
 msgstr "Geen StyleBoxen gevonden."
 
-msgid "{num} currently selected"
-msgid_plural "{num} currently selected"
-msgstr[0] "{num} nu geselecteerd"
-msgstr[1] "{num} nu geselecteerd"
+msgid "%d sound"
+msgid_plural "%d sounds"
+msgstr[0] "%d geluid"
+msgstr[1] "%d geluiden"
+
+msgid "No sounds found."
+msgstr "Geen geluiden gevonden."
+
+msgid "%d currently selected"
+msgid_plural "%d currently selected"
+msgstr[0] "%d nu geselecteerd"
+msgstr[1] "%d nu geselecteerd"
 
 msgid "Nothing was selected for the import."
 msgstr "Er is niets geselecteerd voor de import."
@@ -12270,6 +11735,9 @@ msgstr "Plaatsvervanger"
 msgid "Node name."
 msgstr "Knoopnaam."
 
+msgid "Node's parent name, if available."
+msgstr "Naam van ouderknoop, indien beschikbaar."
+
 msgid "Node type."
 msgstr "Knooptype."
 
@@ -12298,6 +11766,9 @@ msgstr "Beginwaarde voor de teller."
 msgid "Step"
 msgstr "Stap"
 
+msgid "Amount by which counter is incremented for each node."
+msgstr "Hoeveelheid waarmee de teller voor iedere knoop opgehoogd wordt."
+
 msgid "Padding"
 msgstr "Vulling"
 
@@ -12305,8 +11776,11 @@ msgid ""
 "Minimum number of digits for the counter.\n"
 "Missing digits are padded with leading zeros."
 msgstr ""
-"Minimum aantal nummers voor de teller.\n"
+"Minimum aantal cijfers voor de teller.\n"
 "Missende cijfers worden met voorloopnullen opgevuld."
+
+msgid "Minimum number of digits for the counter."
+msgstr "Minimum aantal cijfers voor de teller."
 
 msgid "Post-Process"
 msgstr "Post-Process"
@@ -12398,6 +11872,9 @@ msgstr "Worteltype:"
 msgid "Other Type"
 msgstr "Ander Type"
 
+msgid "Select Node"
+msgstr "Knoop selecteren"
+
 msgid "Scene Name:"
 msgstr "Scènenaam:"
 
@@ -12459,9 +11936,10 @@ msgstr[0] "Node heeft een connectie."
 msgstr[1] "Node heeft {num} connecties."
 
 msgid "Node is in this group:"
-msgid_plural "Node is in the following groups:"
-msgstr[0] "Knoop is in deze groep:"
-msgstr[1] "Knoop is in de volgende groepen:"
+msgstr "Knoop is in deze groep:"
+
+msgid "Node is in the following groups:"
+msgstr "Knoop is in de volgende groepen:"
 
 msgid "Click to show signals dock."
 msgstr "Klik om signalenpaneel te tonen."
@@ -12491,6 +11969,13 @@ msgid ""
 msgstr ""
 "Knoop is vergrendeld.\n"
 "Klik om te ontgrendelen."
+
+msgid ""
+"Children are not selectable.\n"
+"Click to make them selectable."
+msgstr ""
+"Kinderen zijn niet selecteerbaar.\n"
+"Klik om ze selecteerbaar te maken."
 
 msgid ""
 "AnimationPlayer is pinned.\n"
@@ -12564,6 +12049,12 @@ msgstr "(leeg)"
 msgid "ERROR: Couldn't load frame resource!"
 msgstr "FOUT: Kan framebron niet laden!"
 
+msgid "Paste Frame(s)"
+msgstr "Frame(s) Plakken"
+
+msgid "Paste Texture"
+msgstr "Texture plakken"
+
 msgid "Add Empty"
 msgstr "Lege Toevoegen"
 
@@ -12600,6 +12091,9 @@ msgstr "Animatie Kopiëren"
 msgid "Delete Animation"
 msgstr "Animatie wissen"
 
+msgid "%s FPS"
+msgstr "%s FPS"
+
 msgid "Animation Speed"
 msgstr "Animatiesnelheid"
 
@@ -12610,7 +12104,16 @@ msgid "This resource does not have any animations."
 msgstr "Deze bron heeft geen animaties."
 
 msgid "Animation Frames:"
-msgstr "Animatiebeelden:"
+msgstr "Animatieframes:"
+
+msgid "Load"
+msgstr "Laden"
+
+msgid "Empty Before"
+msgstr "Leeg Voor"
+
+msgid "Empty After"
+msgstr "Leeg Na"
 
 msgid "Delete Frame"
 msgstr "Frame Verwijderen"
@@ -12629,6 +12132,12 @@ msgstr "Frames toevoegen uit Sprite Sheet"
 
 msgid "Copy Frame(s)"
 msgstr "Frame(s) Kopiëren"
+
+msgid "Move Frame Left"
+msgstr "Verplaats Frame naar Links"
+
+msgid "Move Frame Right"
+msgstr "Verplaats Frame naar Rechts"
 
 msgid "Select Frames"
 msgstr "Frames selecteren"
@@ -12732,6 +12241,9 @@ msgstr "Uitlijnmodus:"
 msgid "Pixel Snap"
 msgstr "Uitlijnen met Pixels"
 
+msgid "Grid Snap"
+msgstr "Uitlijnen met Raster"
+
 msgid "Step:"
 msgstr "Stap:"
 
@@ -12744,56 +12256,46 @@ msgstr "Regio bewerken"
 msgid "Write your logic in the _run() method."
 msgstr "Schrijf je logica in de _run()-methode."
 
-msgid "Replace in Files"
-msgstr "In bestanden vervangen"
+msgid "I understand the risk"
+msgstr "Ik begrijp het risico"
 
 msgid "Find in Files"
 msgstr "In bestanden vinden"
 
-msgid "Find:"
-msgstr "Zoeken:"
-
-msgid "Folder:"
-msgstr "Map:"
+msgid "Folder"
+msgstr "Map"
 
 msgid "Select Folder"
 msgstr "Map selecteren"
 
-msgid "Includes:"
-msgstr "Meegenomen:"
-
-msgid "Include the files with the following expressions. Use \",\" to separate."
-msgstr ""
-"Neem bestanden mee met de volgende expressies. Gebruik \",\" als scheiding."
-
-msgid "example: scripts,scenes/*/test.gd"
-msgstr "voorbeeld: scripts,scenes/*/test.gd"
-
-msgid "Excludes:"
-msgstr "Uitgesloten:"
+msgid "Excludes"
+msgstr "Uitgesloten"
 
 msgid "Exclude the files with the following expressions. Use \",\" to separate."
 msgstr ""
 "Sluit bestanden uit met de volgende expressies. Gebruik \",\" als scheiding."
 
-msgid "example: res://addons,scenes/test/*.gd"
-msgstr "voorbeeld: res://addons,scenes/test/*.gd"
+msgid "Example: res://addons,scenes/test/*.gd"
+msgstr "Voorbeeld: res://addons,scenes/test/*.gd"
 
-msgid "Filters:"
-msgstr "Filters:"
-
-msgid ""
-"Include the files with the following extensions. Add or remove them in "
-"ProjectSettings."
+msgid "Include the files with the following expressions. Use \",\" to separate."
 msgstr ""
-"Neem bestanden mee met de volgende extensies. Verwijder of voeg ze toe in de "
-"projectinstellingen."
+"Neem bestanden mee met de volgende expressies. Gebruik \",\" als scheiding."
 
-msgid "Find..."
-msgstr "Zoeken…"
+msgid "Example: scripts,scenes/*/test.gd"
+msgstr "Voorbeeld: scripts,scenes/*/test.gd"
 
-msgid "Replace..."
-msgstr "Vervangen…"
+msgid "Rename Symbol"
+msgstr "Symbool Hernoemen"
+
+msgid "Symbol to Rename"
+msgstr "Symbool om te Hernoemen"
+
+msgid "New Name"
+msgstr "Nieuwe Naam"
+
+msgid "Rename Selected"
+msgstr "Geselecteerde Hernoemen"
 
 msgid "Searching..."
 msgstr "Bezig met zoeken…"
@@ -12813,18 +12315,14 @@ msgstr "%d overeenkomsten in %d bestand"
 msgid "%d matches in %d files"
 msgstr "%d overeenkomsten in %d bestanden"
 
-msgid "Keep Results"
-msgstr "Resultaten behouden"
+msgid "Find:"
+msgstr "Zoeken:"
 
-msgid "Keep these results and show subsequent results in a new window"
-msgstr ""
-"Deze resultaten behouden en volgende resultaten in een nieuw venster openen"
+msgid "Rename: %s"
+msgstr "Hernoemen: %s"
 
-msgid "Replace all (no undo)"
-msgstr "Alles vervangen (niet ongedaan te maken)"
-
-msgid "Toggle Search Results Bottom Panel"
-msgstr "Onderste zoekresultatenpaneel aan-/uitzetten"
+msgid "Find: %s"
+msgstr "Zoeken: %s"
 
 msgid "Path is empty."
 msgstr "Pad is leeg."
@@ -12840,9 +12338,6 @@ msgstr "Naam begint met een punt."
 
 msgid "Path is not local."
 msgstr "Pad is niet lokaal."
-
-msgid "Base path is invalid."
-msgstr "Basispad is ongeldig."
 
 msgid "A directory with the same name exists."
 msgstr "Een map met dezelfde naam bestaat al."
@@ -12876,6 +12371,9 @@ msgstr "%s overerven"
 
 msgid "Inherit"
 msgstr "Overerven"
+
+msgid "Base path is invalid, the target folder will be created automatically."
+msgstr "Basispad is ongeldig; de doelmap wordt automatisch aangemaakt."
 
 msgid "Invalid path."
 msgstr "Ongeldig pad."
@@ -12969,6 +12467,21 @@ msgstr "Bladwijzers"
 msgid "Emoji & Symbols"
 msgstr "Emoji & symbolen"
 
+msgid "Open File in Inspector"
+msgstr "Bestand in het infopaneel openen"
+
+msgid "Unsaved file."
+msgstr "Onopgeslagen bestand."
+
+msgid "%s Class Reference"
+msgstr "%s Klassereferentie"
+
+msgid "Filter Documents"
+msgstr "Documenten Filteren"
+
+msgid "Toggle alphabetical sorting of the method list."
+msgstr "Alfabetisch sorteren van de methodelijst aan-/uitzetten."
+
 msgid "(truncated)"
 msgstr "(afgesneden)"
 
@@ -13036,9 +12549,6 @@ msgstr "Thema importeren"
 msgid "Save Theme As..."
 msgstr "Thema opslaan als..."
 
-msgid "Make the script editor floating."
-msgstr "De scripteditor zwevend maken."
-
 msgid "Open '%s' in Godot online documentation."
 msgstr "\"%s\" in de Godot-onlinedocumentatie openen."
 
@@ -13051,11 +12561,8 @@ msgstr "Onlinedocumentatie"
 msgid "Open Godot online documentation."
 msgstr "Godot-onlinedocumentatie openen."
 
-msgid "Unsaved file."
-msgstr "Onopgeslagen bestand."
-
-msgid "%s Class Reference"
-msgstr "%s Klassereferentie"
+msgid "Find..."
+msgstr "Zoeken…"
 
 msgid "Find Next"
 msgstr "Volgende zoeken"
@@ -13063,20 +12570,20 @@ msgstr "Volgende zoeken"
 msgid "Find Previous"
 msgstr "Vorige zoeken"
 
-msgid "Filter Scripts"
-msgstr "Scripts filteren"
+msgid "Sort Documents"
+msgstr "Documenten sorteren"
 
-msgid "Toggle alphabetical sorting of the method list."
-msgstr "Alfabetisch sorteren van de methodelijst aan-/uitzetten."
+msgid "Move Document Up"
+msgstr "Document Omhoog Verplaatsen"
 
-msgid "Sort"
-msgstr "Sorteren"
+msgid "Move Document Down"
+msgstr "Document Omlaag Verplaatsen"
 
 msgid "Next Script"
-msgstr "Volgende script"
+msgstr "Volgende Script"
 
-msgid "Open..."
-msgstr "Openen…"
+msgid "Previous Script"
+msgstr "Vorig Script"
 
 msgid "Save All"
 msgstr "Alles opslaan"
@@ -13096,12 +12603,6 @@ msgstr "Geschiedenis Vorige"
 msgid "History Next"
 msgstr "Geschiedenis Volgende"
 
-msgid "Import Theme..."
-msgstr "Thema importeren..."
-
-msgid "Reload Theme"
-msgstr "Thema herladen"
-
 msgid "Close All"
 msgstr "Alles sluiten"
 
@@ -13111,8 +12612,20 @@ msgstr "Tabbladen hieronder sluiten"
 msgid "Close Docs"
 msgstr "Documentatie sluiten"
 
-msgid "Navigate to script list."
-msgstr "Naar scriptlijst gaan."
+msgid "Toggle Files Panel"
+msgstr "Bestandspaneel aan-/uitzetten"
+
+msgid "Import Theme..."
+msgstr "Thema importeren..."
+
+msgid "Reload Theme"
+msgstr "Thema herladen"
+
+msgid "Open..."
+msgstr "Openen…"
+
+msgid "Load Shader File..."
+msgstr "Laad Shader Bestand..."
 
 msgid "Search the reference documentation."
 msgstr "Referentiedocumentatie doorzoeken."
@@ -13126,23 +12639,14 @@ msgstr "Naar volgend bewerkt document gaan."
 msgid "Discard"
 msgstr "Verwerpen"
 
-msgid "Script Editor"
-msgstr "Scripteditor"
-
-msgid "There are unsaved changes in the following built-in script(s):"
-msgstr "Er zijn onopgeslagen wijzigingen in de volgende ingebouwde script(s):"
-
-msgid "Save changes to the following script(s) before quitting?"
-msgstr "Wijzigingen aan de volgende script(s) opslaan voor het afsluiten?"
+msgid "Save changes to the following file(s) before quitting?"
+msgstr "Wijzigen aan de volgende bestand(en) opslaan voor het afsluiten?"
 
 msgid "Reopen Closed Script"
 msgstr "Gesloten script heropenen"
 
 msgid "Clear Recent Scripts"
 msgstr "'Recente Scripts' wissen"
-
-msgid "Replace in Files..."
-msgstr "In bestanden vervangen..."
 
 msgid "Uppercase"
 msgstr "Hoofdletters"
@@ -13188,41 +12692,6 @@ msgstr "UID-pad"
 
 msgid "file path"
 msgstr "bestandspad"
-
-msgid "Drop file path."
-msgid_plural "Drop file paths."
-msgstr[0] "Bestandspad invoegen."
-msgstr[1] "Bestandspaden invoegen."
-
-msgid "Hold %s: Add const preload by %s."
-msgid_plural "Hold %s: Add const preloads by %s."
-msgstr[0] "%s inhouden: const preload met %s invoegen."
-msgstr[1] "%s inhouden: const preloads met %s invoegen."
-
-msgid "Hold %s+Shift: Add const preload by %s."
-msgid_plural "Hold %s+Shift: Add const preloads by %s."
-msgstr[0] "%s+Shift inhouden: const preload met %s invoegen."
-msgstr[1] "%s+Shift inhouden: const preloads met %s invoegen."
-
-msgid "Hold Alt: Add @export var pointing to the resource."
-msgid_plural "Hold Alt: Add @export vars pointing to the resources."
-msgstr[0] "Alt inhouden: @export var met deze bron invoegen."
-msgstr[1] "Alt inhouden: @export vars met deze bronnen invoegen."
-
-msgid "Drop node path."
-msgid_plural "Drop node paths."
-msgstr[0] "Nodepad invoegen."
-msgstr[1] "Nodepaden invoegen."
-
-msgid "Hold %s: Add @onready var pointing to the node path."
-msgid_plural "Hold %s: Add @onready vars pointing to the node paths."
-msgstr[0] "%s inhouden: @onready var met dit nodepad invoegen."
-msgstr[1] "%s inhouden: @onready vars met deze nodepaden invoegen."
-
-msgid "Hold Alt: Add @export var pointing to the node."
-msgid_plural "Hold Alt: Add @export vars pointing to the nodes."
-msgstr[0] "Alt inhouden: @export var met deze node invoegen."
-msgstr[1] "Alt inhouden: @export vars met deze nodes invoegen."
 
 msgid "Drop property path."
 msgstr "Eigenschappad invoegen."
@@ -13298,6 +12767,9 @@ msgstr "Insprong in Tabs omzetten"
 msgid "Auto Indent"
 msgstr "Automatisch inspringen"
 
+msgid "Replace..."
+msgstr "Vervangen…"
+
 msgid "Show Tooltip"
 msgstr "Tooltip tonen"
 
@@ -13354,6 +12826,9 @@ msgstr "Markdown"
 
 msgid "ConfigFile"
 msgstr "ConfigFile"
+
+msgid "GDShader"
+msgstr "GDShader"
 
 msgid ""
 "Invalid action name. It cannot be empty nor contain '/', ':', '=', '\\' or "
@@ -13481,6 +12956,17 @@ msgstr "Pad naar het bestand van de autoload. Dubbelklik om het te openen."
 msgid "Global Variable"
 msgstr "Globale variabele"
 
+msgid "If enabled, this autoload can be accessed in scripts using its name."
+msgstr ""
+"Indien ingeschakeld kan deze autoload worden aangesproken in scripts via "
+"diens naam."
+
+msgid "Autoload name is valid."
+msgstr "Autoload-naam is geldig."
+
+msgid "2D Engine"
+msgstr "2D-engine"
+
 msgid "3D Engine"
 msgstr "3D-engine"
 
@@ -13492,6 +12978,9 @@ msgstr "Navigatie (3D)"
 
 msgid "Accessibility Support (AccessKit)"
 msgstr "Toegankelijkheidsondersteuning (AccessKit)"
+
+msgid "Improved Gamepad Support (SDL)"
+msgstr "Verbeterde Gamepad-ondersteuning (SDL)"
 
 msgid "XR"
 msgstr "XR"
@@ -13566,6 +13055,13 @@ msgid "Multi-channel Signed Distance Field Font Rendering"
 msgstr "Lettertyperendering met Multi-channel Signed Distance Field"
 
 msgid ""
+"2D Nodes for 2D games. Does not include Control nodes, which are always "
+"available."
+msgstr ""
+"2D-knopen voor 2D games. Hier vallen Control-knopen niet onder, die zijn "
+"altijd beschikbaar."
+
+msgid ""
 "3D Nodes as well as RenderingServer access to 3D features.\n"
 "Note that the Geometry3D singleton remains available even with this item "
 "disabled."
@@ -13574,8 +13070,25 @@ msgstr ""
 "Let erop dat de Geometry3D-singleton beschikbaar blijft, ook als dit item "
 "uitgeschakeld is."
 
+msgid "NavigationServer and capabilities for 2D."
+msgstr "NavigationServer en navigatiemogelijkheden voor 2D."
+
+msgid "NavigationServer and capabilities for 3D."
+msgstr "NavigationServer en navigatiemogelijkheden voor 3D."
+
 msgid "Support for screen readers using the AccessKit library."
 msgstr "Ondersteuning voor schermlezers met de AccessKit-bibliotheek."
+
+msgid ""
+"Improved gamepad support on Windows, macOS, and Linux using the SDL library.\n"
+"If disabled, built-in custom code is used for gamepad support instead, which "
+"may be less reliable for certain controller models."
+msgstr ""
+"Verbeterde gamepad-ondersteuning op Windows, macOS en Linux met de SDL-"
+"bibliotheek.\n"
+"Indien uitgeschakeld wordt in plaats daarvan ingebouwde, aangepaste code voor "
+"gamepad-ondersteuning gebruikt, die minder betrouwbaar kan zijn voor bepaalde "
+"controller-modellen."
 
 msgid "XR (AR and VR)."
 msgstr "XR (AR en VR)."
@@ -13585,6 +13098,15 @@ msgstr "OpenXR standaardimplementatie (vereist dat XR ingeschakeld is)."
 
 msgid "Wayland display server support (Linux only)."
 msgstr "Ondersteuning voor Wayland-weergaveserver (alleen op Linux)."
+
+msgid "X11 display server support (Linux only)."
+msgstr "Ondersteuning voor X11-weergaveserver (alleen op Linux)."
+
+msgid "PulseAudio audio driver (Linux only)."
+msgstr "PulseAudio audiostuurprogramma (alleen op Linux)."
+
+msgid "ALSA audio driver (Linux only)."
+msgstr "ALSA audiostuurprogramma (alleen op Linux)."
 
 msgid "Forward+ renderer for advanced 3D graphics."
 msgstr "Vooruit+-renderer voor geavanceerde 3D-graphics."
@@ -13665,9 +13187,6 @@ msgstr "Geselecteerde sleutel(s) verwijderen?"
 
 msgid "File saving failed."
 msgstr "Bestand opslaan mislukt."
-
-msgid "Create a new profile?"
-msgstr "Een nieuw profiel creëren?"
 
 msgid ""
 "This will scan all files in the current project to detect used classes.\n"
@@ -13753,6 +13272,9 @@ msgstr "Wis alle zoek­filters."
 
 msgid "3D Editor"
 msgstr "3D-editor"
+
+msgid "Script Editor"
+msgstr "Scripteditor"
 
 msgid "Scene Tree Editing"
 msgstr "Scèneboombewerking"
@@ -13911,6 +13433,9 @@ msgstr "Lay-out bestaat al en wordt overschreven."
 
 msgid "Layout name is valid."
 msgstr "Lay-outnaam is geldig."
+
+msgid "Default (Restore)"
+msgstr "Standaard (Herstellen)"
 
 msgid "Select Existing Layout:"
 msgstr "Bestaande lay-out selecteren:"
@@ -14216,9 +13741,6 @@ msgstr "Shader openen / Locatie kiezen"
 msgid "Invalid shader type selected."
 msgstr "Ongeldig shadertype geselecteerd."
 
-msgid "Invalid base path."
-msgstr "Ongeldig basispad."
-
 msgid "Shader path/name is valid."
 msgstr "Shaderpad/-naam is ongeldig."
 
@@ -14234,20 +13756,11 @@ msgstr "Ingebouwde Shader:"
 msgid "Create Shader"
 msgstr "Shader Aanmaken"
 
-msgid "Load Shader File..."
-msgstr "Laad Shader Bestand..."
-
-msgid "Open File in Inspector"
-msgstr "Bestand in het infopaneel openen"
-
 msgid "Shader Editor"
 msgstr "Shader-bewerker"
 
 msgid "ShaderFile"
 msgstr "Shader-bestand"
-
-msgid "Resave"
-msgstr "Heropslaan"
 
 msgctxt "Locale"
 msgid "Script:"
@@ -14511,9 +14024,6 @@ msgstr "Wijzig Torus Binnenste Straal"
 msgid "Change Torus Outer Radius"
 msgstr "Wijzig Torus Buitenste Straal"
 
-msgid "Range too big."
-msgstr "Bereik te groot."
-
 msgid "glTF 2.0 Scene..."
 msgstr "glTF 2.0-scène…"
 
@@ -14558,6 +14068,9 @@ msgstr "Kies Afstand:"
 
 msgid "Selection"
 msgstr "Selectie"
+
+msgid "Paint"
+msgstr "Tekenen"
 
 msgid "Cursor Rotate X"
 msgstr "Cursor Roteer X"
@@ -14711,6 +14224,12 @@ msgstr "Momentopname"
 msgid "A"
 msgstr "A"
 
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nee"
+
 msgid "Summary"
 msgstr "Samenvatting"
 
@@ -14755,6 +14274,828 @@ msgstr ""
 "OpenXR-compositielagen moeten ge-orthonormaliseerde transformaties hebben "
 "(i.e. geen schalen of schuintrekken)."
 
+msgid "Merge TileSetAtlasSource"
+msgstr "TileSetAtlasSource samenvoegen"
+
+msgid "%s (ID: %d)"
+msgstr "%s (ID: %d)"
+
+msgid "Atlas Merging"
+msgstr "Atlassen Samenvoegen"
+
+msgid "Merge (Keep original Atlases)"
+msgstr "Samenvoegen (oorspronkelijke atlassen behouden)"
+
+msgid "Merge"
+msgstr "Samen­voegen"
+
+msgid "Next Line After Column"
+msgstr "Volgende regel na kolom"
+
+msgid "Please select two atlases or more."
+msgstr "Selecteer twee atlassen of meer."
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: 0"
+msgstr ""
+"Bron: %d\n"
+"Atlascoördinaten: %s\n"
+"Alternatief: 0"
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"Bron: %d\n"
+"Atlascoördinaten: %s\n"
+"Alternatief: %d"
+
+msgid ""
+"The selected atlas source has no valid texture. Assign a texture in the "
+"TileSet bottom tab."
+msgstr ""
+"De geselecteerde atlasbron heeft geen geldige texture. Wijs een texture toe "
+"in het onderste paneel Tileset."
+
+msgid "Base Tiles"
+msgstr "Basistegels"
+
+msgid "Flip Polygons Horizontally"
+msgstr "Polygons Horizontaal Spiegelen"
+
+msgid "Flip Polygons Vertically"
+msgstr "Polygons Verticaal Spiegelen"
+
+msgid "Edit points tool"
+msgstr "Puntenbewerkingstool"
+
+msgid "Rotate Right"
+msgstr "Naar rechts draaien"
+
+msgid "Rotate Left"
+msgstr "Naar links draaien"
+
+msgid "Flip Horizontally"
+msgstr "Horizontaal Spiegelen"
+
+msgid "Flip Vertically"
+msgstr "Verticaal Spiegelen"
+
+msgid "Disable Snap"
+msgstr "Uitlijnen met Raster Uitschakelen"
+
+msgid "Half-Pixel Snap"
+msgstr "Uitlijnen met Halve Pixel"
+
+msgid "Subdivision"
+msgstr "Onderverdeling"
+
+msgid "Painting Tiles Property"
+msgstr "Tegeleigenschap Schilderen"
+
+msgid "Painting:"
+msgstr "Tekenen:"
+
+msgid "Polygon %d"
+msgstr "Polygonen %d"
+
+msgid "One Way"
+msgstr "Één richting"
+
+msgid "Linear Velocity"
+msgstr "Lineaire snelheid"
+
+msgid "No terrains"
+msgstr "Geen terreinen"
+
+msgid "No terrain"
+msgstr "Geen terrein"
+
+msgid "Painting Terrain Set"
+msgstr "Terreinset Schilderen"
+
+msgid "Painting Terrain"
+msgstr "Terrein Schilderen"
+
+msgid "Drawing Rect:"
+msgstr "Tekenrechthoek:"
+
+msgid "Can't rotate patterns when using non-square tile grid."
+msgstr "Kan patronen niet roteren met een niet-vierkant tegelraster."
+
+msgid "Shift: Draw line."
+msgstr "Shift: Lijn tekenen."
+
+msgid "%s+Shift: Draw rectangle."
+msgstr "%s+Shift: Rechthoek tekenen."
+
+msgid "No Texture Atlas Source (ID: %d)"
+msgstr "Geen Texture-atlasbron (ID: %d)"
+
+msgid "Scene Collection Source (ID: %d)"
+msgstr "Scènecollectiebron (ID: %d)"
+
+msgid "Empty Scene Collection Source (ID: %d)"
+msgstr "Lege Scènecollectiebron (ID: %d)"
+
+msgid "Unknown Type Source (ID: %d)"
+msgstr "Onbekende Typebron (ID: %d)"
+
+msgid "Add TileSet pattern"
+msgstr "TileSet-patroon Toevoegen"
+
+msgid "Remove TileSet patterns"
+msgstr "TileSet-patronen Verwijderen"
+
+msgid "Index: %d"
+msgstr "Index: %d"
+
+msgid "Tile with Invalid Scene"
+msgstr "Tegel met Ongeldige Scène"
+
+msgid ""
+"The selected scene collection source has no scenes. Add scenes in the TileSet "
+"bottom tab."
+msgstr ""
+"De geselecteerde scènecollectiebron bevat geen scènes. Voeg scènes toe in het "
+"onderste paneel TileSet."
+
+msgid "Delete tiles"
+msgstr "Tegels Verwijderen"
+
+msgid "Change selection"
+msgstr "Selectie Wijzigen"
+
+msgid "Move tiles"
+msgstr "Tegels Verplaatsen"
+
+msgid "Paint tiles"
+msgstr "Tegels schilderen"
+
+msgid "Paste tiles"
+msgstr "Tegels Plakken"
+
+msgid "Selection Tool"
+msgstr "Selectiegereedschap"
+
+msgid "Paint Tool"
+msgstr "Schildergereedschap"
+
+msgid "Line Tool"
+msgstr "Lijngereedschap"
+
+msgid "Rect Tool"
+msgstr "Rechthoekgereedschap"
+
+msgid "Bucket Tool"
+msgstr "Emmergereedschap"
+
+msgid "Alternatively hold %s with other tools to pick tile."
+msgstr "Of houd %s ingedrukt met ander gereedschap om tegel te kiezen."
+
+msgid "Alternatively use RMB to erase tiles."
+msgstr "Of gebruik RMK om tegels te wissen."
+
+msgid "Rotate Tile Left"
+msgstr "Tegel Linksom Roteren"
+
+msgid "Rotate Tile Right"
+msgstr "Tegel Rechtsom Roteren"
+
+msgid "Flip Tile Horizontally"
+msgstr "Tegel Horizontaal Spiegelen"
+
+msgid "Flip Tile Vertically"
+msgstr "Tegel Verticaal Spiegelen"
+
+msgid "Contiguous"
+msgstr "Aangrenzend"
+
+msgid "Place Random Tile"
+msgstr "Willekeurige Tegel Plaatsen"
+
+msgid ""
+"Modifies the chance of painting nothing instead of a randomly selected tile."
+msgstr ""
+"Wijzigt de kans om niets te tekenen in plaats van een willekeurig gekozen "
+"tegel."
+
+msgid "Scattering:"
+msgstr "Verspreiding:"
+
+msgid "Tiles"
+msgstr "Tegels"
+
+msgid ""
+"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
+"bottom panel to add one."
+msgstr ""
+"De TileSet van deze TileMap heeft geen Tile-bron ingesteld. Ga naar het "
+"TileSet-paneel onderaan om er een toe te voegen."
+
+msgid "Sort sources"
+msgstr "Bronnen sorteren"
+
+msgid "Sort by ID (Ascending)"
+msgstr "Sorteren op ID (Oplopend)"
+
+msgid "Sort by ID (Descending)"
+msgstr "Sorteren op ID (Aflopend)"
+
+msgid "Invalid source selected."
+msgstr "Ongeldige bron geselecteerd."
+
+msgid "Patterns"
+msgstr "Patronen"
+
+msgid "Drag and drop or paste a TileMap selection here to store a pattern."
+msgstr "Sleep of plak een TileMap-selectie hierin om een patroon op te slaan."
+
+msgid "Paint terrain"
+msgstr "Terrein Schilderen"
+
+msgid "Matches Corners and Sides"
+msgstr "Matcht Hoeken en Zijkanten"
+
+msgid "Matches Corners Only"
+msgstr "Matcht Alleen Hoeken"
+
+msgid "Matches Sides Only"
+msgstr "Matcht Alleen Zijkanten"
+
+msgid "Terrain Set %d (%s)"
+msgstr "Terreinset %d (%s)"
+
+msgid ""
+"Connect mode: paints a terrain, then connects it with the surrounding tiles "
+"with the same terrain."
+msgstr ""
+"Verbindingsmodus: tekent een terrein, en verbindt het dan met de omringende "
+"tegels met hetzelfde terrein."
+
+msgid ""
+"Path mode: paints a terrain, then connects it to the previous tile painted "
+"within the same stroke."
+msgstr ""
+"Padmodus: tekent een terrein, en verbindt het dan met de vorige tegel die in "
+"dezelfde streek is getekend."
+
+msgid "Terrains"
+msgstr "Terreinen"
+
+msgid "No Layers"
+msgstr "Geen Lagen"
+
+msgid "Replace Tiles with Proxies"
+msgstr "Tegels Vervangen door Proxy's"
+
+msgid "Extract TileMap layers as individual TileMapLayer nodes"
+msgstr "Extraheer Tilemap lagen als individuele TilMapLayer nodes"
+
+msgid "Can't edit multiple layers at once."
+msgstr "Kan niet meerdere lagen tegelijk bewerken."
+
+msgid "The selected TileMap has no layer to edit."
+msgstr "De geselecteerde TileMap heeft geen laag om te bewerken."
+
+msgid "The edited layer is disabled or invisible"
+msgstr "De bewerkte laag is uitgeschakeld of onzichtbaar"
+
+msgid ""
+"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
+"Create or load a TileSet resource in the Tile Set property in the inspector."
+msgstr ""
+"De bewerkte TileMap of TileMapLayer heeft geen TileSet-bron.\n"
+"Maak of laad een TileSet-bron in de Tile Set-eigenschap in het infopaneel."
+
+msgid "TileMap"
+msgstr "TileMap"
+
+msgid "Open TileMap Dock"
+msgstr "TileMap-paneel Openen"
+
+msgid "Select Next Tile Map Layer"
+msgstr "Volgende TileMap-laag Selecteren"
+
+msgid "Select Previous Tile Map Layer"
+msgstr "Vorige TileMap-laag Selecteren"
+
+msgid "TileMap Layers"
+msgstr "TileMap-lagen"
+
+msgid "Select previous layer"
+msgstr "Selecteer vorige laag"
+
+msgid "Select next layer"
+msgstr "Selecteer volgende laag"
+
+msgid "Select all TileMapLayers in scene"
+msgstr "Alle TileMapLayers in scène selecteren"
+
+msgid "Highlight Selected TileMap Layer"
+msgstr "Geselecteerde TileMap-laag markeren"
+
+msgid "Toggle grid visibility."
+msgstr "Het raster (on)zichtbaar maken."
+
+msgid "Advanced settings."
+msgstr "Geavanceerde instellingen."
+
+msgid "Automatically Replace Tiles with Proxies"
+msgstr "Automatisch Tegels Vervangen door Proxy's"
+
+msgid "Remove Tile Proxies"
+msgstr "Tegelproxy's Verwijderen"
+
+msgid "Delete All Invalid Tile Proxies"
+msgstr "Alle Ongeldige Tegelproxy's Verwijderen"
+
+msgid "Delete All Tile Proxies"
+msgstr "Alle Tegelproxy's Verwijderen"
+
+msgid "Tile Proxies Management"
+msgstr "Tegelproxybeheer"
+
+msgid "Add a new tile proxy:"
+msgstr "Voeg een nieuwe tegelproxy toe:"
+
+msgid "From Source"
+msgstr "Uit Bron"
+
+msgid "From Coords"
+msgstr "Uit Coördinaten"
+
+msgid "From Alternative"
+msgstr "Uit Alternatief"
+
+msgid "To Source"
+msgstr "Naar Bron"
+
+msgid "To Coords"
+msgstr "Naar Coördinaten"
+
+msgid "To Alternative"
+msgstr "Naar Alternatief"
+
+msgid "Global actions:"
+msgstr "Globale acties:"
+
+msgid "Clear Invalid"
+msgstr "Ongeldige wissen"
+
+msgid "Atlas"
+msgstr "Atlas"
+
+msgid "Base Tile"
+msgstr "Basistegel"
+
+msgid "Alternative Tile"
+msgstr "Alternatieve tegel"
+
+msgid ""
+"Selected tile:\n"
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"Geselecteerde tegel:\n"
+"Bron: %d\n"
+"Atlascoördinaten: %s\n"
+"Alternatief: %d"
+
+msgid "Rendering"
+msgstr "Renderen"
+
+msgid "Physics"
+msgstr "Fysica"
+
+msgid "Physics Layer %d"
+msgstr "Physicslaag %d"
+
+msgid "No physics layers"
+msgstr "Geen physicslagen"
+
+msgid ""
+"Create and customize physics layers in the inspector of the TileSet resource."
+msgstr "Maak en bewerk physicslagen in het infopaneel of de TileSet-bron."
+
+msgid "Navigation"
+msgstr "Navigatie"
+
+msgid "Navigation Layer %d"
+msgstr "Navigatielaag %d"
+
+msgid "No navigation layers"
+msgstr "Geen navigatielagen"
+
+msgid ""
+"Create and customize navigation layers in the inspector of the TileSet "
+"resource."
+msgstr "Maak en bewerk navigatielagen in het infopaneel of de TileSet-bron."
+
+msgid ""
+"Create and customize custom data layers in the inspector of the TileSet "
+"resource."
+msgstr ""
+"Maak en bewerk zelfgedefinieerde datalagen in het infopaneel of de TileSet-"
+"bron."
+
+msgid ""
+"TileSet is in read-only mode. Make the resource unique to edit TileSet "
+"properties."
+msgstr ""
+"TileSet is in alleen-lezenmodus. Maak de bron uniek om TileSet-eigenschappen "
+"te bewerken."
+
+msgid "Paint properties."
+msgstr "Eigenschappen schilderen."
+
+msgid "Create tiles"
+msgstr "Tegels aanmaken"
+
+msgid "Create a tile"
+msgstr "Een tegel aanmaken"
+
+msgid "Remove tiles"
+msgstr "Tegels verwijderen"
+
+msgid "Move a tile"
+msgstr "Een tegel verplaatsen"
+
+msgid "Remove tile"
+msgstr "Tegel verwijderen"
+
+msgid "Create tile alternatives"
+msgstr "Tegelalternatieven aanmaken"
+
+msgid "Remove Tiles Outside the Texture"
+msgstr "Tegels Buiten de Texture Verwijderen"
+
+msgid "Create tiles in non-transparent texture regions"
+msgstr "Tegels aanmaken in niet-transparante texture-regio's"
+
+msgid "Remove tiles in fully transparent texture regions"
+msgstr "Tegels in volledig transparante textureregio's verwijderen"
+
+msgid ""
+"The tile's unique identifier within this TileSet. Each tile stores its source "
+"ID, so changing one may make tiles invalid."
+msgstr ""
+"De unieke aanduiding van de tegel binnen deze TileSet. Iedere tegel slaat "
+"zijn eigen bron-ID op, dus het aanpassen ervan kan tegels ongeldig maken."
+
+msgid ""
+"The human-readable name for the atlas. Use a descriptive name here for "
+"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
+msgstr ""
+"De voor mensen leesbare naam van de atlas. Gebruik hier een beschrijvende "
+"naam voor organisatorische doeleinden (zoals \"terrein\", \"decoratie\", "
+"enz.)."
+
+msgid "The image from which the tiles will be created."
+msgstr "De afbeelding op basis waarvan tegels worden aangemaakt."
+
+msgid ""
+"The margins on the image's edges that should not be selectable as tiles (in "
+"pixels). Increasing this can be useful if you download a tilesheet image that "
+"has margins on the edges (e.g. for attribution)."
+msgstr ""
+"De marges langs de randen van de afbeelding die niet selecteerbaar moeten "
+"zijn (in pixels). Het kan nuttig zijn om dit te verhogen als je een tilesheet-"
+"afbeelding downloadt die marges langs de randen heeft (bijv. voor "
+"auteursinformatie)."
+
+msgid ""
+"The separation between each tile on the atlas in pixels. Increasing this can "
+"be useful if the tilesheet image you're using contains guides (such as "
+"outlines between every tile)."
+msgstr ""
+"De ruimte tussen elke tegel op de atlas in pixels. Het kan nuttig zijn om dit "
+"te verhogen als de tilesheet-afbeelding die je gebruikt, hulplijnen bevat "
+"(zoals omlijningen tussen elke tegel)."
+
+msgid ""
+"The size of each tile on the atlas in pixels. In most cases, this should "
+"match the tile size defined in the TileMap property (although this is not "
+"strictly necessary)."
+msgstr ""
+"De grootte van elke tegel op de atlas in pixels. In de meeste gevallen moet "
+"dit overeenkomen met de tegelgrootte zoals gedefinieerd in de TileMapLayer-"
+"eigenschap (hoewel dit niet strikt vereist is)."
+
+msgid ""
+"If checked, adds a 1-pixel transparent edge around each tile to prevent "
+"texture bleeding when filtering is enabled. It's recommended to leave this "
+"enabled unless you're running into rendering issues due to texture padding."
+msgstr ""
+"Indien aangevinkt, wordt er rond iedere tegel een transparante rand van 1 "
+"pixel toegevoegd, om het uitvloeien van textures te voorkomen als filteren is "
+"ingeschakeld. Het is aangeraden om dit ingeschakeld te laten, tenzij je tegen "
+"renderproblemen aanloopt vanwege texture-padding."
+
+msgid ""
+"The position of the tile's top-left corner in the atlas. The position and "
+"size must be within the atlas and can't overlap another tile.\n"
+"Each painted tile has associated atlas coords, so changing this property may "
+"cause your TileMaps to not display properly."
+msgstr ""
+"De positie van de linkerbovenhoek van de tegel in de atlas. De positie en "
+"grootte moeten binnen de atlas vallen en mogen geen andere tegel overlappen.\n"
+"Elke getekende tegel heeft bijbehorende atlascoördinaten, dus het wijzigen "
+"van deze eigenschap kan ertoe leiden dat je TileMaps niet correct worden "
+"weergegeven."
+
+msgid ""
+"Number of columns for the animation grid. If number of columns is lower than "
+"number of frames, the animation will automatically adjust row count."
+msgstr ""
+"Aantal kolommen voor het animatieraster. Als het aantal kolommen lager is dan "
+"het aantal frames, past de animatie automatisch het aantal rijen aan."
+
+msgid "The space (in tiles) between each frame of the animation."
+msgstr "De ruimte (in tegels) tussen elk frame van de animatie."
+
+msgid "Animation speed in frames per second."
+msgstr "Animatiesnelheid in frames per seconde."
+
+msgid "If [code]true[/code], the tile is horizontally flipped."
+msgstr "Indien [code]true[/code], wordt de tegel horizontaal gespiegeld."
+
+msgid "If [code]true[/code], the tile is vertically flipped."
+msgstr "Indien [code]true[/code], wordt de tegel verticaal gespiegeld."
+
+msgid ""
+"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
+"and then flipped vertically. In practice, this means that to rotate a tile by "
+"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
+"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
+"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
+"[b]Flip V[/b] and [b]Transpose[/b]."
+msgstr ""
+"Als [code]true[/code] is, wordt de tegel 90 graden [i]tegen de klok in[/i] "
+"gedraaid en vervolgens verticaal gespiegeld. In de praktijk betekent dit dat "
+"je [b]H spiegelen[/b] en [b]Transponeren[/b] moet inschakelen om een tegel 90 "
+"graden met de klok mee te draaien zonder deze te spiegelen. Schakel [b]H "
+"spiegelen[/b] en [b]V spiegelen[/b] in om een tegel 180 graden met de klok "
+"mee te draaien. Schakel [b]V spiegelen[/b] en [b]Transponeren[/b] in om een "
+"tegel 270 graden met de klok mee te draaien."
+
+msgid ""
+"The origin to use for drawing the tile. This can be used to visually offset "
+"the tile compared to the base tile."
+msgstr ""
+"De oorsprong om te gebruiken voor het tekenen van de tegel. Dit kan worden "
+"gebruikt om de tegel visueel te verschuiven ten opzichte van de basistegel."
+
+msgid "The color multiplier to use when rendering the tile."
+msgstr ""
+"De vermenigvuldigingsfactor voor de kleur om te gebruiken bij het renderen "
+"van de tegel."
+
+msgid ""
+"The material to use for this tile. This can be used to apply a different "
+"blend mode or custom shaders to a single tile."
+msgstr ""
+"Het materiaal om te gebruiken voor deze tegel. Dit kan worden gebruikt om een "
+"andere mengmodus of zelfgedefinieerde shaders toe te passen op één enkele "
+"tegel."
+
+msgid ""
+"The sorting order for this tile. Higher values will make the tile render in "
+"front of others on the same layer. The index is relative to the TileMap's own "
+"Z index."
+msgstr ""
+"De sorteervolgorde voor deze tegel. Bij hogere waarden wordt de tegel vóór "
+"andere op dezelfde laag gerenderd. De index is relatief ten opzichte van de Z-"
+"index van de TileMap zelf."
+
+msgid ""
+"The vertical offset to use for tile sorting based on its Y coordinate (in "
+"pixels). This allows using layers as if they were on different height for top-"
+"down games. Adjusting this can help alleviate issues with sorting certain "
+"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
+"is placed on."
+msgstr ""
+"De verticale offset die wordt gebruikt voor het sorteren van tegels op basis "
+"van hun Y-coördinaat (in pixels). Hiermee kunnen lagen worden gebruikt alsof "
+"ze zich op verschillende hoogtes bevinden in top-downspellen. Door dit aan te "
+"passen kunnen problemen met het sorteren van bepaalde tegels worden "
+"verminderd. Alleen effectief als Y-sortering ingeschakeld is op de TileMap-"
+"laag waarop de tegel is geplaatst."
+
+msgid ""
+"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
+"will not be used in terrains."
+msgstr ""
+"De index van de terreinset waartoe deze tegel behoort. [code]-1[/code] "
+"betekent dat die niet in terreinen wordt gebruikt."
+
+msgid ""
+"The index of the terrain inside the terrain set this tile belongs to. "
+"[code]-1[/code] means it will not be used in terrains."
+msgstr ""
+"De index van het terrein binnen de terreinset waartoe deze tegel behoort. "
+"[code]-1[/code] betekent dat die niet in terreinen wordt gebruikt."
+
+msgid ""
+"The relative probability of this tile appearing when painting with \"Place "
+"Random Tile\" enabled."
+msgstr ""
+"De relatieve waarschijnlijk dat deze tegel verschijnt, bij tekenen met "
+"\"Willekeurige Tegel Plaatsen\" ingeschakeld."
+
+msgid ""
+"The current atlas source has tiles outside the texture.\n"
+"You can clear it using \"%s\" option in the 3 dots menu."
+msgstr ""
+"De huidige atlasbron heeft tegels buiten de texture.\n"
+"Je kunt deze wissen met de optie \"%s\" in het drie-stippenmenu."
+
+msgid "Setup"
+msgstr "Opzetten"
+
+msgid ""
+"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
+"control for rectangle editing)."
+msgstr ""
+"Atlas opzetten. Gereedschap voor toevoegen/verwijderen tegels (gebruik de "
+"shifttoets om grote tegels aan te maken, control voor rechthoekbewerking)."
+
+msgid "Select tiles."
+msgstr "Tegels selecteren."
+
+msgid ""
+"No tiles selected.\n"
+"Select one or more tiles from the palette to edit its properties."
+msgstr ""
+"Geen tegels geselecteerd.\n"
+"Selecteer één of meer tegels uit het palet om de eigenschappen ervan te "
+"bewerken."
+
+msgid "Paint Properties:"
+msgstr "Eigenschappen Schilderen:"
+
+msgid "Create Tiles in Non-Transparent Texture Regions"
+msgstr "Tegels Aanmaken in Niet-transparante Textureregio's"
+
+msgid "Remove Tiles in Fully Transparent Texture Regions"
+msgstr "Tegels Verwijderen in Volledig Transparante Textureregio's"
+
+msgid "Create an Alternative Tile"
+msgstr "Een Alternatieve Tegel Aanmaken"
+
+msgid "Create a Tile"
+msgstr "Een tegel aanmaken"
+
+msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
+msgstr "Automatisch Tegels Aanmaken in Niet-transparante Textureregio's?"
+
+msgid ""
+"The atlas's texture was modified.\n"
+"Would you like to automatically create tiles in the atlas?"
+msgstr ""
+"De texture van de atlas is gewijzigd.\n"
+"Wil je automatisch tegels aanmaken in de atlas?"
+
+msgid "Invalid texture selected."
+msgstr "Ongeldige texture geselecteerd."
+
+msgid "Add a new atlas source"
+msgstr "Een nieuwe atlasbron toevoegen"
+
+msgid "Remove source"
+msgstr "Bron verwijderen"
+
+msgid "Add atlas source"
+msgstr "Atlasbron toevoegen"
+
+msgid "TileSet"
+msgstr "TileSet"
+
+msgid "Open TileSet Dock"
+msgstr "TileSet-paneel Openen"
+
+msgid "Tile Sources"
+msgstr "Tegelbronnen"
+
+msgid "Sort Sources"
+msgstr "Bronnen Sorteren"
+
+msgid "A palette of tiles made from a texture."
+msgstr "Een palet van tegels gebaseerd op een texture."
+
+msgid "Scenes Collection"
+msgstr "Scènecollectie"
+
+msgid "A collection of scenes that can be instantiated and placed as tiles."
+msgstr ""
+"Een collectie van scènes die als tegels kunnen worden geïnstantieerd en "
+"geplaatst."
+
+msgid "Open Atlas Merging Tool"
+msgstr "Atlassamenvoegingstool openen"
+
+msgid "Manage Tile Proxies"
+msgstr "Tegelproxy's Beheren"
+
+msgid ""
+"No TileSet source selected. Select or create a TileSet source.\n"
+"You can create a new source by using the Add button on the left or by "
+"dropping a tileset texture onto the source list."
+msgstr ""
+"Geen TileSet-bron geselecteerd. Selecteer of maak een TileSet-bron.\n"
+"Je kunt een nieuwe bron aanmaken met de knop Toevoegen aan de linkerkant, of "
+"door een TileSet-bron naar de bronnenlijst te slepen."
+
+msgid "Add new patterns in the TileMap editing mode."
+msgstr "Voeg nieuwe patronen toe in de bewerkmodus van de TileMap."
+
+msgid ""
+"Warning: Modifying a source ID will result in all TileMaps using that source "
+"to reference an invalid source instead. This may result in unexpected data "
+"loss. Change this ID carefully."
+msgstr ""
+"Waarschuwing: Het aanpassen van een bron-ID heeft als gevolg dat alle "
+"TileMaps die naar die bron refereren, daarna naar een ongeldige bron "
+"refereren. Dit kan zorgen voor onbedoeld dataverlies. Wees voorzichtig met "
+"het aanpassen van dit ID."
+
+msgid "Add a Scene Tile"
+msgstr "Een Scènetegel toevoegen"
+
+msgid "Remove a Scene Tile"
+msgstr "Een Scènetegel verwijderen"
+
+msgid "Drag and drop scenes here or use the Add button."
+msgstr "Sleep scènes hiernaartoe of gebruik de \"Toevoegen\"-knop."
+
+msgid ""
+"The human-readable name for the scene collection. Use a descriptive name here "
+"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
+msgstr ""
+"De voor mensen leesbare naam voor de scènecollectie. Gebruik hier een "
+"beschrijvende naam voor organisatorisch gebruik (zoals \"obstakels\", "
+"\"decoratie\", enz.)."
+
+msgid ""
+"ID of the scene tile in the collection. Each painted tile has associated ID, "
+"so changing this property may cause your TileMaps to not display properly."
+msgstr ""
+"ID van de scènetegel in de collectie. Iedere getekende tegel heeft "
+"bijbehorend ID, dus het aanpassen van deze eigenschap kan ervoor zorgen dat "
+"je TileMaps niet meer juist worden weergegeven."
+
+msgid "Absolute path to the scene associated with this tile."
+msgstr "Absolute pad naar de scène gekoppeld aan deze tegel."
+
+msgid ""
+"If [code]true[/code], a placeholder marker will be displayed on top of the "
+"scene's preview. The marker is displayed anyway if the scene has no valid "
+"preview."
+msgstr ""
+"Indien [code]true[/code], wordt een plaatsvervangende markeerder getoond "
+"bovenop de voorvertoning van de scène. De markeerder wordt nog steeds getoond "
+"als de scène geen geldige voorvertoning heeft."
+
+msgid "Scenes collection properties:"
+msgstr "Scènecollectie-eigenschappen:"
+
+msgid "Tile properties:"
+msgstr "Tegeleigenschappen:"
+
+msgid "Eraser Tool"
+msgstr "Gumgereedschap"
+
+msgid "Picker Tool"
+msgstr "Pipetgereedschap"
+
+msgid ""
+"Source ID: %d\n"
+"Texture path: %s"
+msgstr ""
+"Bron-ID: %d\n"
+"Texturepad: %s"
+
+msgid "Source ID: %d"
+msgstr "Bron-ID: %d"
+
+msgid ""
+"The TileMap node is deprecated as it is superseded by the use of multiple "
+"TileMapLayer nodes.\n"
+"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
+"panel with this node selected, click the toolbox icon in the top-right corner "
+"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
+msgstr ""
+"De TileMap node is verouderd omdat het is vervangen door het gebruik van "
+"meerdere TileMapLayer nodes.\n"
+"Om een TileMap om te zetten naar een set van TileMapLayer nodes, open het "
+"\"TileMap\" beneden-paneel met deze node geselecteerd, klik op het "
+"gereedschapskist-icoon en kies \"Extraheer Tilemap lagen als individuele "
+"TilMapLayer nodes\"."
+
 msgid "E constant (2.718282). Represents the base of the natural logarithm."
 msgstr ""
 "E-constante (2.718282). Vertegenwoordigt de basis van het natuurlijke "
@@ -14781,15 +15122,6 @@ msgstr "Tau-constante (6.283185) of 360 graden."
 msgid "Sqrt2 constant (1.414214). Square root of 2."
 msgstr "Sqrt2-constante (1.414214). Wortel van 2."
 
-msgid "Drag and drop nodes here to attach them."
-msgstr "Nodes hierheen slepen om ze toe te voegen."
-
-msgid "Add Input"
-msgstr "Voeg invoer toe"
-
-msgid "Add Output"
-msgstr "Uitvoer toevoegen"
-
 msgid "Int"
 msgstr "Int"
 
@@ -14804,6 +15136,15 @@ msgstr "Vector4"
 
 msgid "Sampler"
 msgstr "Sampler"
+
+msgid "Drag and drop nodes here to attach them."
+msgstr "Nodes hierheen slepen om ze toe te voegen."
+
+msgid "Add Input"
+msgstr "Voeg invoer toe"
+
+msgid "Add Output"
+msgstr "Uitvoer toevoegen"
 
 msgid "[default]"
 msgstr "[standaard]"
@@ -15440,13 +15781,6 @@ msgid "Could not execute on device."
 msgstr "Kon niet uitgevoerd worden op toestel."
 
 msgid ""
-"Android build template not installed in the project. Install it from the "
-"Project menu."
-msgstr ""
-"Geen Android bouwsjabloon geïnstalleerd in dit project. Vanuit het "
-"projectmenu kan het geïnstalleerd worden."
-
-msgid ""
 "Either Debug Keystore, Debug User AND Debug Password settings must be "
 "configured OR none of them."
 msgstr ""
@@ -15466,37 +15800,11 @@ msgstr ""
 msgid "Release keystore incorrectly configured in the export preset."
 msgstr "Release-Keystore is verkeerd ingesteld in de exportinstelingen."
 
-msgid "A valid Java SDK path is required in Editor Settings."
-msgstr ""
-"Een geldig Android SDK-pad moet in de editor-instellingen ingesteld zijn."
-
-msgid "Invalid Java SDK path in Editor Settings."
-msgstr "Ongeldig Android SDK-pad in editor-instellingen."
-
-msgid "Please check the Java SDK directory specified in Editor Settings."
-msgstr "Controleer de opgegeven Android SDK map in de editor-instellingen."
-
-msgid "A valid Android SDK path is required in Editor Settings."
-msgstr ""
-"Een geldig Android SDK-pad moet in de editor-instellingen ingesteld zijn."
-
-msgid "Invalid Android SDK path in Editor Settings."
-msgstr "Ongeldig Android SDK-pad in editor-instellingen."
-
-msgid "Missing 'platform-tools' directory!"
-msgstr "'platform-tools' map ontbreekt!"
-
-msgid "Unable to find Android SDK platform-tools' adb command."
-msgstr "Kon Android SDK platform-tools adb commando niet vinden."
+msgid "Unable to find Android SDK build-tools' apksigner command."
+msgstr "Kon Android sdk build-tools apksigner commando niet vinden."
 
 msgid "Please check in the Android SDK directory specified in Editor Settings."
 msgstr "Controleer de opgegeven Android SDK map in de editor-instellingen."
-
-msgid "Missing 'build-tools' directory!"
-msgstr "'build tools' map ontbreekt!"
-
-msgid "Unable to find Android SDK build-tools' apksigner command."
-msgstr "Kon Android sdk build-tools apksigner commando niet vinden."
 
 msgid ""
 "The \"%s\" renderer is designed for Desktop devices, and is not suitable for "
@@ -15533,9 +15841,6 @@ msgstr "Kon exportbestand niet kopiëren en hernoemen:"
 msgid "Aligning APK..."
 msgstr "APK uitlijnen..."
 
-msgid "Could not open a directory at path \"%s\"."
-msgstr "Kon map niet openen op pad \"%s\"."
-
 msgid "Running..."
 msgstr "Uitvoeren…"
 
@@ -15551,14 +15856,14 @@ msgstr "`productbuild` mislukt."
 msgid "`hdiutil create` failed."
 msgstr "`hdiutil create` mislukt."
 
-msgid "Exporting for macOS"
-msgstr "Exporteren voor macOS"
+msgid "Could not create directory \"%s\"."
+msgstr "Kon map niet aanmaken: \"%s\"."
 
 msgid "Could not create directory: \"%s\"."
 msgstr "Kon map niet aanmaken: \"%s\"."
 
-msgid "Could not create directory \"%s\"."
-msgstr "Kon map niet aanmaken: \"%s\"."
+msgid "Exporting for macOS"
+msgstr "Exporteren voor macOS"
 
 msgid "Making PKG"
 msgstr "PKG aan het maken"
@@ -15716,20 +16021,6 @@ msgstr ""
 "Dit bot heeft geen correcte REST pose. Deze kan in een Skeleton2D knoop gezet "
 "worden."
 
-msgid ""
-"The TileMap node is deprecated as it is superseded by the use of multiple "
-"TileMapLayer nodes.\n"
-"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
-"panel with this node selected, click the toolbox icon in the top-right corner "
-"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
-msgstr ""
-"De TileMap node is verouderd omdat het is vervangen door het gebruik van "
-"meerdere TileMapLayer nodes.\n"
-"Om een TileMap om te zetten naar een set van TileMapLayer nodes, open het "
-"\"TileMap\" beneden-paneel met deze node geselecteerd, klik op het "
-"gereedschapskist-icoon en kies \"Extraheer Tilemap lagen als individuele "
-"TilMapLayer nodes\"."
-
 msgid "Nothing is visible because no mesh has been assigned."
 msgstr "Niets is zichtbaar want geen mesh is toegewezen."
 
@@ -15792,6 +16083,60 @@ msgstr ""
 "AnimationTree is niet actief.\n"
 "Activeer hem in het infopaneel om af te kunnen spelen; let op "
 "nodewaarschuwingen als het activeren mislukt."
+
+msgid "Create Horizontal and Vertical Guides"
+msgstr "Maak nieuwe horizontale en verticale gidsen"
+
+msgid ""
+"Can't modify anchor offsets when the parent has a size of 0. Disable the "
+"anchors mode in the toolbar."
+msgstr ""
+"Kan ankerverschuivingen niet aanpassen als de ouder een grootte van 0 heeft. "
+"Schakel de ankermodus uit in de werkbalk."
+
+msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
+msgstr "CanvasItem \"%s\" draaipunt verschuiving instellen als (%d, %d)"
+
+msgid "Rotate %d CanvasItems"
+msgstr "%d CanvasItems roteren"
+
+msgid "Rotate CanvasItem \"%s\" to %d degrees"
+msgstr "CanvasItem \"%s\" roteren tot %d graden"
+
+msgid "Move CanvasItem \"%s\" Anchor"
+msgstr "Verplaats Anker van CanvasItem \"%s\""
+
+msgid "Scale Node2D \"%s\" to (%s, %s)"
+msgstr "Node2D \"%s\" verschalen naar (%s, %s)"
+
+msgid "Resize Control \"%s\" to (%d, %d)"
+msgstr "Control \"%s\" vergrootten tot (%d, %d)"
+
+msgid "Scale %d CanvasItems"
+msgstr "Schaal %d CanvasItems"
+
+msgid "Scale CanvasItem \"%s\" to (%s, %s)"
+msgstr "Schaal CanvasItem \"%s\" naar (%s, %s)"
+
+msgid "Move %d CanvasItems"
+msgstr "Verplaats %d CanvasItems"
+
+msgid "Move CanvasItem \"%s\" to (%d, %d)"
+msgstr "CanvasItem \"%s\" naar (%d, %d) verplaatsen"
+
+msgid ""
+"Children of a container get their position and size determined only by their "
+"parent."
+msgstr ""
+"Voor kinderen van een Container wordt de positie en grootte alleen door de "
+"ouder bepaald."
+
+msgid ""
+"All selected CanvasItems are either invisible or locked in some way and can't "
+"be transformed."
+msgstr ""
+"Alle geselecteerde CanvasItems zijn ofwel onzichtbaar, ofwel op de een of "
+"andere manier vergrendeld en kunnen niet worden getransformeerd."
 
 msgid "[auto]"
 msgstr "[auto]"

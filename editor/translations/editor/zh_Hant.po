@@ -79,13 +79,16 @@
 # Dachi <hello.ch126@gmail.com>, 2026.
 # xiezhihai <xiezhihai7321@outlook.com>, 2026.
 # 鄭凱元 <kevin4312cpes@gmail.com>, 2026.
+# Skyter Lin <linskyter@users.noreply.hosted.weblate.org>, 2026.
+# 張晉豪 <ericeric284@users.noreply.hosted.weblate.org>, 2026.
+# sashimi <sashimi@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Godot Engine editor interface\n"
 "Report-Msgid-Bugs-To: https://github.com/godotengine/godot\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-10-05 07:51+0000\n"
-"Last-Translator: Skyter Lin <linskyter@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 16:12+0000\n"
+"Last-Translator: sashimi <sashimi@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/godot-engine/godot/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -93,7 +96,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "OK"
 msgstr "好"
@@ -627,6 +630,9 @@ msgstr "色彩挑選器：刪除預設"
 msgid "Accessibility: Keyboard Drag and Drop"
 msgstr "無障礙：鍵盤拖放"
 
+msgid "Toggle Fullscreen"
+msgstr "開啟／取消全螢幕顯示"
+
 msgid "Invalid input %d (not passed) in expression"
 msgstr "運算式的輸入%d 無效（未傳遞）"
 
@@ -855,8 +861,11 @@ msgstr ""
 msgid "Blend"
 msgstr "混合"
 
-msgid "Open Editor"
-msgstr "開啟編輯器"
+msgid "Open"
+msgstr "開啟"
+
+msgid "Open in editor."
+msgstr "在編輯器中開啟。"
 
 msgid "Index"
 msgstr "索引"
@@ -874,8 +883,8 @@ msgstr ""
 msgid "Position"
 msgstr "位置"
 
-msgid "Blend Value"
-msgstr "混合值"
+msgid "Blend Point Position"
+msgstr "混合點位置"
 
 msgid "Min"
 msgstr "最小"
@@ -934,11 +943,11 @@ msgstr "網格 X 間距"
 msgid "Grid Y Step"
 msgstr "網格 Y 間距"
 
-msgid "Blend X Value"
-msgstr "混合 X 值"
+msgid "Blend Point X Position"
+msgstr "混合點 X 位置"
 
-msgid "Blend Y Value"
-msgstr "混合 Y 值"
+msgid "Blend Point Y Position"
+msgstr "混合點 Y 位置"
 
 msgid "Max Y"
 msgstr "最大 Y"
@@ -1151,13 +1160,13 @@ msgid ""
 "dialog and save the animations using Actions... → Set Animation Save Paths,\n"
 "or import the whole scene as a single AnimationLibrary in the Import dock."
 msgstr ""
-"你所選擇的檔案是從 3D 模型（例如 glTF 或 FBX）匯入的場景。\n"
+"你所選擇的檔案是從 glTF 或 FBX 等 3D 模型匯入的場景。\n"
 "\n"
 "在 Godot 中，3D 模型可以匯入為場景或動畫庫，因此它們會顯示在這裡。 \n"
 "\n"
-"如果你想使用這個 3D 模型的動畫，請打開進階匯入設定對話框，並使用「動作... → 設"
-"定動畫儲存路徑」來儲存動畫，\n"
-"或在匯入停靠區將整個場景匯入為單一的動畫庫。"
+"如果你想使用這個 3D 模型的動畫，請打開進階匯入設定\n"
+"對話框，並使用「動作... → 設定動畫儲存路徑」來儲存動畫，\n"
+"或在匯入面板將整個場景匯入為單一的動畫庫。"
 
 msgid ""
 "The file you selected is not a valid AnimationLibrary.\n"
@@ -1457,11 +1466,11 @@ msgstr "無法轉場至「End」！"
 msgid "Transition from \"%s\" to \"%s\" already exists!"
 msgstr "從「%s」到「%s」的轉場效果已經存在！"
 
-msgid "Play/Travel to %s"
-msgstr "播放/跳轉到 %s"
+msgid "Play/Travel to %s."
+msgstr "播放/跳轉到 %s。"
 
-msgid "Edit %s"
-msgstr "編輯 %s"
+msgid "Open %s in editor."
+msgstr "在編輯器中開啟%s。"
 
 msgid "Add Node and Transition"
 msgstr "新增節點與轉場"
@@ -1741,11 +1750,17 @@ msgstr "線性"
 msgid "Cubic"
 msgstr "立方"
 
+msgid "Makima"
+msgstr "Makima"
+
 msgid "Linear Angle"
 msgstr "線性角度"
 
 msgid "Cubic Angle"
 msgstr "立方角度"
+
+msgid "Makima Angle"
+msgstr "Makima 角度"
 
 msgid "Clamp Loop Interp"
 msgstr "Clamp 循環補間"
@@ -2026,16 +2041,17 @@ msgstr ""
 "「保留自訂軌道」。"
 
 msgid ""
-"Some AnimationPlayerEditor's options are disabled since this is the dummy "
+"Some AnimationPlayerEditor options are disabled since this is the dummy "
 "AnimationPlayer for preview.\n"
 "\n"
-"The dummy player is forced active, non-deterministic and doesn't have the "
-"root motion track. Furthermore, the original node is inactive temporary."
+"The dummy player is forced active, non-deterministic, and doesn't have the "
+"root motion track. Furthermore, the original node is temporarily inactive."
 msgstr ""
 "部分 AnimationPlayerEditor 選項已停用，因為目前使用的是預覽用虛擬 "
 "AnimationPlayer。\n"
 "\n"
-"虛擬播放器會被強制啟用、具非確定性，且不含根運動軌道；原始節點亦暫時停用。"
+"此虛擬播放器會被強制啟用、具非確定性，且不含根運動軌道。此外，原始節點也會暫時"
+"停用。"
 
 msgid "AnimationPlayer is inactive. The playback will not be processed."
 msgstr "AnimationPlayer 未啟用，將不會進行播放。"
@@ -2416,6 +2432,18 @@ msgstr "開啟素材詳細資訊"
 msgid "No changelog provided for this version."
 msgstr "此版本未提供變更記錄。"
 
+msgid "This release is only compatible with Godot versions between %s and %s."
+msgstr "此發行版僅與 %s 和 %s 之間的Godot版本相容。"
+
+msgid "This release is only compatible with Godot version %s and newer."
+msgstr "此發行版僅與Godot版本 %s 或更新的版本相容。"
+
+msgid "This release is only compatible with Godot version %s and older."
+msgstr "此發行版僅與Godot版本 %s 或更舊的版本相容。"
+
+msgid "Using it may result in errors and crashes."
+msgstr "使用它可能會導致錯誤或崩潰。"
+
 msgid "Loading..."
 msgstr "正在載入…"
 
@@ -2611,6 +2639,9 @@ msgstr "沒有與 %s %s 相容的結果。"
 msgid "Unstable"
 msgstr "不穩定"
 
+msgid "Asset Store"
+msgstr "素材商店"
+
 msgid "Search templates. Use tags by including \"#tagname\"."
 msgstr "搜尋範本。使用標籤請包含「#標籤名」。"
 
@@ -2637,9 +2668,6 @@ msgstr "授權條款"
 
 msgid "Assets ZIP File"
 msgstr "素材 ZIP 檔"
-
-msgid "Asset Store"
-msgstr "素材商店"
 
 msgid "Error opening asset file for \"%s\" (not in ZIP format)."
 msgstr "開啟素材檔案「%s」時發生錯誤（非 ZIP 格式）。"
@@ -2714,6 +2742,9 @@ msgstr "安裝前設定素材"
 
 msgid "Install"
 msgstr "安裝"
+
+msgid "Dynamic"
+msgstr "動態"
 
 msgid "Audio Preview Play/Pause"
 msgstr "音訊預覽播放/暫停"
@@ -2838,29 +2869,20 @@ msgstr "切換音訊面板"
 msgid "Layout:"
 msgstr "佈局："
 
+msgid "New Layout..."
+msgstr "新畫面佈局…"
+
+msgid "Load Default Layout"
+msgstr "載入預設畫面佈局"
+
+msgid "Save As..."
+msgstr "另存新檔…"
+
 msgid "Add Bus"
 msgstr "新增匯流排"
 
 msgid "Add a new Audio Bus to this layout."
 msgstr "新增一個新的音訊匯流排至該配置。"
-
-msgid "Load"
-msgstr "載入"
-
-msgid "Load an existing Bus Layout."
-msgstr "載入現有的匯流排佈局。"
-
-msgid "Save this Bus Layout to a file."
-msgstr "將該音訊匯流排佈局保存到檔。"
-
-msgid "Load Default"
-msgstr "載入預設"
-
-msgid "Load the default Bus Layout."
-msgstr "載入預設匯流排配置。"
-
-msgid "Create a new Bus Layout."
-msgstr "建立新匯流排配置。"
 
 msgid "Audio Bus Layout"
 msgstr "音訊匯流排佈局"
@@ -2887,32 +2909,33 @@ msgid "Deploy with Remote Debug"
 msgstr "部署並啟用遠端除錯"
 
 msgid ""
-"When this option is enabled, using one-click deploy will make the executable "
+"When this option is enabled, using remote deploy will make the executable "
 "attempt to connect to this computer's IP so the running project can be "
 "debugged.\n"
 "This option is intended to be used for remote debugging (typically with a "
 "mobile device).\n"
 "You don't need to enable it to use the GDScript debugger locally."
 msgstr ""
-"啟用後，使用一鍵部署時產生的執行檔將嘗試連線至本機 IP 以便除錯執行中的專案。\n"
-"此功能設計用於遠端除錯（通常搭配行動裝置）。\n"
-"若僅在本機使用 GDScript 除錯器則不需啟用。"
+"啟用此選項時，使用遠端部署會讓產生的執行檔將嘗試連線至本機 IP， 以便除錯執行中"
+"的專案。\n"
+"此選項設計用於遠端除錯（通常搭配行動裝置一起使用）。\n"
+"你不需要啟用此選項，即可在本機使用 GDScript 除錯器。"
 
 msgid "Small Deploy with Network Filesystem"
 msgstr "使用網路檔案系統進行小型部署"
 
 msgid ""
-"When this option is enabled, using one-click deploy for Android will only "
-"export an executable without the project data.\n"
+"When this option is enabled, using remote deploy for Android will only export "
+"an executable without the project data.\n"
 "The filesystem will be provided from the project by the editor over the "
 "network.\n"
 "On Android, deploying will use the USB cable for faster performance. This "
 "option speeds up testing for projects with large assets."
 msgstr ""
-"啟用後，一鍵部署至 Android 只會匯出不含專案資料的執行檔。\n"
+"啟用此選項時，遠端部屬至 Android 只會匯出不含專案資料的執行檔。\n"
 "專案檔案系統將由編輯器透過網路提供。\n"
-"在 Android 上部署時會使用 USB 線以獲得更佳效能。此選項能加速大型資源專案的測試"
-"流程。"
+"在 Android 上，部署將使用 USB 線以獲得更佳效能。此選項能加速具有大型資源專案的"
+"測試速度。"
 
 msgid "Visible Collision Shapes"
 msgstr "顯示碰撞區域"
@@ -3489,6 +3512,9 @@ msgstr "圖示"
 msgid "Styles"
 msgstr "樣式"
 
+msgid "Sounds"
+msgstr "聲音"
+
 msgid "This theme property may be changed or removed in future versions."
 msgstr "這個佈景主題屬性在未來版本中可能會變更或移除。"
 
@@ -3570,26 +3596,20 @@ msgstr "編輯器"
 msgid "Click to copy."
 msgstr "點一下可以複製。"
 
+msgid "Important:"
+msgstr "重要："
+
+msgid "Tip:"
+msgstr "提示："
+
 msgid "Click to open in browser."
 msgstr "點一下可以在瀏覽器中開啟。"
-
-msgid "Toggle Files Panel"
-msgstr "切換檔案面板"
-
-msgid "Scripts"
-msgstr "腳本"
 
 msgid "No description available."
 msgstr "沒有說明。"
 
 msgid "This annotation may be changed or removed in future versions."
 msgstr "此註解可能於未來版本變更或移除。"
-
-msgid "Open"
-msgstr "開啟"
-
-msgid "Open in File Manager"
-msgstr "在檔案管理員中開啟"
 
 msgid "This property can only be set in the Inspector."
 msgstr "此屬性只能在檢視器中設定。"
@@ -3905,6 +3925,9 @@ msgstr[0] "要將 %d 個選取的項目移動到「%s」？"
 msgid "Open Scene"
 msgstr "開啟場景"
 
+msgid "Play Scene"
+msgstr "執行場景"
+
 msgid "New Inherited Scene"
 msgstr "新增繼承場景"
 
@@ -3925,21 +3948,6 @@ msgstr "編輯相依性..."
 
 msgid "Create New"
 msgstr "建立新項目"
-
-msgid "Folder..."
-msgstr "資料夾..."
-
-msgid "Scene..."
-msgstr "場景..."
-
-msgid "Script..."
-msgstr "腳本..."
-
-msgid "Resource..."
-msgstr "資源..."
-
-msgid "TextFile..."
-msgstr "文字檔..."
 
 msgid "Expand Folder"
 msgstr "展開資料夾"
@@ -3977,20 +3985,41 @@ msgstr "在終端機中開啟"
 msgid "Open Folder in Terminal"
 msgstr "在終端機開啟資料夾"
 
+msgid "Download Folder as ZIP"
+msgstr "將資料夾下載為 ZIP 檔"
+
+msgid "Download File"
+msgstr "下載檔案"
+
 msgid "New Folder..."
 msgstr "新增資料夾..."
+
+msgid "Folder..."
+msgstr "資料夾..."
 
 msgid "New Scene..."
 msgstr "新增場景..."
 
+msgid "Scene..."
+msgstr "場景..."
+
 msgid "New Script..."
 msgstr "新增腳本..."
+
+msgid "Script..."
+msgstr "腳本..."
 
 msgid "New Resource..."
 msgstr "新增資源..."
 
+msgid "Resource..."
+msgstr "資源..."
+
 msgid "New TextFile..."
 msgstr "新增文字檔..."
+
+msgid "TextFile..."
+msgstr "文字檔..."
 
 msgid "Sort Files"
 msgstr "檔案排序"
@@ -4030,6 +4059,9 @@ msgstr "複製 UID"
 
 msgid "Open in External Program"
 msgstr "在外部程式中開啟"
+
+msgid "Download File(s)"
+msgstr "下載檔案"
 
 msgid "Red"
 msgstr "紅色"
@@ -4073,11 +4105,14 @@ msgstr "篩選檔案"
 msgid "Directories"
 msgstr "目錄"
 
-msgid "Display Mode"
-msgstr "顯示模式"
-
 msgid "Files"
 msgstr "檔案"
+
+msgid "Thumbnail Size"
+msgstr "縮圖大小"
+
+msgid "Display Mode"
+msgstr "顯示模式"
 
 msgid ""
 "Scanning Files,\n"
@@ -4233,6 +4268,9 @@ msgstr "預設"
 msgid "Set as Default for '%s'"
 msgstr "將「%s」設為預設"
 
+msgid "Load Default"
+msgstr "載入預設"
+
 msgid "Clear Default for '%s'"
 msgstr "清除「%s」的預設"
 
@@ -4275,10 +4313,8 @@ msgid ""
 "settings."
 msgstr "在檔案系統或屬性檢視器中選取資源檔案，以調整匯入設定。"
 
-msgid ""
-"The following resources will be duplicated and embedded within this resource/"
-"object."
-msgstr "以下資源將會複製並嵌入至此資源/物件中。"
+msgid "Resource \"%s\" was made unique."
+msgstr "此資源\"%s\"已是獨立資源。"
 
 msgid "This object has no resources to duplicate."
 msgstr "此物件沒有可複製的資源。"
@@ -4291,6 +4327,12 @@ msgstr "載入資源失敗。"
 
 msgid "(Current)"
 msgstr "（目前）"
+
+msgid "Go to previous edited object in history."
+msgstr "跳至歷史記錄中上一個編輯的物件。"
+
+msgid "Right-click to show history of edited objects."
+msgstr "右鍵點擊以顯示編輯物件的歷史紀錄。"
 
 msgid "Expand Non-Default"
 msgstr "展開非預設"
@@ -4305,10 +4347,10 @@ msgid "Capitalized (e.g. \"%s\")"
 msgstr "字首大寫（例如 \"%s\"）"
 
 msgid "Localized (e.g. \"Z Index\")"
-msgstr "本地化（例如「Z 索引」）"
+msgstr "在地化（例如「Z 索引」）"
 
 msgid "Localization not available for current language."
-msgstr "目前語言不支援本地化。"
+msgstr "目前語言不支援在地化。"
 
 msgid "Copy Properties"
 msgstr "複製屬性"
@@ -4322,20 +4364,32 @@ msgstr "屬性檢視器"
 msgid "Open Inspector Dock"
 msgstr "開啟屬性檢視器面板"
 
-msgid "Create a new resource in memory and edit it."
-msgstr "在記憶體中建立新資源並編輯。"
-
-msgid "Load an existing resource from disk and edit it."
-msgstr "從磁碟載入現有資源並編輯。"
+msgid "Go to next edited object in history."
+msgstr "跳至歷史記錄中下一個編輯的物件。"
 
 msgid "Save the currently edited resource."
 msgstr "儲存目前編輯的資源。"
 
-msgid "Save As..."
-msgstr "另存新檔…"
-
 msgid "Extra resource options."
 msgstr "更多資源選項。"
+
+msgid "New Resource"
+msgstr "新增資源"
+
+msgid "Create a new resource in memory and edit it."
+msgstr "在記憶體中建立新資源並編輯。"
+
+msgid "Load Resource..."
+msgstr "載入資源..."
+
+msgid "Load a resource from disk and edit it."
+msgstr "從磁碟載入資源並編輯。"
+
+msgid "Save Resource"
+msgstr "儲存資源"
+
+msgid "Save Resource As..."
+msgstr "另存資源為..."
 
 msgid "Edit Resource from Clipboard"
 msgstr "編輯剪貼簿中的資源"
@@ -4343,23 +4397,11 @@ msgstr "編輯剪貼簿中的資源"
 msgid "Copy Resource"
 msgstr "複製資源"
 
-msgid "Make Resource Built-In"
-msgstr "轉為內建資源"
-
-msgid "Go to previous edited object in history."
-msgstr "跳至歷史記錄中上一個編輯的物件。"
-
-msgid "Go to next edited object in history."
-msgstr "跳至歷史記錄中下一個編輯的物件。"
-
-msgid "History of recently edited objects."
-msgstr "最近編輯的物件歷史記錄。"
-
-msgid "Open documentation for this object."
-msgstr "開啟該物件的說明文件。"
-
 msgid "Open Documentation"
 msgstr "開啟說明文件"
+
+msgid "Make Resource Built-In"
+msgstr "轉為內建資源"
 
 msgid "Filter Properties"
 msgstr "篩選屬性"
@@ -4370,11 +4412,16 @@ msgstr "管理物件屬性。"
 msgid "Information"
 msgstr "資訊"
 
+msgid ""
+"The following resources will be duplicated and embedded within this resource/"
+"object:"
+msgstr "以下資源將會被複製並嵌入至此資源/物件中。"
+
 msgid "No parent to instantiate a child at."
-msgstr "沒有父節點可用來實例化子節點。"
+msgstr "沒有父節點可用來實體化子節點。"
 
 msgid "No parent to instantiate the scenes at."
-msgstr "無父節點可用來實例化場景。"
+msgstr "無父節點可用來實體化場景。"
 
 msgid "Error loading scene from %s"
 msgstr "自 %s 中載入場景時發生錯誤"
@@ -4385,18 +4432,22 @@ msgstr "從 %s 實例化場景時出錯"
 msgid ""
 "Cannot instantiate the scene '%s' because the current scene exists within one "
 "of its nodes."
-msgstr "無法實例化場景「%s」，因為目前場景已存在於其某個節點中。"
+msgstr "無法實體化場景「%s」，因為目前場景已存在於該場景的一個節點中。"
 
 msgid "Instantiate Scene"
-msgid_plural "Instantiate Scenes"
-msgstr[0] "實例化場景"
+msgstr "實體化場景"
+
+msgid "Instantiate Scenes"
+msgstr "實體化場景"
 
 msgid "Error loading audio stream from %s"
 msgstr "載入音訊串流時發生錯誤，檔案：%s"
 
 msgid "Create AudioStreamPlayer"
-msgid_plural "Create AudioStreamPlayers"
-msgstr[0] "新增 AudioStreamPlayer"
+msgstr "新增 AudioStreamPlayer"
+
+msgid "Create AudioStreamPlayers"
+msgstr "新增 AudioStreamPlayer"
 
 msgid "Replace with Branch Scene"
 msgstr "取代分支場景"
@@ -4423,7 +4474,7 @@ msgid "Node must belong to the edited scene to become root."
 msgstr "節點必須屬於已編輯的場景才能轉為根節點。"
 
 msgid "Instantiated scenes can't become root"
-msgstr "實例化的場景無法轉為根節點"
+msgstr "實體化的場景無法轉為根節點"
 
 msgid "Make node as Root"
 msgstr "將節點設為根節點"
@@ -4455,7 +4506,7 @@ msgid ""
 "FileSystem dock context menu\n"
 "or create an inherited scene using Scene > New Inherited Scene... instead."
 msgstr ""
-"無法將根節點分支另存為實例化場景。\n"
+"無法將根節點分支另存為實體化場景。\n"
 "要建立目前場景的可編輯複本，請在「檔案系統」面板右鍵複製；\n"
 "或使用「場景 > 新增繼承場景…」來建立繼承場景。"
 
@@ -4464,15 +4515,15 @@ msgid ""
 "To create a variation of a scene, you can make an inherited scene based on "
 "the instantiated scene using Scene > New Inherited Scene... instead."
 msgstr ""
-"無法儲存已實例化場景的分支。\n"
-"若要建立場景變體，可透過「場景 > 新增繼承場景…」依該實例化場景建立繼承場景。"
+"無法儲存已實體化場景的分支。\n"
+"若要建立場景變體，可透過「場景 > 新增繼承場景…」依該實體化場景建立繼承場景。"
 
 msgid ""
 "Can't save a branch which is a child of an already instantiated scene.\n"
 "To save this branch into its own scene, open the original scene, right click "
 "on this branch, and select \"Save Branch as Scene\"."
 msgstr ""
-"無法儲存已實例化場景子項的分支。\n"
+"無法儲存已實體化場景子項的分支。\n"
 "如欲將此分支另存為新場景，請開啟原始場景、右鍵此分支並選擇「將分支儲存為場"
 "景」。"
 
@@ -4485,23 +4536,8 @@ msgstr ""
 "若要將此分支另存為新場景，請開啟原始場景、右鍵此分支並選擇「將分支儲存為場"
 "景」。"
 
-msgid "Save New Scene As..."
-msgstr "另存新場景為..."
-
-msgid ""
-"Disabling \"Editable Children\" will cause all properties of this subscene's "
-"descendant nodes to be reverted to their default."
-msgstr "停用「可編輯子節點」後，此子場景所有後代節點的屬性都會還原為預設值。"
-
-msgid ""
-"Enabling \"Load as Placeholder\" will disable \"Editable Children\" and cause "
-"all properties of the node to be reverted to their default."
-msgstr ""
-"啟用「Load as Placeholder」會停用「Editable Children」，並使所有屬性恢復預設"
-"值。"
-
 msgid "Toggle Load as Placeholder"
-msgstr "切換「以預留位置載入」"
+msgstr "切換載入為預留位置"
 
 msgid "Make Local"
 msgstr "轉為本地"
@@ -4552,7 +4588,7 @@ msgid "Can't operate on nodes the current scene inherits from!"
 msgstr "無法對目前場景繼承來源的節點進行操作！"
 
 msgid "This operation can't be done on instantiated scenes."
-msgstr "無法在實例化的場景上執行此操作。"
+msgstr "無法在實體化的場景上執行此操作。"
 
 msgid "Reparent Node"
 msgstr "重新指定父節點"
@@ -4564,13 +4600,16 @@ msgid "Set Shader"
 msgstr "設定著色器"
 
 msgid "Toggle Editable Children"
-msgstr "切換是否能編輯子節點"
+msgstr "切換是否可編輯子節點"
 
 msgid "Cut Node(s)"
 msgstr "剪下節點"
 
 msgid "Remove Node(s)"
 msgstr "移除節點"
+
+msgid "Create Node(s)"
+msgstr "建立節點"
 
 msgid "Change type of node(s)"
 msgstr "更改節點的型別"
@@ -4605,7 +4644,7 @@ msgid "Error duplicating scene to save it."
 msgstr "複製場景以進行儲存時發生錯誤。"
 
 msgid "Instantiate Script"
-msgstr "實例化腳本"
+msgstr "實體化腳本"
 
 msgid "<unknown>"
 msgstr "<未知>"
@@ -4771,7 +4810,7 @@ msgstr "新增／建立新節點。"
 msgid ""
 "Instantiate a scene file as a Node. Creates an inherited scene if no root "
 "node exists."
-msgstr "將場景檔案實例化為節點；若不存在根節點則建立繼承場景。"
+msgstr "將場景檔案實體化為節點；若不存在根節點則建立繼承場景。"
 
 msgid "Filter Nodes"
 msgstr "節點篩選"
@@ -4804,6 +4843,31 @@ msgstr "本機"
 
 msgid "Delete Related Animation Tracks"
 msgstr "刪除相關的動畫軌道"
+
+msgid ""
+"Disabling \"Editable Children\" will cause all properties of this subscene's "
+"descendant nodes to be reverted to their default.\n"
+"For the reversion to be immediate, the scene needs to be reloaded (changes "
+"won't be discarded, but there's no undo)."
+msgstr ""
+"停用「可編輯子節點」將導致此子場景所有後代節點的屬性都會還原為預設值。\n"
+"要使恢復並立即生效，需要重新載入場景（更改不會被拋棄，但是無法還原）。"
+
+msgid "OK (No Reload)"
+msgstr "確定（不會重新載入）"
+
+msgid ""
+"Enabling \"Load as Placeholder\" will disable \"Editable Children\" and cause "
+"all properties of the node to be reverted to their default.\n"
+"For the reversion to be immediate, the scene needs to be reloaded (changes "
+"won't be discarded, but there's no undo)"
+msgstr ""
+"啟用「載入為預留位置」會停用「可編輯子節點」，並使該節點所有屬性恢復為預設"
+"值。\n"
+"要使其恢復並立即生效，需要重新載入場景（更改不會被拋棄，但無法還原）"
+
+msgid "Save New Scene As..."
+msgstr "另存新場景為..."
 
 msgid "Clear Inheritance? (No Undo!)"
 msgstr "確定要清除繼承嗎？（無法復原！）"
@@ -4878,13 +4942,16 @@ msgstr "編輯器訊息"
 msgid "Toggle visibility of editor messages."
 msgstr "顯示／取消顯示編輯器訊息。"
 
+msgid "The Android build template is already installed."
+msgstr "Andoird 建置模板已安裝。"
+
 msgid ""
-"The Android build template is already installed in this project and it won't "
-"be overwritten.\n"
-"Remove the \"%s\" directory manually before attempting this operation again."
+"Remove the \"%s\" directory manually, or enable automatic deletion in the "
+"Editor Settings (Export > Android > Build > Automatically Delete Build "
+"Directory) before attempting this operation again."
 msgstr ""
-"Android 建構範本已安裝在該專案中，並且不會被覆蓋。\n"
-"再次嘗試此操作之前，請手動刪除“%s”目錄。"
+"請在再次嘗試此操作之前，手動刪除 \"%s\" 目錄，或在編輯器設置（匯出 > Android "
+"> 建置 > 自動刪除建置目錄）中啟用自動刪除。"
 
 msgid ""
 "This will set up your project for gradle Android builds by installing the "
@@ -4957,9 +5024,6 @@ msgid ""
 "This resource can't be saved because it does not belong to the edited scene. "
 "Make it unique first."
 msgstr "由於該資源不屬於已編輯的場景，無法儲存該資源。請先使其獨立化。"
-
-msgid "Save Resource As..."
-msgstr "另存資源為..."
 
 msgid "Can't open file for writing:"
 msgstr "無法開啟文件進行寫入："
@@ -5083,7 +5147,7 @@ msgid ""
 "This resource belongs to a scene that was instantiated or inherited.\n"
 "Changes to it must be made inside the original scene."
 msgstr ""
-"此資源屬於已被實例化或被繼承的場景。\n"
+"此資源屬於已被實體化或被繼承的場景。\n"
 "對它的改動必須在原本場景內。"
 
 msgid ""
@@ -5145,8 +5209,8 @@ msgstr "目前場景沒有根節點，但仍然保存了 %d 個已修改的外�
 
 msgid ""
 "A root node is required to save the scene. You can add a root node using the "
-"Scene tree dock."
-msgstr "必須有根節點才可儲存場景。您可使用場景停佇列以加入一個根節點。"
+"Scene dock."
+msgstr "必須有根節點才可儲存場景。您可使用場景面板來加入一個根節點。"
 
 msgid "Save Scene As..."
 msgstr "另存場景為…"
@@ -5478,8 +5542,8 @@ msgstr "版本控制設定…"
 msgid "Pack Project as ZIP..."
 msgstr "將專案打包爲 ZIP…"
 
-msgid "Install Android Build Template..."
-msgstr "安裝 Android 建置範本…"
+msgid "Setup Android Build..."
+msgstr "設定 Android 建置…"
 
 msgid "Open User Data Folder"
 msgstr "開啟使用者資料資料夾"
@@ -5547,6 +5611,26 @@ msgstr "切換／取消專注模式。"
 msgid "Copy Text"
 msgstr "複製文字"
 
+msgid ""
+"Clear all caches for the current project, including the cache for imported "
+"assets, exported assets, shaders, UIDs, scripts, and scene groups. New caches "
+"will be built upon restarting or exporting the project.\n"
+"\n"
+"Note that clearing the cache is almost always a workaround for a bug. If you "
+"can consistently reproduce the invalid cache or unexpected behavior that is "
+"solved by clearing the cache, please report this bug (\"Help > Report a "
+"Bug\") with reproduction steps."
+msgstr ""
+"清除目前專案所有快取，包含匯入素材、匯出素材、著色器、UID、腳本和場景群組的快"
+"取。新的快取將會在重新啟動或匯出專案時建置。\n"
+"\n"
+"請注意，清除快取幾乎都是針對 Bug 的臨時解法。如果您遇到清除快取就能解決的無效"
+"快取或非預期行為，且能穩定重現該問題，請附上重現步驟並回報此 Bug（\"說明\" > "
+"\"回報錯誤\"）。"
+
+msgid "Clear & Restart"
+msgstr "清除並重新啟動"
+
 msgid "Command Palette"
 msgstr "指令面板"
 
@@ -5613,6 +5697,9 @@ msgstr "專案設定"
 msgid "Find in Files..."
 msgstr "在檔案中尋找…"
 
+msgid "Replace in Files..."
+msgstr "在檔案中取代..."
+
 msgid "Export..."
 msgstr "匯出…"
 
@@ -5628,6 +5715,12 @@ msgstr "引擎編譯組態編輯器…"
 msgid "Upgrade Project Files..."
 msgstr "升級專案檔案…"
 
+msgid "Clear Project Cache..."
+msgstr "清除專案快取..."
+
+msgid "Download Project"
+msgstr "下載專案"
+
 msgid "Reload Current Project"
 msgstr "重新載入目前專案"
 
@@ -5639,9 +5732,6 @@ msgstr "指令面板…"
 
 msgid "Take Screenshot"
 msgstr "螢幕截圖"
-
-msgid "Toggle Fullscreen"
-msgstr "開啟／取消全螢幕顯示"
 
 msgid "Search Help..."
 msgstr "搜尋幫助…"
@@ -5786,11 +5876,67 @@ msgstr "選擇目前項目"
 msgid "Open Project Settings"
 msgstr "開啟專案設定"
 
-msgid "Ok"
-msgstr "OK"
-
 msgid "Warning!"
 msgstr "警告！"
+
+msgid "Enable online mode for Android SDK setup?"
+msgstr "是否啟用 Android SDK 線上安裝模式？"
+
+msgid "Setup Android SDK?"
+msgstr "是否安裝 Android SDK？"
+
+msgid "Enable online mode for Java SDK setup?"
+msgstr "是否啟用 JavaSDK 線上安裝模式？"
+
+msgid "Setup Java SDK?"
+msgstr "是否安裝 Java SDK？"
+
+msgid "Downloading Android SDK..."
+msgstr "正在下載 Android SDK…"
+
+msgid "Downloading Java SDK..."
+msgstr "正在下載 Java SDK…"
+
+msgid "Installing Android SDK..."
+msgstr "正在安裝 Android SDK…"
+
+msgid "Installing Java SDK..."
+msgstr "正在安裝 Java SDK…"
+
+msgid "Installing Android SDK package: %s"
+msgstr "安裝 Android 建置範本：%s"
+
+msgid "Installation of Android SDK packages failed. Check output for the error."
+msgstr "安裝 Android 專案失敗，請檢查輸出以確認錯誤。"
+
+msgid "Invalid Java SDK path in Editor Settings."
+msgstr "編輯器設定中的 Java SDK 路徑無效。"
+
+msgid "Invalid Java SDK setup."
+msgstr "Java SDK 設定無效。"
+
+msgid ""
+"Unable to find 'java' command using the Java SDK path. Please check the Java "
+"SDK directory specified in Editor Settings."
+msgstr ""
+"無法透過 Java SDK 路徑找到 \"java\" 指令。請檢查編輯器設定中指定的 Java SDK 目"
+"錄。"
+
+msgid "Invalid Android SDK path in Editor Settings."
+msgstr "編輯器設定中指定的 Android SDK 路徑無效。"
+
+msgid "Unable to find Android SDK package '%s'."
+msgstr "找不到 Android SDK platform-tools 的 adb 指令 '%s'。"
+
+msgid ""
+"Unable to find Android SDK platform-tools' adb command. Please check in the "
+"Android SDK directory specified in Editor Settings."
+msgstr ""
+"無法找到 Android SDK platform-tools 中的adb命令。請檢查編輯器設定中指定的 "
+"Android SDK 目錄。"
+
+msgid "Android SDK Manager"
+msgstr "Android ADK 管理氣"
 
 msgid "Can't get filesystem access."
 msgstr "無法存取檔案系統。"
@@ -5956,7 +6102,7 @@ msgstr "「Shader Baker」無法與相容性渲染器一同使用。"
 msgid ""
 "The editor is currently using a different renderer than what the target "
 "platform will use. \"Shader Baker\" won't be able to include core shaders. "
-"Switch to \"%s\" renderer temporarily to fix this."
+"Switch to the \"%s\" renderer temporarily to fix this."
 msgstr ""
 "目前編輯器使用的渲染器與目標平台不同。「Shader Baker」將無法包含核心著色器。請"
 "暫時切換至「%s」渲染器以修正此問題。"
@@ -6060,6 +6206,22 @@ msgstr "已啟用攝影機模組，但尚未設定攝影機的用途說明。"
 msgid "Invalid additional PList content: "
 msgstr "額外 PList 內容無效： "
 
+msgid "Export Icons"
+msgstr "匯出圖示"
+
+msgid "Could not open a directory at path \"%s\"."
+msgstr "無法開啟路徑「%s」的目錄。"
+
+msgid ""
+"ETC2/ASTC texture compression is required for %s export. In the Project "
+"Settings, search for 'ETC2' in the search field, or enable 'Advanced "
+"Settings', and go to Rendering > Textures > VRAM Compression to enable "
+"'Import ETC2 ASTC'."
+msgstr ""
+"匯出 %s Android 版本需要 ETC2/ASTC 紋理壓縮格式。請在“專案設定”中搜尋欄位 "
+"'ETC2'，或者啟用“進階設定”並進入 算繪 > 紋理 > VRAM 壓縮，以開啟 匯入 ETC2 "
+"ASTC 選項。"
+
 msgid "Select device from the list"
 msgstr "從清單中選擇裝置"
 
@@ -6088,17 +6250,31 @@ msgid "\"Shader Baker\" is not supported when using the Compatibility renderer."
 msgstr "在相容性渲染器下不支援「Shader Baker」。"
 
 msgid ""
-"The editor is currently using a different renderer than what the target "
-"platform will use. \"Shader Baker\" won't be able to include core shaders. "
-"Switch to the \"%s\" renderer temporarily to fix this."
+"Export Debug Symbols is set, but no export template .debugsymbols "
+"nor .debugsymbols.zip found for: %s"
 msgstr ""
-"目前編輯器使用的渲染器與目標平台不同。「Shader Baker」將無法包含核心著色器。請"
-"暫時切換至「%s」渲染器以修正此問題。"
+"已設置匯出偵錯符號，但未找到用於匯出範本的 .debugsymbols "
+"或 .debugsymbols.zip：%s"
 
 msgid ""
 "A texture format must be selected to export the project. Please select at "
 "least one texture format."
 msgstr "必須選擇一種貼圖格式才能匯出專案。請至少選擇一種貼圖格式。"
+
+msgid "Could not find debug symbols to export: \"%s\"."
+msgstr "無法找到可匯出的偵錯符號：「%s」。"
+
+msgid "Could not find debug symbols to export: \"%s\" \"%s\"."
+msgstr "無法找到可匯出的偵錯符號：「%s」「%s」。"
+
+msgid "Could not open debug symbols to export: \"%s\" \"%s\"."
+msgstr "無法開啟偵錯符號以進行匯出：「%s」「%s」。"
+
+msgid "Failed to copy file \"%s\"."
+msgstr "複製文件 \"%s\" 失敗。"
+
+msgid "Executable and symbols debug ID mismatch: %s != %s."
+msgstr "可執行檔和除錯符號ID不匹配：%s != %s。"
 
 msgid "Prepare Template"
 msgstr "準備範本"
@@ -6153,6 +6329,9 @@ msgstr ""
 
 msgid "Error parsing JSON with the list of mirrors. Please report this issue!"
 msgstr "解析鏡像列表的 JSON 時發生錯誤。請回報此問題！"
+
+msgid "Official Releases mirror"
+msgstr "官方發行版鏡像站"
 
 msgid "No mirrors"
 msgstr "沒有可用的鏡像站"
@@ -6242,7 +6421,10 @@ msgid "Android APK template and source for Gradle builds."
 msgstr "用於 Gradle 建置的 Android APK 範本和原始檔。"
 
 msgid "Build for Apple's iOS."
-msgstr "為蘋果的 iOS 建造。"
+msgstr "適用於 Apple iOS 的建置。"
+
+msgid "Build for Apple's visionOS."
+msgstr "適用於 Apple visionOS 的建置。"
 
 msgid "ICU Data"
 msgstr "ICU 資料"
@@ -6337,6 +6519,9 @@ msgstr ""
 "下載失敗。\n"
 "原因：%s。"
 
+msgid "Deleting Android Build Directory"
+msgstr "正在刪除 Android 建置目錄"
+
 msgid "Uncompressing Android Build Sources"
 msgstr "正在解壓縮 Android 建置來源"
 
@@ -6391,6 +6576,9 @@ msgstr "無法連線至鏡像"
 msgid "No response from the mirror"
 msgstr "鏡像沒有回應"
 
+msgid "Request timed out"
+msgstr "請求逾時"
+
 msgid "Request failed"
 msgstr "要求失敗"
 
@@ -6411,6 +6599,15 @@ msgstr "範本壓縮檔的檔頭無效。"
 
 msgid "Requested template not found in the archive."
 msgstr "壓縮檔中找不到要求的範本。"
+
+msgid "%s. Download failed after %d retries."
+msgstr "%s 。重試 %d 次後下載失敗。"
+
+msgid "Failed to open downloaded template fragment."
+msgstr "打開已下載的範本片段失敗。"
+
+msgid "Failed to read downloaded template fragment."
+msgstr "讀取已下載的範本片段失敗。"
 
 msgid "Archive fragment too small. Loaded: %d, required: %d."
 msgstr "檔案片段太小。已載入：%d，所需：%d。"
@@ -6472,6 +6669,18 @@ msgstr "使用每個已定義的預設設定來匯出此專案。"
 msgid "All presets must have an export path defined for Export All to work."
 msgstr "所有預設設定都必須先定義匯出路徑，才能使用「全部匯出」。"
 
+msgid "Setup Android Build"
+msgstr "安裝 Android 建置環境"
+
+msgid "Setup Java SDK"
+msgstr "安裝 Java SDK"
+
+msgid "Setup Android SDK"
+msgstr "安裝 Android SDK"
+
+msgid "Advanced settings are always shown when searching."
+msgstr "搜尋時總是顯示進階設定。"
+
 msgid "Hide encryption key"
 msgstr "隱藏加密金鑰"
 
@@ -6518,10 +6727,10 @@ msgid "Add..."
 msgstr "新增…"
 
 msgid ""
-"If checked, the preset will be available for use in one-click deploy.\n"
+"If checked, the preset will be available for use in remote deploy.\n"
 "Only one preset per platform may be marked as runnable."
 msgstr ""
-"若勾選，該預設設定即可用於單鍵部署。\n"
+"若勾選，該預設設定將可用於遠端部署。\n"
 "每個平台僅能將一個預設設定標記為可執行。"
 
 msgid "Advanced Options"
@@ -6535,6 +6744,9 @@ msgstr "匯出路徑"
 
 msgid "Options"
 msgstr "選項"
+
+msgid "Filter Options"
+msgstr "篩選選項"
 
 msgid "Resources"
 msgstr "資源"
@@ -6685,6 +6897,9 @@ msgstr ""
 msgid "More Info..."
 msgstr "更多資訊…"
 
+msgid "Scripts"
+msgstr "腳本"
+
 msgid "GDScript Export Mode:"
 msgstr "GDScript 匯出模式："
 
@@ -6777,6 +6992,9 @@ msgstr "按路徑排序（遞減）"
 
 msgid "Dependency Editor"
 msgstr "相依性編輯器"
+
+msgid "Project setting: %s"
+msgstr "專案設定： %s"
 
 msgid "Owners of: %s (Total: %d)"
 msgstr "「%s」的擁有者（總計：%d）"
@@ -7181,8 +7399,11 @@ msgstr "移動"
 msgid "No sub-resources found."
 msgstr "未找到子資源。"
 
-msgid "Open a list of sub-resources."
-msgstr "開啟子資源列表。"
+msgid "Type: %s"
+msgstr "型別：%s"
+
+msgid "Click to open a list of sub-resources."
+msgstr "點擊以開啟子資源列表。"
 
 msgid "Search files..."
 msgstr "搜尋檔案…"
@@ -7263,6 +7484,9 @@ msgstr ""
 "Git 提交日期：%s\n"
 "點一下複製版本資訊。"
 
+msgid "Copied Godot editor version."
+msgstr "已複製 Godot 編輯器版本。"
+
 msgid "Switch Layout"
 msgstr "切換版面配置"
 
@@ -7271,6 +7495,9 @@ msgstr "鎖定面板"
 
 msgid "Switch Embedded Panel Position"
 msgstr "切換嵌入式面板位置"
+
+msgid "Tab"
+msgstr "Tab"
 
 msgid "Make this panel floating in the screen %d."
 msgstr "讓這個面板在螢幕 %d 中浮動。"
@@ -7473,16 +7700,19 @@ msgstr "音訊流匯入器：%s"
 msgid "Enable"
 msgstr "啟用"
 
-msgid "Enable looping."
+msgid "Enables looping."
 msgstr "啟用循環。"
 
 msgid "Offset:"
 msgstr "偏移："
 
 msgid ""
-"Loop offset (from beginning). Note that if BPM is set, this setting will be "
-"ignored."
-msgstr "循環偏移量（自開頭起）。若已設定 BPM，此設定將被忽略。"
+"The loop start position, in seconds.\n"
+"This is the position the stream's playback will return to when the end of the "
+"loop is reached."
+msgstr ""
+"循環起始位置，單位為秒。\n"
+"當撥放到達循環終點時，串流播放將會回到該位置。"
 
 msgid "Loop:"
 msgstr "循環："
@@ -7491,34 +7721,38 @@ msgid "BPM:"
 msgstr "BPM："
 
 msgid ""
-"Configure the Beats Per Measure (tempo) used for the interactive streams.\n"
-"This is required in order to configure beat information."
+"The stream's tempo, in beats per minute, used for tempo-synced looping and "
+"interactive streams.\n"
+"This is required in order to configure beat and bar information."
 msgstr ""
-"設定互動式串流使用的節奏（每分鐘拍數，BPM）。\n"
-"要設定節拍資訊必須先完成此設定。"
+"串流的拍速，單位為每分鐘拍數，用於節拍同步循環和互動式串流。\n"
+"要設定節拍和小節資訊必須先完成此設定。"
 
 msgid "Beat Count:"
 msgstr "節拍數："
 
 msgid ""
-"Configure the amount of Beats used for music-aware looping. If zero, it will "
-"be autodetected from the length.\n"
+"The stream's length, in number of beats, used for tempo-synced looping and "
+"interactive streams.\n"
+"If 0, the stream's duration will be used instead.\n"
 "It is recommended to set this value (either manually or by clicking on a beat "
-"number in the preview) to ensure looping works properly."
+"number in the preview) to ensure tempo-synced looping works properly."
 msgstr ""
-"設定音樂感知循環的節拍數。如果為 0，將依長度自動偵測。\n"
-"建議手動輸入（或按一下預覽中的節拍號碼）以確保循環正常工作。"
+"串流的長度，以節拍數計算，用於節拍同步循環播放與互動式串流。\n"
+"若為 0，則改用串流的實際時長。\n"
+"建議設定此數值（可手動輸入，或點擊預覽中的節拍編號），以確保節拍同步循環功能正"
+"常運作。"
 
 msgid "Bar Beats:"
 msgstr "每小節節拍："
 
 msgid ""
-"Configure the Beats Per Bar. This used for music-aware transitions between "
-"AudioStreams."
-msgstr "設定每小節的節拍數，此值用於 AudioStream 之間的音樂感知轉場。"
+"The number of beats in a single bar of the stream, used for beat-synced "
+"looping and interactive streams."
+msgstr "串流中單個小節的節拍數，用於節拍同步循環與互動式串流。"
 
-msgid "Music Playback:"
-msgstr "音樂播放："
+msgid "Music Information:"
+msgstr "音樂資訊："
 
 msgid "Preview:"
 msgstr "預覽："
@@ -7800,6 +8034,15 @@ msgid "(%d change)"
 msgid_plural "(%d changes)"
 msgstr[0] "(%d變更)"
 
+msgid "Copy Value"
+msgstr "複製數值"
+
+msgid "Paste Value"
+msgstr "貼上數值"
+
+msgid "Copy Property Path"
+msgstr "複製屬性路徑"
+
 msgid "Copy Section Values"
 msgstr "複製所選值"
 
@@ -7886,15 +8129,6 @@ msgstr "已解除釘選%s"
 
 msgid "Add metadata %s"
 msgstr "新增metadata %s"
-
-msgid "Copy Value"
-msgstr "複製數值"
-
-msgid "Paste Value"
-msgstr "貼上數值"
-
-msgid "Copy Property Path"
-msgstr "複製屬性路徑"
 
 msgid "Edit Text:"
 msgstr "編輯文字："
@@ -7983,17 +8217,20 @@ msgstr "臨時歐拉角"
 msgid "Temporary Euler %s"
 msgstr "臨時歐拉角 %s"
 
-msgid "Assign..."
-msgstr "指派..."
-
-msgid "Assign Node"
-msgstr "指派節點"
+msgid "Invalid node path \"%s\" (relative to %s)."
+msgstr "無效的節點路徑\"%s\"（相對於%s）。"
 
 msgid "Copy as Text"
 msgstr "複製為文字"
 
 msgid "Show Node in Tree"
 msgstr "在節點樹中顯示"
+
+msgid "Assign..."
+msgstr "指派..."
+
+msgid "Assign Node"
+msgstr "指派節點"
 
 msgid "Node Path"
 msgstr "節點路徑"
@@ -8063,10 +8300,10 @@ msgid "Add Key/Value Pair"
 msgstr "新增索引鍵／值組"
 
 msgid "Localizable String (Nil)"
-msgstr "當地語系化字串(Nil)"
+msgstr "可在地化字串(Nil)"
 
 msgid "Localizable String (size %d)"
-msgstr "當地語系化字串(大小%d)"
+msgstr "可在地化字串(大小%d)"
 
 msgid "Remove Translation"
 msgstr "移除翻譯"
@@ -8165,9 +8402,6 @@ msgstr "大小：%s"
 msgid "Invalid file or broken link."
 msgstr "無效的檔案或連結已損壞。"
 
-msgid "Type: %s"
-msgstr "型別：%s"
-
 msgid "Dimensions: %d × %d"
 msgstr "尺寸：%d × %d"
 
@@ -8179,9 +8413,6 @@ msgstr "長度：%0.1f 秒"
 
 msgid "Length: %0.3fs"
 msgstr "長度：%0.3f 秒"
-
-msgid "Advanced settings are always shown when searching."
-msgstr "搜尋時總是顯示進階設定。"
 
 msgid "Event Configured"
 msgstr "事件已設定"
@@ -8245,6 +8476,11 @@ msgstr "外掛名稱不可為空白。"
 
 msgid "Subfolder name is not a valid folder name."
 msgstr "子資料夾名稱不是有效的資料夾名稱。"
+
+msgid ""
+"Subfolder name cannot start with \".\", as it will make it a hidden folder on "
+"some systems."
+msgstr "子資料夾名稱不能以\".\"開頭，否則在某些系統上會使其成為隱藏資料夾。"
 
 msgid "Subfolder cannot be one which already exists."
 msgstr "子資料夾不能為已存在的資料夾。"
@@ -8530,6 +8766,16 @@ msgstr "專案安裝路徑："
 msgid "Renderer:"
 msgstr "渲染器："
 
+msgid ""
+"Either RenderingDevice or the Forward+ rendering method was disabled at "
+"compile time."
+msgstr "編譯時禁用了 RenderingDevice 或 Forward+ 渲染方法。"
+
+msgid ""
+"Either RenderingDevice or the Mobile rendering method was disabled at compile "
+"time."
+msgstr "編譯時禁用了 RenderingDevice 或 Mobile 渲染方法。"
+
 msgid "More information"
 msgstr "更多資訊"
 
@@ -8572,9 +8818,6 @@ msgstr "開啟會降級成 Godot %s.%s。"
 msgid "Downgrading projects is not recommended."
 msgstr "不建議降低專案版本。"
 
-msgid "Unknown version"
-msgstr "未知版本"
-
 msgid "This project uses an unknown version of Godot."
 msgstr "不知此專案使用的 Godot 版本。"
 
@@ -8586,9 +8829,6 @@ msgstr "錯誤：檔案系統中找不到專案。"
 
 msgid "Toggle Favorite"
 msgstr "新增／取消我的最愛"
-
-msgid "Open in file manager"
-msgstr "在檔案管理員中開啟"
 
 msgid "Last edited timestamp"
 msgstr "最後編輯時間"
@@ -8956,8 +9196,17 @@ msgstr "正常編輯"
 msgid "Edit in Recovery Mode"
 msgstr "在恢復模式中編輯"
 
-msgid "Backup project first"
-msgstr "先備份專案"
+msgid "Back Up Project First"
+msgstr "事先備份專案"
+
+msgid "Upgrade All Project Files"
+msgstr "升級專案檔案"
+
+msgid ""
+"Automatically runs the upgrade tool. This may take a while to finish. The "
+"editor may restart during the process."
+msgstr ""
+"自動執行升級工具。這可能需要一段時間才能完成。在此期間，編輯器可能會重啟。"
 
 msgid "Convert Full Project"
 msgstr "轉換整個專案"
@@ -9034,8 +9283,8 @@ msgstr "樣式"
 msgid "Color Preset"
 msgstr "色彩"
 
-msgid "Custom preset can be further configured in the editor."
-msgstr "可於編輯器中進一步自訂色彩。"
+msgid "Custom preset can be further configured in the full settings."
+msgstr "自訂預設設定可在完整設置中進一步設置。"
 
 msgid "Display Scale"
 msgstr "顯示比例"
@@ -9259,8 +9508,8 @@ msgstr "遠端部署"
 msgid "Project Run"
 msgstr "執行專案"
 
-msgid "Suspend/Resume Embedded Project"
-msgstr "暫停／恢復嵌入專案"
+msgid "Suspend/Resume Embedded Game"
+msgstr "暫停／恢復嵌入的遊戲"
 
 msgid "Next Frame"
 msgstr "下一影格"
@@ -9277,11 +9526,14 @@ msgstr "遊戲啟動中…"
 msgid "Game running not embedded."
 msgstr "遊戲未嵌入編輯器中執行。"
 
-msgid "Press play to start the game."
-msgstr "按下執行鍵開始遊戲。"
+msgid "The game will run in a floating window with an attached toolbar."
+msgstr "遊戲將在一個帶有工具列的浮動視窗中執行。"
 
-msgid "Embedding is disabled."
-msgstr "嵌入功能已停用。"
+msgid "The game will run here within the Game workspace."
+msgstr "遊戲將會在此處的遊戲工作區內執行。"
+
+msgid "The game will run in a floating window without the toolbar."
+msgstr "遊戲將以浮動視窗模式執行，且不顯示工具列。"
 
 msgid "Game embedding not available on your OS."
 msgstr "您的作業系統不支援遊戲嵌入功能。"
@@ -9311,7 +9563,7 @@ msgstr "遊戲在最大化啟動時無法使用嵌入功能。"
 msgid "Game embedding not available when the game starts in fullscreen."
 msgstr "遊戲在全螢幕啟動時無法使用嵌入功能。"
 
-msgid "Game embedding not available in single window mode."
+msgid "Game embedding not available in single-window mode."
 msgstr "單一視窗模式下無法使用遊戲嵌入功能。"
 
 msgid "Game embedding not available when the game starts in headless mode."
@@ -9340,6 +9592,12 @@ msgstr ""
 "\n"
 "參考亮度：%.0f 尼特\n"
 "最大亮度：%.0f 尼特"
+
+msgid "Show selection indicators."
+msgstr "顯示選取指示器。"
+
+msgid "Hide selection indicators."
+msgstr "隱藏選取指示器。"
 
 msgid "Unmute game audio."
 msgstr "取消靜音遊戲音訊。"
@@ -9371,8 +9629,9 @@ msgid ""
 "advanced project setting to a driver\n"
 "that supports HDR output."
 msgstr ""
-"請將進階專案設定 display/display_server/driver\n"
-"變更爲支援 HDR 輸出的驅動程式。"
+"請將display/display_server/driver\n"
+"進階專案設定變更爲\n"
+"支援 HDR 輸出的驅動程式。"
 
 msgid ""
 "Change the rendering/renderer/rendering_method\n"
@@ -9385,16 +9644,55 @@ msgstr ""
 "並將進階專案設定 rendering/rendering_device/driver\n"
 "變更爲支援 HDR 輸出的驅動程式。"
 
-msgid "%s+Alt+RMB: Show list of all nodes at position clicked."
-msgstr "%s+Alt+滑鼠右鍵：顯示點選位置的所有節點列表。"
+msgid "%s+RMB: Show list of all nodes at position clicked, including locked."
+msgstr "%s+滑鼠右鍵：列出點擊位置的所有節點，包含已鎖定者。"
+
+msgid "%s+Drag: Rotate selected node around pivot."
+msgstr "%s+拖曳：讓選取的節點繞著樞軸旋轉。"
+
+msgid "%s+Drag: Move selected node."
+msgstr "%s+拖曳：移動選取的節點。"
+
+msgid "%s+%s+Drag: Scale selected node."
+msgstr "%s+%s+拖曳：縮放選取的節點。"
+
+msgid "V: Set selected node's pivot position."
+msgstr "V：設定所選節點的樞軸位置。"
+
+msgid "Shift: Scale proportionally."
+msgstr "Shift：按比例縮放。"
+
+msgid "Show list of selectable nodes at position clicked."
+msgstr "列出點選位置的所有可選節點。"
+
+msgid "Click to change object's pivot."
+msgstr "點擊以變更物件的樞軸。"
+
+msgid "Shift: Set temporary pivot."
+msgstr "Shift：設定暫時樞軸。"
+
+msgid ""
+"Click this button while holding Shift to put the temporary pivot in the "
+"center of the selected nodes."
+msgstr "按住 Shift 並點擊此按鈕，將暫時樞軸置於選取節點的中心。"
+
+msgid ""
+"You can also use Pan View shortcut (Space by default) to pan in any mode."
+msgstr "您也可以使用「平移檢視」快捷鍵（預設為空白鍵）在任何模式下進行平移。"
+
+msgid "%s+%s+RMB: Show list of all nodes at position clicked."
+msgstr "%s+%s+滑鼠右鍵：顯示點選位置的所有節點列表。"
+
+msgid "Game"
+msgstr "遊戲"
 
 msgid "Suspend"
 msgstr "暫停"
 
 msgid ""
 "Force pause at SceneTree level. Stops all processing, but you can still "
-"interact with the project."
-msgstr "在 SceneTree 層級強制暫停。停止所有處理，但仍可與專案互動。"
+"interact with the game."
+msgstr "在 SceneTree 層級強制暫停。停止所有處理，但你仍可與遊戲互動。"
 
 msgid "Change the game speed."
 msgstr "改變遊戲速度。"
@@ -9402,47 +9700,26 @@ msgstr "改變遊戲速度。"
 msgid "Speed State"
 msgstr "速度狀態"
 
-msgid "Reset the game speed."
-msgstr "重設遊戲速度。"
-
-msgid "Reset Speed"
-msgstr "重設速度"
-
 msgid "Input"
 msgstr "輸入"
 
-msgid "Allow game input."
-msgstr "允許遊戲輸入。"
+msgid "Allow game input as usual."
+msgstr "照常允許遊戲輸入。"
 
 msgid ""
-"Disable game input and allow to select Node2Ds, Controls, and manipulate the "
-"2D camera."
-msgstr "停用遊戲輸入並允許選取 2D 節點、控制項及操作 2D 攝影機。"
+"Disable game input to allow selecting Node2Ds and Controls, as well as "
+"manipulate the 2D camera."
+msgstr "停用遊戲輸入，以便選取 Node2D、控制項，以及操作 2D 攝影機。"
 
 msgid ""
-"Disable game input and allow to select Node3Ds and manipulate the 3D camera."
-msgstr "停用遊戲輸入並允許選取 3D 節點及操作 3D 攝影機。"
-
-msgid "Show list of selectable nodes at position clicked."
-msgstr "列出點選位置的所有可選節點。"
-
-msgid "Toggle Selection Visibility"
-msgstr "切換選取物件可見性"
-
-msgid "Selection Options"
-msgstr "選擇選項"
-
-msgid "Don't Select Locked Nodes"
-msgstr "不選取已鎖定的節點"
-
-msgid "Select Group Over Children"
-msgstr "優先選取群組而非子節點"
+"Disable game input to allow selecting Node3Ds and manipulating the 3D camera."
+msgstr "停用遊戲輸入，以便選取 Node3D 及操作 3D 攝影機。"
 
 msgid "Override the in-game camera."
 msgstr "覆蓋遊戲內攝影機。"
 
-msgid "Camera Override Options"
-msgstr "攝影機覆蓋選項"
+msgid "Camera override options."
+msgstr "攝影機覆蓋選項。"
 
 msgid "Reset 2D Camera"
 msgstr "重設 2D 攝影機"
@@ -9456,14 +9733,26 @@ msgstr "遊戲中操作"
 msgid "Manipulate From Editors"
 msgstr "從編輯器操作"
 
-msgid "Game Window Options"
-msgstr "遊戲視窗選項"
+msgid "Selection options."
+msgstr "選擇選項。"
 
-msgid "Embed Game on Next Play"
-msgstr "下次執行時嵌入遊戲"
+msgid "Don't Select Locked Nodes"
+msgstr "不選取已鎖定的節點"
 
-msgid "Make Game Workspace Floating on Next Play"
-msgstr "下次執行時將遊戲視窗設為浮動"
+msgid "Select Group Over Children"
+msgstr "優先選取群組而非子節點"
+
+msgid "Run the game embedded in the Game workspace on the next run."
+msgstr "下次執行時，在遊戲工作區中執行內嵌遊戲。"
+
+msgid "Run the game in a floating window with the toolbar on the next run."
+msgstr "下次執行時，在帶有工具列的浮動視窗中執行遊戲。"
+
+msgid "Run the game in a floating window without the toolbar on the next run."
+msgstr "下次執行時，在不顯示工具列的浮動視窗中執行遊戲。"
+
+msgid "Game window options."
+msgstr "遊戲視窗選項。"
 
 msgid "Embedded Window Sizing"
 msgstr "嵌入式視窗尺寸"
@@ -9473,14 +9762,14 @@ msgstr "固定大小"
 
 msgid ""
 "Embedded game size is based on project settings.\n"
-"The 'Keep Aspect' mode is used when the Game Workspace is smaller than the "
+"The 'Keep Aspect' mode is used when the Game workspace is smaller than the "
 "desired size."
 msgstr ""
 "內嵌遊戲尺寸以專案設定為準。\n"
-"當遊戲工作區小於期望尺寸時，會使用「保持比例」模式。"
+"當遊戲工作區小於期望尺寸時，會使用「保持長寬比」模式。"
 
 msgid "Keep Aspect Ratio"
-msgstr "保持寬高比"
+msgstr "保持長寬比"
 
 msgid "Keep the aspect ratio of the embedded game."
 msgstr "保持內嵌遊戲的長寬比。"
@@ -9488,14 +9777,18 @@ msgstr "保持內嵌遊戲的長寬比。"
 msgid "Stretch to Fit"
 msgstr "延展以符合大小"
 
-msgid "Embedded game size stretches to fit the Game Workspace."
+msgid "Embedded game size stretches to fit the Game workspace."
 msgstr "內嵌遊戲尺寸會延展以符合遊戲工作區。"
+
+msgid ""
+"The Game dock is embedded in a floating window and is not available here."
+msgstr "遊戲面板嵌入在浮動視窗中，此處無法使用。"
 
 msgid "Game Workspace"
 msgstr "遊戲工作區"
 
-msgid "Game"
-msgstr "遊戲"
+msgid "Tap to show Game dock"
+msgstr "點擊顯示遊戲面板"
 
 msgid "Clear All"
 msgstr "全部清除"
@@ -9716,7 +10009,7 @@ msgid "Shift+Drag: Select Control Points"
 msgstr "Shift+拖曳：選擇控制點"
 
 msgid "%s+Click: Add Point"
-msgstr "點擊：新增控制點"
+msgstr "%s+點擊：新增控制點"
 
 msgid "Left Click: Split Segment (in curve)"
 msgstr "左鍵點擊：拆分曲線線段"
@@ -9905,6 +10198,36 @@ msgstr "網格 Y 步進值："
 msgid "Sync Bones to Polygon"
 msgstr "同步骨骼到多邊形"
 
+msgid "Select a Node2D to enable painting."
+msgstr "選擇一個 Node2D 以啟用繪製功能。"
+
+msgid "The node will be used as a parent for the painted scenes."
+msgstr "該節點將用作所繪製場景的父節點。"
+
+msgid "Use the Scene Picker from the toolbar or %s+Click a 2D scene instance."
+msgstr "使用工具列中的場景選擇器，或 %s + 點擊某個2D場景實體。"
+
+msgid "Pick a scene for painting."
+msgstr "選擇一個場景進行繪畫。"
+
+msgid ""
+"No target node selected. Please select a Node2D compatible node in the "
+"SceneTree where painted scenes will be added."
+msgstr ""
+"未選擇目標節點。請在場景樹中選擇一個兼容 Node2D 的節點，作為繪製場景新增的位"
+"置。"
+
+msgid ""
+"No scene selected for painting. Use the Scene Picker from the toolbar to "
+"choose a scene before painting."
+msgstr ""
+"未選擇用於繪製的場景。在開始繪製前，請使用工具欄中的場景選取器來選擇一個場景。"
+
+msgid ""
+"The selected scene '%s' no longer exists on disk. Please select a valid scene "
+"to paint."
+msgstr "所選場景\"%s\"在磁碟上已不存在。請選擇一個有效的場景進行繪製。"
+
 msgid "Paint Node(s)"
 msgstr "繪製節點"
 
@@ -9920,6 +10243,10 @@ msgid ""
 msgstr "已編輯的屬性將套用至新繪製的實例，並會儲存在目前場景中。"
 
 msgid ""
+"The selected scene could not be found. It may have been moved or deleted."
+msgstr "所選的場景未找到。該檔案可能已被移動或刪除。"
+
+msgid ""
 "Pin the current node.\n"
 "When enabled, the painting parent node will not change when selecting other "
 "nodes in the scene."
@@ -9930,17 +10257,13 @@ msgstr ""
 msgid "Pinned Node: %s"
 msgstr "已固定的節點：%s"
 
-msgid ""
-"The selected scene could not be found. It may have been moved or deleted."
-msgstr "所選的場景未找到。該檔案可能已被移動或刪除。"
-
 msgid "Advanced Settings"
 msgstr "進階設定"
 
 msgid ""
-"Hold Alt while painting to temporarily switch to the previously used paint "
+"Hold %s while painting to temporarily switch to the previously used paint "
 "snap mode."
-msgstr "在繪製時按住 Alt 鍵，可暫時切換到上一次使用的繪製吸附模式。"
+msgstr "在繪製時按住 %s，可暫時切換到上一次使用的繪製吸附模式。"
 
 msgid "Pin Node"
 msgstr "固定節點"
@@ -9952,6 +10275,14 @@ msgstr "啟用後，在場景中選擇其他節點時，繪製的父節點不會
 
 msgid "Scene Picker"
 msgstr "場景選取器"
+
+msgid ""
+"When enabled, you can select scenes from the FileSystem dock, Scene dock, or "
+"2D editor's viewport.\n"
+"Holding %s enables picking from the 2D editor's viewport."
+msgstr ""
+"啟用後，可從 FileSystem 面板、Scene 面板或 2D 編輯器的視埠選取場景。\n"
+"按住 %s 可在 2D 編輯器的視埠中挑選場景。"
 
 msgid "Edit Properties"
 msgstr "編輯屬性"
@@ -9970,6 +10301,13 @@ msgstr "吸附至網格儲存格中心"
 
 msgid "Allow Overlapping"
 msgstr "允許重疊"
+
+msgid ""
+"Allow painting over existing painted scenes.\n"
+"Hold %s while painting to temporarily toggle this option."
+msgstr ""
+"允許在既有的已繪製場景上繼續繪製。\n"
+"繪製時按住 %s 可暫時切換此選項。"
 
 msgid "This skeleton has no bones, create some children Bone2D nodes."
 msgstr "此骨架未包含骨骼，請建立一些子 Bone2D 節點。"
@@ -10066,879 +10404,6 @@ msgstr "更新預覽"
 
 msgid "Settings:"
 msgstr "設定："
-
-msgid "Merge TileSetAtlasSource"
-msgstr "合併 TileSetAtlasSource"
-
-msgid "%s (ID: %d)"
-msgstr "%s（ID：%d）"
-
-msgid "Atlas Merging"
-msgstr "圖集合併"
-
-msgid "Merge (Keep original Atlases)"
-msgstr "合併（保留原始圖集）"
-
-msgid "Merge"
-msgstr "合併"
-
-msgid "Next Line After Column"
-msgstr "欄後換行"
-
-msgid "Please select two atlases or more."
-msgstr "請選擇至少兩個圖集。"
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: 0"
-msgstr ""
-"來源：%d\n"
-"圖集座標：%s\n"
-"替代：0"
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"來源：%d\n"
-"圖集座標：%s\n"
-"替代：%d"
-
-msgid "Center View"
-msgstr "置中檢視"
-
-msgid ""
-"The selected atlas source has no valid texture. Assign a texture in the "
-"TileSet bottom tab."
-msgstr "所選圖集來源沒有有效的材質。請在「TileSet」底部分頁指定材質。"
-
-msgid "Base Tiles"
-msgstr "基礎圖塊"
-
-msgid "Alternative Tiles"
-msgstr "替代圖塊"
-
-msgid "Reset Polygons"
-msgstr "重設多邊形"
-
-msgid "Clear Polygons"
-msgstr "清除多邊形"
-
-msgid "Rotate Polygons Right"
-msgstr "往右旋轉多邊形"
-
-msgid "Rotate Polygons Left"
-msgstr "往左旋轉多邊形"
-
-msgid "Flip Polygons Horizontally"
-msgstr "水平翻轉多邊形"
-
-msgid "Flip Polygons Vertically"
-msgstr "垂直翻轉多邊形"
-
-msgid "Edit Polygons"
-msgstr "編輯多邊形"
-
-msgid "Expand editor"
-msgstr "展開編輯器"
-
-msgid "Add polygon tool"
-msgstr "新增多邊形工具"
-
-msgid "Edit points tool"
-msgstr "編輯點工具"
-
-msgid "Delete points tool"
-msgstr "刪除點工具"
-
-msgid "Advanced"
-msgstr "進階"
-
-msgid "Reset to default tile shape"
-msgstr "重設為預設圖塊形狀"
-
-msgid "Rotate Right"
-msgstr "向右旋轉"
-
-msgid "Rotate Left"
-msgstr "向左旋轉"
-
-msgid "Flip Horizontally"
-msgstr "水平翻轉"
-
-msgid "Flip Vertically"
-msgstr "垂直翻轉"
-
-msgid "Toggle Grid Snap"
-msgstr "切換網格吸附"
-
-msgid "Disable Snap"
-msgstr "停用貼齊"
-
-msgid "Half-Pixel Snap"
-msgstr "半畫素貼齊"
-
-msgid "Grid Snap"
-msgstr "網格吸附"
-
-msgid "Subdivision"
-msgstr "細分"
-
-msgid "Painting Tiles Property"
-msgstr "繪製圖塊屬性"
-
-msgid "Painting:"
-msgstr "繪製："
-
-msgid "Polygon %d"
-msgstr "多邊形 %d"
-
-msgid "One Way"
-msgstr "單向"
-
-msgid "One Way Margin"
-msgstr "單向邊距"
-
-msgid "Linear Velocity"
-msgstr "線性速度"
-
-msgid "Angular Velocity"
-msgstr "角速度"
-
-msgid "No terrains"
-msgstr "沒有地形"
-
-msgid "No terrain"
-msgstr "沒地形"
-
-msgid "Painting Terrain Set"
-msgstr "繪製地形集"
-
-msgid "Painting Terrain"
-msgstr "繪製地形"
-
-msgid "Pick"
-msgstr "選取"
-
-msgid "Drawing Rect:"
-msgstr "繪製矩形："
-
-msgid "Can't rotate patterns when using non-square tile grid."
-msgstr "使用非正方形圖塊格線時無法旋轉圖案。"
-
-msgid "Shift: Draw line."
-msgstr "Shift：繪製線條。"
-
-msgid "%s+Shift: Draw rectangle."
-msgstr "%s+Shift：繪製矩形。"
-
-msgid "No Texture Atlas Source (ID: %d)"
-msgstr "無材質圖集來源（ID：%d）"
-
-msgid "Scene Collection Source (ID: %d)"
-msgstr "場景集合來源（ID：%d）"
-
-msgid "Empty Scene Collection Source (ID: %d)"
-msgstr "空場景集合來源（ID：%d）"
-
-msgid "Unknown Type Source (ID: %d)"
-msgstr "未知的來源型別 (ID: %d)"
-
-msgid "Add TileSet pattern"
-msgstr "新增圖案至 TileSet"
-
-msgid "Remove TileSet patterns"
-msgstr "移除 TileSet 圖案"
-
-msgid "Index: %d"
-msgstr "索引：%d"
-
-msgid "Tile with Invalid Scene"
-msgstr "含有無效場景的圖塊"
-
-msgid ""
-"The selected scene collection source has no scenes. Add scenes in the TileSet "
-"bottom tab."
-msgstr "所選場景集合來源沒有場景。請在 TileSet 底部分頁新增場景。"
-
-msgid "Delete tiles"
-msgstr "刪除圖塊"
-
-msgid "Change selection"
-msgstr "變更選取"
-
-msgid "Move tiles"
-msgstr "移動圖塊"
-
-msgid "Paint tiles"
-msgstr "繪製圖塊"
-
-msgid "Paste tiles"
-msgstr "貼上圖塊"
-
-msgid "Selection Tool"
-msgstr "選取工具"
-
-msgid "Paint Tool"
-msgstr "筆刷工具"
-
-msgid "Line Tool"
-msgstr "線條工具"
-
-msgid "Rect Tool"
-msgstr "矩形工具"
-
-msgid "Bucket Tool"
-msgstr "油漆桶工具"
-
-msgid "Alternatively hold %s with other tools to pick tile."
-msgstr "或是與其他工具同時按住 %s 以選取圖塊。"
-
-msgid "Alternatively use RMB to erase tiles."
-msgstr "或是使用滑鼠右鍵刪除圖塊。"
-
-msgid "Erase"
-msgstr "清除"
-
-msgid "Rotate Tile Left"
-msgstr "向左旋轉圖塊"
-
-msgid "Rotate Tile Right"
-msgstr "向右旋轉圖塊"
-
-msgid "Flip Tile Horizontally"
-msgstr "水平翻轉圖塊"
-
-msgid "Flip Tile Vertically"
-msgstr "垂直翻轉圖塊"
-
-msgid "Contiguous"
-msgstr "連續"
-
-msgid "Place Random Tile"
-msgstr "放置隨機圖塊"
-
-msgid ""
-"Modifies the chance of painting nothing instead of a randomly selected tile."
-msgstr "調整以不繪製內容取代隨機圖塊的機率。"
-
-msgid "Scattering:"
-msgstr "散佈："
-
-msgid "Tiles"
-msgstr "圖塊"
-
-msgid ""
-"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
-"bottom panel to add one."
-msgstr "此 TileMap 的 TileSet 未設定圖塊來源。請至 TileSet 底部面板新增。"
-
-msgid "Sort sources"
-msgstr "排序來源"
-
-msgid "Sort by ID (Ascending)"
-msgstr "按 ID 升冪排序"
-
-msgid "Sort by ID (Descending)"
-msgstr "按 ID 降冪排序"
-
-msgid "Invalid source selected."
-msgstr "所選來源無效。"
-
-msgid "Patterns"
-msgstr "圖案"
-
-msgid "Drag and drop or paste a TileMap selection here to store a pattern."
-msgstr "將 TileMap 選取拖放或貼到此處以儲存為圖案。"
-
-msgid "Paint terrain"
-msgstr "繪製地形"
-
-msgid "Matches Corners and Sides"
-msgstr "符合角落與邊緣"
-
-msgid "Matches Corners Only"
-msgstr "僅符合角落"
-
-msgid "Matches Sides Only"
-msgstr "僅符合邊緣"
-
-msgid "Terrain Set %d (%s)"
-msgstr "地形集 %d (%s)"
-
-msgid ""
-"Connect mode: paints a terrain, then connects it with the surrounding tiles "
-"with the same terrain."
-msgstr "連結模式：繪製地形後，將其與周圍相同地形的圖塊連結。"
-
-msgid ""
-"Path mode: paints a terrain, then connects it to the previous tile painted "
-"within the same stroke."
-msgstr "路徑模式：繪製地形後，將其連結至同一次筆劃中的上一個圖塊。"
-
-msgid "Terrains"
-msgstr "地形"
-
-msgid "No Layers"
-msgstr "沒有圖層"
-
-msgid "Replace Tiles with Proxies"
-msgstr "以代理取代圖塊"
-
-msgid "Extract TileMap layers as individual TileMapLayer nodes"
-msgstr "將 TileMap 圖層提取為獨立的 TileMapLayer 節點"
-
-msgid "Can't edit multiple layers at once."
-msgstr "無法一次編輯多個圖層。"
-
-msgid "The selected TileMap has no layer to edit."
-msgstr "所選 TileMap 沒有可編輯的圖層。"
-
-msgid "The edited layer is disabled or invisible"
-msgstr "編輯中的圖層已停用或隱藏"
-
-msgid ""
-"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
-"Create or load a TileSet resource in the Tile Set property in the inspector."
-msgstr ""
-"正在編輯的 TileMap 或 TileMapLayer 節點沒有 TileSet 資源。\n"
-"請在屬性檢視器的 TileSet 屬性中建立或載入 TileSet 資源。"
-
-msgid "TileMap"
-msgstr "TileMap"
-
-msgid "Open TileMap Dock"
-msgstr "開啟 TileMap 面板"
-
-msgid "Select Next Tile Map Layer"
-msgstr "選擇下一個圖塊地圖層"
-
-msgid "Select Previous Tile Map Layer"
-msgstr "選擇上一個圖塊地圖層"
-
-msgid "TileMap Layers"
-msgstr "TileMap 圖層"
-
-msgid "Select previous layer"
-msgstr "選擇上一個圖塊地圖層"
-
-msgid "Select next layer"
-msgstr "選擇下一個圖塊地圖層"
-
-msgid "Select all TileMapLayers in scene"
-msgstr "選取場景中的所有 TileMapLayer"
-
-msgid "Highlight Selected TileMap Layer"
-msgstr "突顯所選 TileMap 圖層"
-
-msgid "Toggle grid visibility."
-msgstr "切換格線可見度。"
-
-msgid "Advanced settings."
-msgstr "進階設定。"
-
-msgid "Automatically Replace Tiles with Proxies"
-msgstr "自動以代理取代圖塊"
-
-msgid "Remove Tile Proxies"
-msgstr "移除圖塊代理"
-
-msgid "Create Alternative-level Tile Proxy"
-msgstr "建立替代層級圖塊代理"
-
-msgid "Create Coords-level Tile Proxy"
-msgstr "建立座標層級圖塊代理"
-
-msgid "Create source-level Tile Proxy"
-msgstr "建立來源層級圖塊代理"
-
-msgid "Delete All Invalid Tile Proxies"
-msgstr "刪除所有無效的圖塊代理"
-
-msgid "Delete All Tile Proxies"
-msgstr "刪除所有圖塊代理"
-
-msgid "Tile Proxies Management"
-msgstr "圖塊代理管理"
-
-msgid "Source-level proxies"
-msgstr "來源層級代理"
-
-msgid "Coords-level proxies"
-msgstr "座標層級代理"
-
-msgid "Alternative-level proxies"
-msgstr "替代層級代理"
-
-msgid "Add a new tile proxy:"
-msgstr "新增圖塊代理："
-
-msgid "From Source"
-msgstr "從來源"
-
-msgid "From Coords"
-msgstr "從座標"
-
-msgid "From Alternative"
-msgstr "從替代"
-
-msgid "To Source"
-msgstr "至來源"
-
-msgid "To Coords"
-msgstr "至座標"
-
-msgid "To Alternative"
-msgstr "至替代"
-
-msgid "Global actions:"
-msgstr "全域動作："
-
-msgid "Clear Invalid"
-msgstr "清除無效"
-
-msgid "Atlas"
-msgstr "圖集"
-
-msgid "Base Tile"
-msgstr "基礎圖塊"
-
-msgid "Alternative Tile"
-msgstr "替代圖塊"
-
-msgid ""
-"Selected tile:\n"
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"選取圖塊：\n"
-"來源：%d\n"
-"圖集座標：%s\n"
-"替代：%d"
-
-msgid "Rendering"
-msgstr "渲染"
-
-msgid "Texture Origin"
-msgstr "紋理原點"
-
-msgid "Modulate"
-msgstr "調製"
-
-msgid "Z Index"
-msgstr "Z 索引"
-
-msgid "Y Sort Origin"
-msgstr "Y 排序原點"
-
-msgid "Occlusion Layer %d"
-msgstr "遮擋圖層 %d"
-
-msgid "Probability"
-msgstr "機率"
-
-msgid "Physics"
-msgstr "物理"
-
-msgid "Physics Layer %d"
-msgstr "物理層 %d"
-
-msgid "No physics layers"
-msgstr "無物理層"
-
-msgid ""
-"Create and customize physics layers in the inspector of the TileSet resource."
-msgstr "在 TileSet 資源的屬性檢視器中建立並自訂物理圖層。"
-
-msgid "Navigation"
-msgstr "導航"
-
-msgid "Navigation Layer %d"
-msgstr "導航層 %d"
-
-msgid "No navigation layers"
-msgstr "無導航層"
-
-msgid ""
-"Create and customize navigation layers in the inspector of the TileSet "
-"resource."
-msgstr "在 TileSet 資源的屬性檢視器中建立並自訂導航圖層。"
-
-msgid "Custom Data"
-msgstr "自訂資料"
-
-msgid "Custom Data %d"
-msgstr "自訂資料 %d"
-
-msgid "No custom data layers"
-msgstr "無自訂資料層"
-
-msgid ""
-"Create and customize custom data layers in the inspector of the TileSet "
-"resource."
-msgstr "在 TileSet 資源的屬性檢視器中建立並自訂自訂資料圖層。"
-
-msgid "Select a property editor"
-msgstr "選取屬性編輯器"
-
-msgid ""
-"TileSet is in read-only mode. Make the resource unique to edit TileSet "
-"properties."
-msgstr "TileSet 目前為唯讀模式。請將資源設為獨立以編輯 TileSet 屬性。"
-
-msgid "Paint properties."
-msgstr "繪製屬性。"
-
-msgid "Create tiles"
-msgstr "建立圖塊"
-
-msgid "Create a tile"
-msgstr "建立圖塊"
-
-msgid "Remove tiles"
-msgstr "移除圖塊"
-
-msgid "Move a tile"
-msgstr "移動圖塊"
-
-msgid "Resize a tile"
-msgstr "調整圖塊大小"
-
-msgid "Remove tile"
-msgstr "移除圖塊"
-
-msgid "Create tile alternatives"
-msgstr "建立替代圖塊"
-
-msgid "Remove Tiles Outside the Texture"
-msgstr "移除紋理外的圖塊"
-
-msgid "Create tiles in non-transparent texture regions"
-msgstr "在不透明紋理區域中建立圖塊"
-
-msgid "Remove tiles in fully transparent texture regions"
-msgstr "從全透明紋理區域中移除圖塊"
-
-msgid ""
-"The tile's unique identifier within this TileSet. Each tile stores its source "
-"ID, so changing one may make tiles invalid."
-msgstr ""
-"此 TileSet 中的圖塊唯一識別碼。每個圖塊都會儲存其來源 ID，因此變更其中一個可能"
-"會使圖塊失效。"
-
-msgid ""
-"The human-readable name for the atlas. Use a descriptive name here for "
-"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
-msgstr ""
-"圖集的可讀名稱。請在此輸入描述性名稱以便整理（例如「地形」、「裝飾」等）。"
-
-msgid "The image from which the tiles will be created."
-msgstr "用以建立圖塊的影像。"
-
-msgid ""
-"The margins on the image's edges that should not be selectable as tiles (in "
-"pixels). Increasing this can be useful if you download a tilesheet image that "
-"has margins on the edges (e.g. for attribution)."
-msgstr ""
-"影像邊緣不應選作圖塊的邊距（像素）。若下載的圖塊影像邊緣帶有邊距（例如署名），"
-"可適度增加本值。"
-
-msgid ""
-"The separation between each tile on the atlas in pixels. Increasing this can "
-"be useful if the tilesheet image you're using contains guides (such as "
-"outlines between every tile)."
-msgstr ""
-"圖集中各圖塊間隔（像素）。若所用圖塊影像含有導線（如各圖塊外框），可增加本值。"
-
-msgid ""
-"The size of each tile on the atlas in pixels. In most cases, this should "
-"match the tile size defined in the TileMap property (although this is not "
-"strictly necessary)."
-msgstr ""
-"圖集中每個圖塊的大小（像素）。大多數情況下應與 TileMap 屬性中定義的圖塊大小一"
-"致（非絕對必要）。"
-
-msgid ""
-"If checked, adds a 1-pixel transparent edge around each tile to prevent "
-"texture bleeding when filtering is enabled. It's recommended to leave this "
-"enabled unless you're running into rendering issues due to texture padding."
-msgstr ""
-"若勾選，將在每個圖塊周圍加入 1 像素透明邊，以避免啟用過濾時產生紋理滲色。除非"
-"因填補量導致渲染問題，建議保持啟用。"
-
-msgid ""
-"The position of the tile's top-left corner in the atlas. The position and "
-"size must be within the atlas and can't overlap another tile.\n"
-"Each painted tile has associated atlas coords, so changing this property may "
-"cause your TileMaps to not display properly."
-msgstr ""
-"圖塊在圖集中的左上角位置。位置與大小必須位於圖集範圍內，且不得與其他圖塊重"
-"疊。\n"
-"每個已繪製圖塊皆關聯對應的圖集座標，變更此屬性可能導致 TileMap 顯示異常。"
-
-msgid "The unit size of the tile."
-msgstr "圖塊的單位尺寸。"
-
-msgid ""
-"Number of columns for the animation grid. If number of columns is lower than "
-"number of frames, the animation will automatically adjust row count."
-msgstr "動畫網格的列數。若列數少於影格數，動畫將自動調整行數。"
-
-msgid "The space (in tiles) between each frame of the animation."
-msgstr "動畫各影格之間的間距（圖塊數）。"
-
-msgid "Animation speed in frames per second."
-msgstr "動畫速度（影格/秒）。"
-
-msgid ""
-"Determines how animation will start. In \"Default\" mode all tiles start "
-"animating at the same frame. In \"Random Start Times\" mode, each tile starts "
-"animation with a random offset."
-msgstr ""
-"決定動畫啟動方式。「預設」模式：所有圖塊從同一影格開始；「隨機起始時間」模式："
-"各圖塊以隨機偏移開始。"
-
-msgid "If [code]true[/code], the tile is horizontally flipped."
-msgstr "若為 [code]true[/code]，圖塊將水平翻轉。"
-
-msgid "If [code]true[/code], the tile is vertically flipped."
-msgstr "若為 [code]true[/code]，圖塊將垂直翻轉。"
-
-msgid ""
-"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
-"and then flipped vertically. In practice, this means that to rotate a tile by "
-"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
-"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
-"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
-"[b]Flip V[/b] and [b]Transpose[/b]."
-msgstr ""
-"若為 [code]true[/code]，圖塊將先以 90° [i]逆時針[/i] 旋轉，再垂直翻轉。實務"
-"上，若要順時針旋轉 90° 而不翻轉，請同時啟用 [b]水平翻轉[/b] 與 [b]轉置[/b]；順"
-"時針 180°：啟用 [b]水平翻轉[/b] 與 [b]垂直翻轉[/b]；順時針 270°：啟用 [b]垂直"
-"翻轉[/b] 與 [b]轉置[/b]。"
-
-msgid ""
-"The origin to use for drawing the tile. This can be used to visually offset "
-"the tile compared to the base tile."
-msgstr "繪製圖塊時採用的原點，可用於相對基礎圖塊的視覺位移。"
-
-msgid "The color multiplier to use when rendering the tile."
-msgstr "渲染圖塊時使用的顏色乘數。"
-
-msgid ""
-"The material to use for this tile. This can be used to apply a different "
-"blend mode or custom shaders to a single tile."
-msgstr "此圖塊使用的材質，可為單一圖塊套用不同混合模式或自訂著色器。"
-
-msgid ""
-"The sorting order for this tile. Higher values will make the tile render in "
-"front of others on the same layer. The index is relative to the TileMap's own "
-"Z index."
-msgstr ""
-"此圖塊的排序順序。數值越高，會在同層其他圖塊之前渲染；該索引相對於 TileMap 自"
-"身的 Z 索引。"
-
-msgid ""
-"The vertical offset to use for tile sorting based on its Y coordinate (in "
-"pixels). This allows using layers as if they were on different height for top-"
-"down games. Adjusting this can help alleviate issues with sorting certain "
-"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
-"is placed on."
-msgstr ""
-"依據圖塊 Y 座標進行排序所使用的垂直偏移量（像素）。可在俯視遊戲中模擬不同高度"
-"圖層。調整本值可改善部分圖塊排序問題；僅於放置圖塊的 TileMap 層啟用「Y 排序」"
-"時生效。"
-
-msgid ""
-"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
-"will not be used in terrains."
-msgstr "圖塊所屬地形集索引。[code]-1[/code] 代表此圖塊不參與地形。"
-
-msgid ""
-"The index of the terrain inside the terrain set this tile belongs to. "
-"[code]-1[/code] means it will not be used in terrains."
-msgstr "圖塊於地形集內的地形索引。[code]-1[/code] 代表此圖塊不參與地形。"
-
-msgid ""
-"The relative probability of this tile appearing when painting with \"Place "
-"Random Tile\" enabled."
-msgstr "啟用「隨機放置圖塊」時，此圖塊出現的相對機率。"
-
-msgid ""
-"The current atlas source has tiles outside the texture.\n"
-"You can clear it using \"%s\" option in the 3 dots menu."
-msgstr ""
-"目前圖集來源含有超出紋理範圍的圖塊。\n"
-"可透過三點功能表中的「%s」選項清除。"
-
-msgid "Setup"
-msgstr "設定"
-
-msgid ""
-"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
-"control for rectangle editing)."
-msgstr "圖集設定。新增/移除圖塊工具（Shift 建立大型圖塊，Ctrl 進行矩形編輯）。"
-
-msgid "Select tiles."
-msgstr "選取圖塊。"
-
-msgid "Paint"
-msgstr "繪製"
-
-msgid ""
-"No tiles selected.\n"
-"Select one or more tiles from the palette to edit its properties."
-msgstr ""
-"尚未選取圖塊。\n"
-"請從面板選取一個或多個圖塊以編輯其屬性。"
-
-msgid "Paint Properties:"
-msgstr "繪製屬性："
-
-msgid "Create Tiles in Non-Transparent Texture Regions"
-msgstr "在不透明紋理區域建立圖塊"
-
-msgid "Remove Tiles in Fully Transparent Texture Regions"
-msgstr "在全透明紋理區域移除圖塊"
-
-msgid "Create an Alternative Tile"
-msgstr "建立替代圖塊"
-
-msgid "Create a Tile"
-msgstr "建立圖塊"
-
-msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
-msgstr "要自動在不透明紋理區域建立圖塊嗎？"
-
-msgid ""
-"The atlas's texture was modified.\n"
-"Would you like to automatically create tiles in the atlas?"
-msgstr ""
-"該圖集的紋理已變更。\n"
-"是否自動在圖集中建立圖塊？"
-
-msgid "Yes"
-msgstr "是"
-
-msgid "No"
-msgstr "否"
-
-msgid "Invalid texture selected."
-msgstr "所選紋理無效。"
-
-msgid "Add a new atlas source"
-msgstr "新增圖集來源"
-
-msgid "Remove source"
-msgstr "移除來源"
-
-msgid "Add atlas source"
-msgstr "新增圖集來源"
-
-msgid "TileSet"
-msgstr "TileSet"
-
-msgid "Open TileSet Dock"
-msgstr "開啟 TileSet 面板"
-
-msgid "Tile Sources"
-msgstr "圖塊來源"
-
-msgid "Sort Sources"
-msgstr "來源排序"
-
-msgid "A palette of tiles made from a texture."
-msgstr "由紋理建立的圖塊面板。"
-
-msgid "Scenes Collection"
-msgstr "場景集合"
-
-msgid "A collection of scenes that can be instantiated and placed as tiles."
-msgstr "可實例化並作為圖塊放置的場景集合。"
-
-msgid "Open Atlas Merging Tool"
-msgstr "開啟圖集合併工具"
-
-msgid "Manage Tile Proxies"
-msgstr "管理圖塊代理"
-
-msgid ""
-"No TileSet source selected. Select or create a TileSet source.\n"
-"You can create a new source by using the Add button on the left or by "
-"dropping a tileset texture onto the source list."
-msgstr ""
-"尚未選取 TileSet 來源。請選取或建立 TileSet 來源。\n"
-"可使用左側「新增」按鈕，或將圖塊集紋理拖放到來源清單來建立新來源。"
-
-msgid "Add new patterns in the TileMap editing mode."
-msgstr "請在 TileMap 編輯模式中新增圖案。"
-
-msgid ""
-"Warning: Modifying a source ID will result in all TileMaps using that source "
-"to reference an invalid source instead. This may result in unexpected data "
-"loss. Change this ID carefully."
-msgstr ""
-"警告：修改來源 ID 會使所有使用該來源的 TileMap 轉而引用無效來源，可能造成資料"
-"遺失。請謹慎修改。"
-
-msgid "Add a Scene Tile"
-msgstr "新增場景圖塊"
-
-msgid "Remove a Scene Tile"
-msgstr "移除場景圖塊"
-
-msgid "Drag and drop scenes here or use the Add button."
-msgstr "將場景拖放到此處或使用「新增」按鈕。"
-
-msgid ""
-"The human-readable name for the scene collection. Use a descriptive name here "
-"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
-msgstr ""
-"場景集合的可讀名稱。請在此使用描述性名稱以利管理（例如「障礙物」、「裝飾」"
-"等）。"
-
-msgid ""
-"ID of the scene tile in the collection. Each painted tile has associated ID, "
-"so changing this property may cause your TileMaps to not display properly."
-msgstr ""
-"集合中場景圖塊的 ID。每個已繪製圖塊皆關聯此 ID，變更後可能導致 TileMap 顯示異"
-"常。"
-
-msgid "Absolute path to the scene associated with this tile."
-msgstr "此圖塊所對應場景的絕對路徑。"
-
-msgid ""
-"If [code]true[/code], a placeholder marker will be displayed on top of the "
-"scene's preview. The marker is displayed anyway if the scene has no valid "
-"preview."
-msgstr ""
-"若為 [code]true[/code]，將在場景預覽頂端顯示佔位標記；如場景無有效預覽亦會顯示"
-"標記。"
-
-msgid "Scenes collection properties:"
-msgstr "場景集合屬性："
-
-msgid "Tile properties:"
-msgstr "圖塊屬性："
-
-msgid "Eraser Tool"
-msgstr "橡皮擦工具"
-
-msgid "Picker Tool"
-msgstr "選取工具"
-
-msgid ""
-"Source ID: %d\n"
-"Texture path: %s"
-msgstr ""
-"來源 ID：%d\n"
-"紋理路徑：%s"
-
-msgid "Source ID: %d"
-msgstr "來源 ID：%d"
 
 msgid "Bone Picker:"
 msgstr "骨骼選擇器："
@@ -11132,6 +10597,15 @@ msgid ""
 "Failed fitting a lightmap image into an atlas. This should never happen and "
 "should be reported."
 msgstr "無法將光照貼圖放入圖集。此情況不應發生，請回報此問題。"
+
+msgid ""
+"The lightmap images exceed the maximum texture size supported by the "
+"rendering device used for baking.\n"
+"Decrease the supersampling factor or the texel scale, or split the scene into "
+"more objects."
+msgstr ""
+"光照貼圖影像超過了用於烘焙的算繪設備所支援的最大貼圖大小。\n"
+"請降低超採樣係數或紋素縮放比例，或將場景拆分成更多物件。"
 
 msgid "Bake Lightmaps"
 msgstr "烘焙光照貼圖"
@@ -11513,51 +10987,6 @@ msgid "Filter Meshes"
 msgstr "篩選網格"
 
 msgid ""
-"The item's name, shown in the editor. It can also be used to look up the item "
-"later using [method MeshLibrary.find_item_by_name]."
-msgstr ""
-"該項的名稱，將在編輯器中顯示。也可用於後續通過 [method "
-"MeshLibrary.find_item_by_name] 方法尋找該項。"
-
-msgid ""
-"The item's mesh. Used by other parts of the engine (e.g. [GridMap], which "
-"displays them in a 3D tile)."
-msgstr ""
-"該項的網格。引擎的其他部分會使用它（例如 [GridMap]，會在 3D 圖塊中顯示它們）。"
-
-msgid "The transform to apply to the item's mesh."
-msgstr "套用至該項網格的變換。"
-
-msgid ""
-"The shadow casting mode used by the item's mesh. See [enum "
-"RenderingServer.ShadowCastingSetting]."
-msgstr ""
-"該物件的網格（Mesh）所使用的陰影投射模式。請參閱 [enum "
-"RenderingServer.ShadowCastingSetting]。"
-
-msgid ""
-"The item's collision shapes.\n"
-"The array should consist of [Shape3D] objects, each followed by a "
-"[Transform3D] that will be applied to it. For shapes that should not have a "
-"transform, use [constant Transform3D.IDENTITY]."
-msgstr ""
-"該項的碰撞形狀。\n"
-"該陣列應由 [Shape3D] 物件組成，每個物件後需跟隨一個將要套用至它的 "
-"[Transform3D]。對於不需要變換的形狀，請使用 [constant Transform3D.IDENTITY]。"
-
-msgid "The item's navigation mesh."
-msgstr "該項的導航網格。"
-
-msgid "The transform to apply to the item's navigation mesh."
-msgstr "套用至該項導航網格的變換。"
-
-msgid "The item's navigation layers bitmask."
-msgstr "該項的導航層位元遮罩。"
-
-msgid "The texture to use as the item's preview icon in the editor."
-msgstr "用作該項在編輯器中預覽圖示的紋理。"
-
-msgid ""
 "No items found inside the MeshLibrary.\n"
 "You can add some by using the Add button on the left, or by importing them "
 "from a scene file via the Import menu."
@@ -11638,13 +11067,542 @@ msgstr "填充"
 msgid "Unnamed Gizmo"
 msgstr "未命名 Gizmo"
 
-msgid "Transform Aborted."
-msgstr "變換已中止。"
+msgid ""
+"Hold %s to highlight a vertex on the currently selected node,\n"
+"then drag to move the node and snap it to vertices on neighboring nodes.\n"
+"\n"
+"For nodes without a vertex-based representation,\n"
+"Snap Origin to Vertex is always used instead."
+msgstr ""
+"按住 %s 以醒目標示目前選中節點上的一個頂點，\n"
+"然後拖曳來移動該節點，並將其吸附到相鄰節點的頂點上。\n"
+"\n"
+"對於沒有基於頂點表示的節點，\n"
+"將始終改用“將原點吸附到頂點”功能。"
+
+msgid ""
+"Hold %s to highlight another node's vertex,\n"
+"then click to teleport the selected node to the highlighted vertex."
+msgstr ""
+"按住 %s 以醒目標示另一個節點的頂點，\n"
+"然後按一下將選中節點瞬間移動到醒目標示的頂點處。"
+
+msgid ""
+"Snap to vertices of visual meshes.\n"
+"Hold Shift while vertex snapping to temporarily snap to collision shapes "
+"instead."
+msgstr ""
+"吸附到可視網格的頂點上。\n"
+"在頂點吸附時按住 Shift 鍵，可暫時改為吸附到碰撞形狀上。"
+
+msgid ""
+"Snap to vertices of collision shapes.\n"
+"Hold Shift while vertex snapping to temporarily snap to mesh vertices instead."
+msgstr ""
+"吸附到碰撞形狀的頂點上。\n"
+"在頂點吸附時按住 Shift 鍵，可暫時改為吸附到網格頂點上。"
+
+msgid "XForm Dialog"
+msgstr "XForm 對話框"
+
+msgid "Lock Selected"
+msgstr "鎖定所選"
+
+msgid "Unlock Selected"
+msgstr "取消鎖定所選"
+
+msgid "Group Selected"
+msgstr "為所選節點建立群組"
+
+msgid "Ungroup Selected"
+msgstr "解除所選節點的群組"
+
+msgid ""
+"Click to toggle between visibility states.\n"
+"\n"
+"Open eye: Gizmo is visible.\n"
+"Closed eye: Gizmo is hidden.\n"
+"Half-open eye: Gizmo is also visible through opaque surfaces (\"x-ray\")."
+msgstr ""
+"點擊以切換可見狀態。\n"
+"\n"
+"睜眼：Gizmo 可見。\n"
+"閉眼：Gizmo 隱藏。\n"
+"半開眼：Gizmo 可透過不透明表面（X 光）顯示。"
+
+msgid "Snap Nodes to Floor"
+msgstr "移動節點至地面"
+
+msgid "Couldn't find a solid floor to snap the selection to."
+msgstr "找不到可吸附所選項目的堅固地板。"
+
+msgid "Add Preview Sun to Scene"
+msgstr "將預覽太陽加入場景"
+
+msgid "Add Preview Environment to Scene"
+msgstr "將預覽環境加入場景"
+
+msgid "%s+Drag: Use snap."
+msgstr "%s+拖曳：使用吸附。"
+
+msgid "LMB+Drag: Measure the distance between two points in 3D space."
+msgstr "滑鼠左鍵+拖曳：測量 3D 空間中兩點距離。"
+
+msgid "Shift+LMB+Drag: Show component measurements."
+msgstr "Shift + 滑鼠左鍵 + 拖曳：顯示元件尺寸測量值。"
+
+msgid ""
+"Scene contains\n"
+"DirectionalLight3D.\n"
+"Preview disabled."
+msgstr ""
+"場景已包含\n"
+"DirectionalLight3D。\n"
+"預覽已停用。"
+
+msgid "Preview disabled."
+msgstr "預覽已停用。"
+
+msgid ""
+"Scene contains\n"
+"WorldEnvironment.\n"
+"Preview disabled."
+msgstr ""
+"場景已包含\n"
+"WorldEnvironment。\n"
+"預覽已停用。"
+
+msgid "Set Preview Sun Direction"
+msgstr "設定預覽太陽方向"
+
+msgid "Set Preview Sun Altitude"
+msgstr "設定預覽太陽仰角"
+
+msgid "Set Preview Sun Azimuth"
+msgstr "設定預覽太陽方位角"
+
+msgid "Set Preview Sun Color"
+msgstr "設定預覽太陽顏色"
+
+msgid "Set Preview Sun Energy"
+msgstr "設定預覽太陽能量"
+
+msgid "Set Preview Sun Max Shadow Distance"
+msgstr "設定預覽太陽陰影最大距離"
+
+msgid "Set Preview Environment Sky Color"
+msgstr "設定預覽環境天空顏色"
+
+msgid "Set Preview Environment Ground Color"
+msgstr "設定預覽環境地面顏色"
+
+msgid "Set Preview Environment Energy"
+msgstr "設定預覽環境能量"
+
+msgid "Set Preview Environment Ambient Occlusion"
+msgstr "設定預覽環境環境光遮蔽"
+
+msgid "Set Preview Environment Glow"
+msgstr "設定預覽環境輝光"
+
+msgid "Set Preview Environment Tonemap"
+msgstr "設定預覽環境色調對映"
+
+msgid "Set Preview Environment Global Illumination"
+msgstr "設定預覽環境全域光照"
+
+msgid "Transform Mode"
+msgstr "變換模式"
+
+msgid "Move Mode"
+msgstr "移動模式"
+
+msgid "Rotate Mode"
+msgstr "旋轉模式"
+
+msgid "Scale Mode"
+msgstr "縮放模式"
+
+msgid "Select Mode"
+msgstr "選擇模式"
+
+msgid "Show List of Selectable Nodes"
+msgstr "顯示可選節點列表"
+
+msgid "Ruler Mode"
+msgstr "尺規模式"
+
+msgid "Lock selected node, preventing selection and movement."
+msgstr "鎖定選取的節點，防止被選取與移動。"
+
+msgid "Lock"
+msgstr "鎖定"
+
+msgid "Unlock selected node, allowing selection and movement."
+msgstr "解除鎖定選取節點，允許選取與移動。"
+
+msgid "Unlock"
+msgstr "解除鎖定"
+
+msgid ""
+"Groups the selected node with its children. This selects the parent when any "
+"child node is clicked in 2D and 3D view."
+msgstr ""
+"將所選節點與其子節點分組。於 2D 或 3D 視圖中點擊任何子節點時，會選取其父節點。"
+
+msgid "Group"
+msgstr "分組"
+
+msgid ""
+"Ungroups the selected node from its children. Child nodes will be individual "
+"items in 2D and 3D view."
+msgstr ""
+"將選取節點與其子節點取消分組。子節點將在 2D 與 3D 檢視中個別顯示為獨立項目。"
+
+msgid "Ungroup"
+msgstr "取消分組"
+
+msgid "Use Local Space"
+msgstr "使用本地空間"
+
+msgid "Use Trackball"
+msgstr "使用軌跡球"
+
+msgid "Preserve Children Transform"
+msgstr "保持子節點變換"
+
+msgid ""
+"When enabled, transforming a node will preserve the global transform of its "
+"children.\n"
+"This also applies when editing transform properties in the Inspector."
+msgstr ""
+"當啟用該選項後，變換節點時將保持其子節點的全域變換。\n"
+"此設定在屬性檢視器中編輯變換屬性時同樣生效。"
+
+msgid "Use Snap"
+msgstr "使用吸附"
+
+msgid "Snap Vertex to Vertex"
+msgstr "頂點吸附到頂點"
+
+msgid "Snap Origin to Vertex"
+msgstr "將原點吸附到頂點"
+
+msgid "Snap to Mesh Vertices"
+msgstr "吸附到網格頂點"
+
+msgid "Snap to Collision Vertices"
+msgstr "吸附到碰撞形狀的頂點"
+
+msgid "Configure Snap..."
+msgstr "設定吸附..."
+
+msgid ""
+"Toggle preview sunlight.\n"
+"If a DirectionalLight3D node is added to the scene, preview sunlight is "
+"disabled."
+msgstr ""
+"切換預覽陽光。\n"
+"若場景中已加入 DirectionalLight3D 節點，預覽陽光將被停用。"
+
+msgid "Toggle preview sunlight."
+msgstr "切換預覽陽光。"
+
+msgid ""
+"Toggle preview environment.\n"
+"If a WorldEnvironment node is added to the scene, preview environment is "
+"disabled."
+msgstr ""
+"切換預覽環境。\n"
+"若場景中已加入 WorldEnvironment 節點，預覽環境將被停用。"
+
+msgid "Toggle preview environment."
+msgstr "切換預覽環境。"
+
+msgid "Edit Sun and Environment settings."
+msgstr "編輯太陽與環境設定。"
+
+msgid "Bottom View"
+msgstr "仰視圖"
+
+msgid "Top View"
+msgstr "俯視圖"
+
+msgid "Rear View"
+msgstr "後視圖"
+
+msgid "Front View"
+msgstr "前視圖"
+
+msgid "Left View"
+msgstr "左視圖"
+
+msgid "Right View"
+msgstr "右視圖"
+
+msgid "Orbit View Down"
+msgstr "向下環視"
+
+msgid "Orbit View Left"
+msgstr "向左環視"
+
+msgid "Orbit View Right"
+msgstr "向右環視"
+
+msgid "Orbit View Up"
+msgstr "向上環視"
+
+msgid "Orbit View 180"
+msgstr "180 度環視"
+
+msgid "Switch Perspective/Orthogonal View"
+msgstr "切換透視／正交視圖"
+
+msgid "Insert Animation Key"
+msgstr "插入動畫關鍵影格"
+
+msgid "Focus Origin"
+msgstr "聚焦原點"
+
+msgid "Focus Selection"
+msgstr "聚焦所選"
+
+msgid "Focus and Frame Selection"
+msgstr "聚焦並顯示所選"
+
+msgid "Align Transform with View"
+msgstr "將變換與視圖對齊"
+
+msgid "Align Rotation with View"
+msgstr "將旋轉與視圖對齊"
+
+msgid "Toggle Freelook"
+msgstr "切換自由視角"
+
+msgid "Decrease Field of View"
+msgstr "縮小視野"
+
+msgid "Increase Field of View"
+msgstr "放大視野"
+
+msgid "Reset Field of View to Default"
+msgstr "重設視野至預設值"
+
+msgid "Transform"
+msgstr "變換"
+
+msgid "Snap Object to Floor"
+msgstr "吸附物件至地面"
+
+msgid "Transform Dialog..."
+msgstr "變換對話框..."
 
 msgid "Vertex Snap"
 msgstr "頂點吸附"
 
-msgid "Vertex Snap Canceled."
+msgid "View"
+msgstr "檢視"
+
+msgid "Textures"
+msgstr "貼圖"
+
+msgid "Edit texture streaming quality settings."
+msgstr "編輯貼圖串流品質設定。"
+
+msgid "1 Viewport"
+msgstr "1 個視埠"
+
+msgid "2 Viewports"
+msgstr "2 個視埠"
+
+msgid "2 Viewports (Alt)"
+msgstr "2 個視埠（替代）"
+
+msgid "3 Viewports"
+msgstr "3 個視埠"
+
+msgid "3 Viewports (Alt)"
+msgstr "3 個視埠（替代）"
+
+msgid "4 Viewports"
+msgstr "4 個視埠"
+
+msgid "Gizmos"
+msgstr "Gizmo"
+
+msgid "View Origin"
+msgstr "顯示原點"
+
+msgid "View Grid"
+msgstr "顯示網格"
+
+msgid "Preview Translation"
+msgstr "預覽翻譯"
+
+msgid "Settings..."
+msgstr "設定..."
+
+msgid "Snap Settings"
+msgstr "吸附設定"
+
+msgid "Translate Snap"
+msgstr "平移吸附"
+
+msgid "Translate Snap:"
+msgstr "移動吸附："
+
+msgid "Rotate Snap"
+msgstr "旋轉吸附"
+
+msgid "Rotate Snap:"
+msgstr "旋轉吸附："
+
+msgid "Scale Snap"
+msgstr "縮放吸附"
+
+msgid "Scale Snap:"
+msgstr "縮放吸附："
+
+msgid "Viewport Settings"
+msgstr "視埠設定"
+
+msgid ""
+"FOV is defined as a vertical value, as the editor camera always uses the Keep "
+"Height aspect mode."
+msgstr "FOV 以垂直值定義，因編輯器相機一律使用「保持高度」比例模式。"
+
+msgid "Perspective VFOV (deg.):"
+msgstr "透視 VFOV（度）："
+
+msgid "View Z-Near:"
+msgstr "檢視 Z-Near："
+
+msgid "View Z-Far:"
+msgstr "檢視 Z-Far："
+
+msgid "Transform Change"
+msgstr "修改變換"
+
+msgid "Translate:"
+msgstr "移動："
+
+msgid "Rotate (deg.):"
+msgstr "旋轉（度）："
+
+msgid "Scale (ratio):"
+msgstr "縮放（比例）："
+
+msgid "Transform Type"
+msgstr "變換類型"
+
+msgid "Pre"
+msgstr "前置"
+
+msgid "Post"
+msgstr "後置"
+
+msgid "Preview Sun"
+msgstr "預覽太陽"
+
+msgid "Sun Direction"
+msgstr "太陽方向"
+
+msgid "Angular Altitude"
+msgstr "角度高度"
+
+msgid "Azimuth"
+msgstr "方位角"
+
+msgid "Sun Color"
+msgstr "太陽顏色"
+
+msgid "Sun Energy"
+msgstr "太陽能量"
+
+msgid "Shadow Max Distance"
+msgstr "陰影最大距離"
+
+msgid "Add Sun to Scene"
+msgstr "將太陽加入場景"
+
+msgid ""
+"Adds a DirectionalLight3D node matching the preview sun settings to the "
+"current scene.\n"
+"Hold Shift while clicking to also add the preview environment to the current "
+"scene."
+msgstr ""
+"將符合預覽太陽設定的 DirectionalLight3D 節點加入目前場景。\n"
+"按住 Shift 點擊可同時加入預覽環境。"
+
+msgid "Preview Environment"
+msgstr "預覽環境"
+
+msgid "Sky Color"
+msgstr "天空顏色"
+
+msgid "Ground Color"
+msgstr "地面顏色"
+
+msgid "Sky Energy"
+msgstr "天空能量"
+
+msgid "AO"
+msgstr "AO"
+
+msgid "Glow"
+msgstr "輝光"
+
+msgid "Tonemap"
+msgstr "色調對映"
+
+msgid "GI"
+msgstr "GI"
+
+msgid "Post Process"
+msgstr "後處理"
+
+msgid "Add Environment to Scene"
+msgstr "將環境加入場景"
+
+msgid ""
+"Adds a WorldEnvironment node matching the preview environment settings to the "
+"current scene.\n"
+"Hold Shift while clicking to also add the preview sun to the current scene."
+msgstr ""
+"將符合預覽環境設定的 WorldEnvironment 節點加入目前場景。\n"
+"按住 Shift 點擊可同時加入預覽太陽。"
+
+msgid "Very Low"
+msgstr "極低"
+
+msgid "Medium"
+msgstr "中等"
+
+msgid "Very High"
+msgstr "極高"
+
+msgid "Quality Presets"
+msgstr "品質預設值"
+
+msgid "Max LOD"
+msgstr "最大 LOD"
+
+msgid "Min LOD"
+msgstr "最小 LOD"
+
+msgid "Limit Maximum Texture Memory Budget"
+msgstr "限制最大貼圖記憶體預算"
+
+msgid "Memory Budget:"
+msgstr "記憶體預算："
+
+msgid "Save to Project Settings"
+msgstr "保存到專案設定"
+
+msgid "Transform Aborted."
+msgstr "變換已中止。"
+
+msgid "Vertex snap canceled."
 msgstr "頂點吸附已取消。"
 
 msgid "Reset Transform"
@@ -11748,12 +11706,6 @@ msgstr "前視圖。"
 msgid "Rear View."
 msgstr "後視圖。"
 
-msgid "Align Transform with View"
-msgstr "將變換與視圖對齊"
-
-msgid "Align Rotation with View"
-msgstr "將旋轉與視圖對齊"
-
 msgid "Set Surface %d Override Material"
 msgstr "設定表面 %d 覆蓋材質"
 
@@ -11763,15 +11715,42 @@ msgstr "設定材質覆蓋"
 msgid "Error instantiating scene from %s."
 msgstr "從 %s 實例化場景時出錯。"
 
+msgid "This script is not a valid node."
+msgstr "此腳本並非有效的節點。"
+
 msgid "Can't drop the file..."
-msgid_plural "Can't drop the files..."
-msgstr[0] "無法拖放檔案..."
+msgstr "無法拖放檔案..."
+
+msgid "Can't drop the files..."
+msgstr "無法拖放檔案..."
 
 msgid "Circular dependency found at %s."
 msgstr "在 %s 發現循環依賴。"
 
 msgid "File format is not supported."
 msgstr "不支援的檔案格式。"
+
+msgid ""
+"[b]Default:[/b] Add as sibling of selected node (except when root is "
+"selected)."
+msgstr "[b]預設：[/b] 新增為所選節點的兄弟結點（選中根節點時除外）。"
+
+msgid ""
+"[b]Default:[/b] Add as siblings of selected node (except when root is "
+"selected)."
+msgstr "[b]預設：[/b] 新增為所選節點的兄弟結點（選中根節點時除外）。"
+
+msgid "[b]Hold Shift:[/b] Add as child of selected node."
+msgstr "[b]按住 Shift：[/b]新增為所選節點的子節點。"
+
+msgid "[b]Hold Shift:[/b] Add as children of selected node."
+msgstr "[b]按住 Shift：[/b]新增為所選節點的子節點。"
+
+msgid "[b]Hold %s:[/b] Add as child of root node."
+msgstr "[b]按住 %s：[/b]新增為根節點的子節點。"
+
+msgid "[b]Hold %s:[/b] Add as children of root node."
+msgstr "[b]按住 %s：[/b]新增為根節點的子節點。"
 
 msgid "Dropping multiple files..."
 msgstr "正在拖放多個檔案..."
@@ -11793,6 +11772,9 @@ msgstr "[b]預設：[/b] 放置在幾何體的材質覆蓋插槽中。"
 
 msgid "[b]Hold %s:[/b] Place in Mesh's Surface Material Override slot."
 msgstr "[b]按住 %s：[/b] 放入網格的表面材質覆蓋插槽中。"
+
+msgid "Dropping a Script as a %s node..."
+msgstr "將腳本作為%s節點放置..."
 
 msgid "Scaling: %s"
 msgstr "正在縮放：%s"
@@ -11859,9 +11841,6 @@ msgstr "自由觀看速度調整"
 
 msgid "Freelook Slow Modifier"
 msgstr "自由觀看減速調整"
-
-msgid "View"
-msgstr "檢視"
 
 msgid "Perspective"
 msgstr "透視"
@@ -12075,9 +12054,6 @@ msgstr "檢視 Gizmo"
 msgid "View Transform Gizmo"
 msgstr "檢視變換 Gizmo"
 
-msgid "View Grid"
-msgstr "顯示網格"
-
 msgid "View Information"
 msgstr "檢視資訊"
 
@@ -12166,493 +12142,6 @@ msgstr "視圖旋轉已鎖定"
 msgid ""
 "To zoom further, change the camera's clipping planes (View → Settings...)"
 msgstr "若要進一步縮放，請變更攝影機的裁切平面（檢視 → 設定...）"
-
-msgid ""
-"Hold %s to highlight a vertex on the currently selected node,\n"
-"then drag to move the node and snap it to vertices on neighboring nodes.\n"
-"\n"
-"For nodes without a vertex-based representation,\n"
-"Snap Origin to Vertex is always used instead."
-msgstr ""
-"按住 %s 以醒目標示目前選中節點上的一個頂點，\n"
-"然後拖曳來移動該節點，並將其吸附到相鄰節點的頂點上。\n"
-"\n"
-"對於沒有基於頂點表示的節點，\n"
-"將始終改用“將原點吸附到頂點”功能。"
-
-msgid ""
-"Hold %s to highlight another node's vertex,\n"
-"then click to teleport the selected node to the highlighted vertex."
-msgstr ""
-"按住 %s 以醒目標示另一個節點的頂點，\n"
-"然後按一下將選中節點瞬間移動到醒目標示的頂點處。"
-
-msgid ""
-"Snap to vertices of visual meshes.\n"
-"Hold Shift while vertex snapping to temporarily snap to collision shapes "
-"instead."
-msgstr ""
-"吸附到可視網格的頂點上。\n"
-"在頂點吸附時按住 Shift 鍵，可暫時改為吸附到碰撞形狀上。"
-
-msgid ""
-"Snap to vertices of collision shapes.\n"
-"Hold Shift while vertex snapping to temporarily snap to mesh vertices instead."
-msgstr ""
-"吸附到碰撞形狀的頂點上。\n"
-"在頂點吸附時按住 Shift 鍵，可暫時改為吸附到網格頂點上。"
-
-msgid "XForm Dialog"
-msgstr "XForm 對話框"
-
-msgid "Lock Selected"
-msgstr "鎖定所選"
-
-msgid "Unlock Selected"
-msgstr "取消鎖定所選"
-
-msgid "Group Selected"
-msgstr "為所選節點建立群組"
-
-msgid "Ungroup Selected"
-msgstr "解除所選節點的群組"
-
-msgid ""
-"Click to toggle between visibility states.\n"
-"\n"
-"Open eye: Gizmo is visible.\n"
-"Closed eye: Gizmo is hidden.\n"
-"Half-open eye: Gizmo is also visible through opaque surfaces (\"x-ray\")."
-msgstr ""
-"點擊以切換可見狀態。\n"
-"\n"
-"睜眼：Gizmo 可見。\n"
-"閉眼：Gizmo 隱藏。\n"
-"半開眼：Gizmo 可透過不透明表面（X 光）顯示。"
-
-msgid "Snap Nodes to Floor"
-msgstr "移動節點至地面"
-
-msgid "Couldn't find a solid floor to snap the selection to."
-msgstr "找不到可吸附所選項目的堅固地板。"
-
-msgid "Add Preview Sun to Scene"
-msgstr "將預覽太陽加入場景"
-
-msgid "Add Preview Environment to Scene"
-msgstr "將預覽環境加入場景"
-
-msgid "Alt+RMB: Show list of all nodes at position clicked, including locked."
-msgstr "Alt+滑鼠右鍵：列出點擊位置的所有節點，包含已鎖定者。"
-
-msgid "%s+Drag: Rotate selected node around pivot."
-msgstr "%s+拖曳：讓選取的節點繞著樞軸旋轉。"
-
-msgid "%s+Drag: Use snap."
-msgstr "%s+拖曳：使用吸附。"
-
-msgid "LMB+Drag: Measure the distance between two points in 3D space."
-msgstr "滑鼠左鍵+拖曳：測量 3D 空間中兩點距離。"
-
-msgid "Shift+LMB+Drag: Show component measurements."
-msgstr "Shift + 滑鼠左鍵 + 拖曳：顯示元件尺寸測量值。"
-
-msgid ""
-"Scene contains\n"
-"DirectionalLight3D.\n"
-"Preview disabled."
-msgstr ""
-"場景已包含\n"
-"DirectionalLight3D。\n"
-"預覽已停用。"
-
-msgid "Preview disabled."
-msgstr "預覽已停用。"
-
-msgid ""
-"Scene contains\n"
-"WorldEnvironment.\n"
-"Preview disabled."
-msgstr ""
-"場景已包含\n"
-"WorldEnvironment。\n"
-"預覽已停用。"
-
-msgid "Set Preview Sun Direction"
-msgstr "設定預覽太陽方向"
-
-msgid "Set Preview Sun Altitude"
-msgstr "設定預覽太陽仰角"
-
-msgid "Set Preview Sun Azimuth"
-msgstr "設定預覽太陽方位角"
-
-msgid "Set Preview Sun Color"
-msgstr "設定預覽太陽顏色"
-
-msgid "Set Preview Sun Energy"
-msgstr "設定預覽太陽能量"
-
-msgid "Set Preview Sun Max Shadow Distance"
-msgstr "設定預覽太陽陰影最大距離"
-
-msgid "Set Preview Environment Sky Color"
-msgstr "設定預覽環境天空顏色"
-
-msgid "Set Preview Environment Ground Color"
-msgstr "設定預覽環境地面顏色"
-
-msgid "Set Preview Environment Energy"
-msgstr "設定預覽環境能量"
-
-msgid "Set Preview Environment Ambient Occlusion"
-msgstr "設定預覽環境環境光遮蔽"
-
-msgid "Set Preview Environment Glow"
-msgstr "設定預覽環境輝光"
-
-msgid "Set Preview Environment Tonemap"
-msgstr "設定預覽環境色調對映"
-
-msgid "Set Preview Environment Global Illumination"
-msgstr "設定預覽環境全域光照"
-
-msgid "Transform Mode"
-msgstr "變換模式"
-
-msgid "Move Mode"
-msgstr "移動模式"
-
-msgid "Rotate Mode"
-msgstr "旋轉模式"
-
-msgid "Scale Mode"
-msgstr "縮放模式"
-
-msgid "Select Mode"
-msgstr "選擇模式"
-
-msgid "Show List of Selectable Nodes"
-msgstr "顯示可選節點列表"
-
-msgid "Lock selected node, preventing selection and movement."
-msgstr "鎖定選取的節點，防止被選取與移動。"
-
-msgid "Lock"
-msgstr "鎖定"
-
-msgid "Unlock selected node, allowing selection and movement."
-msgstr "解除鎖定選取節點，允許選取與移動。"
-
-msgid "Unlock"
-msgstr "解除鎖定"
-
-msgid ""
-"Groups the selected node with its children. This selects the parent when any "
-"child node is clicked in 2D and 3D view."
-msgstr ""
-"將所選節點與其子節點分組。於 2D 或 3D 視圖中點擊任何子節點時，會選取其父節點。"
-
-msgid "Group"
-msgstr "分組"
-
-msgid ""
-"Ungroups the selected node from its children. Child nodes will be individual "
-"items in 2D and 3D view."
-msgstr ""
-"將選取節點與其子節點取消分組。子節點將在 2D 與 3D 檢視中個別顯示為獨立項目。"
-
-msgid "Ungroup"
-msgstr "取消分組"
-
-msgid "Ruler Mode"
-msgstr "尺規模式"
-
-msgid "Use Local Space"
-msgstr "使用本地空間"
-
-msgid "Use Snap"
-msgstr "使用吸附"
-
-msgid "Use Trackball"
-msgstr "使用軌跡球"
-
-msgid "Preserve Children Transform"
-msgstr "保持子節點變換"
-
-msgid ""
-"When enabled, transforming a node will preserve the global transform of its "
-"children.\n"
-"This also applies when editing transform properties in the Inspector."
-msgstr ""
-"當啟用該選項後，變換節點時將保持其子節點的全域變換。\n"
-"此設定在屬性檢視器中編輯變換屬性時同樣生效。"
-
-msgid ""
-"Toggle preview sunlight.\n"
-"If a DirectionalLight3D node is added to the scene, preview sunlight is "
-"disabled."
-msgstr ""
-"切換預覽陽光。\n"
-"若場景中已加入 DirectionalLight3D 節點，預覽陽光將被停用。"
-
-msgid "Toggle preview sunlight."
-msgstr "切換預覽陽光。"
-
-msgid ""
-"Toggle preview environment.\n"
-"If a WorldEnvironment node is added to the scene, preview environment is "
-"disabled."
-msgstr ""
-"切換預覽環境。\n"
-"若場景中已加入 WorldEnvironment 節點，預覽環境將被停用。"
-
-msgid "Toggle preview environment."
-msgstr "切換預覽環境。"
-
-msgid "Edit Sun and Environment settings."
-msgstr "編輯太陽與環境設定。"
-
-msgid "Bottom View"
-msgstr "仰視圖"
-
-msgid "Top View"
-msgstr "俯視圖"
-
-msgid "Rear View"
-msgstr "後視圖"
-
-msgid "Front View"
-msgstr "前視圖"
-
-msgid "Left View"
-msgstr "左視圖"
-
-msgid "Right View"
-msgstr "右視圖"
-
-msgid "Orbit View Down"
-msgstr "向下環視"
-
-msgid "Orbit View Left"
-msgstr "向左環視"
-
-msgid "Orbit View Right"
-msgstr "向右環視"
-
-msgid "Orbit View Up"
-msgstr "向上環視"
-
-msgid "Orbit View 180"
-msgstr "180 度環視"
-
-msgid "Switch Perspective/Orthogonal View"
-msgstr "切換透視／正交視圖"
-
-msgid "Insert Animation Key"
-msgstr "插入動畫關鍵影格"
-
-msgid "Focus Origin"
-msgstr "聚焦原點"
-
-msgid "Focus Selection"
-msgstr "聚焦所選"
-
-msgid "Toggle Freelook"
-msgstr "切換自由視角"
-
-msgid "Decrease Field of View"
-msgstr "縮小視野"
-
-msgid "Increase Field of View"
-msgstr "放大視野"
-
-msgid "Reset Field of View to Default"
-msgstr "重設視野至預設值"
-
-msgid "Transform"
-msgstr "變換"
-
-msgid "Snap Object to Floor"
-msgstr "吸附物件至地面"
-
-msgid "Transform Dialog..."
-msgstr "變換對話框..."
-
-msgid "Snap Vertex to Vertex"
-msgstr "頂點吸附到頂點"
-
-msgid "Snap Origin to Vertex"
-msgstr "將原點吸附到頂點"
-
-msgid "Snap to Mesh Vertices"
-msgstr "吸附到網格頂點"
-
-msgid "Snap to Collision Vertices"
-msgstr "吸附到碰撞形狀的頂點"
-
-msgid "Configure Snap..."
-msgstr "設定吸附..."
-
-msgid "1 Viewport"
-msgstr "1 個視埠"
-
-msgid "2 Viewports"
-msgstr "2 個視埠"
-
-msgid "2 Viewports (Alt)"
-msgstr "2 個視埠（替代）"
-
-msgid "3 Viewports"
-msgstr "3 個視埠"
-
-msgid "3 Viewports (Alt)"
-msgstr "3 個視埠（替代）"
-
-msgid "4 Viewports"
-msgstr "4 個視埠"
-
-msgid "Gizmos"
-msgstr "Gizmo"
-
-msgid "View Origin"
-msgstr "顯示原點"
-
-msgid "Preview Translation"
-msgstr "預覽翻譯"
-
-msgid "Settings..."
-msgstr "設定..."
-
-msgid "Snap Settings"
-msgstr "吸附設定"
-
-msgid "Translate Snap"
-msgstr "平移吸附"
-
-msgid "Translate Snap:"
-msgstr "移動吸附："
-
-msgid "Rotate Snap"
-msgstr "旋轉吸附"
-
-msgid "Rotate Snap:"
-msgstr "旋轉吸附："
-
-msgid "Scale Snap"
-msgstr "縮放吸附"
-
-msgid "Scale Snap:"
-msgstr "縮放吸附："
-
-msgid "Viewport Settings"
-msgstr "視埠設定"
-
-msgid ""
-"FOV is defined as a vertical value, as the editor camera always uses the Keep "
-"Height aspect mode."
-msgstr "FOV 以垂直值定義，因編輯器相機一律使用「保持高度」比例模式。"
-
-msgid "Perspective VFOV (deg.):"
-msgstr "透視 VFOV（度）："
-
-msgid "View Z-Near:"
-msgstr "檢視 Z-Near："
-
-msgid "View Z-Far:"
-msgstr "檢視 Z-Far："
-
-msgid "Transform Change"
-msgstr "修改變換"
-
-msgid "Translate:"
-msgstr "移動："
-
-msgid "Rotate (deg.):"
-msgstr "旋轉（度）："
-
-msgid "Scale (ratio):"
-msgstr "縮放（比例）："
-
-msgid "Transform Type"
-msgstr "變換類型"
-
-msgid "Pre"
-msgstr "前置"
-
-msgid "Post"
-msgstr "後置"
-
-msgid "Preview Sun"
-msgstr "預覽太陽"
-
-msgid "Sun Direction"
-msgstr "太陽方向"
-
-msgid "Angular Altitude"
-msgstr "角度高度"
-
-msgid "Azimuth"
-msgstr "方位角"
-
-msgid "Sun Color"
-msgstr "太陽顏色"
-
-msgid "Sun Energy"
-msgstr "太陽能量"
-
-msgid "Shadow Max Distance"
-msgstr "陰影最大距離"
-
-msgid "Add Sun to Scene"
-msgstr "將太陽加入場景"
-
-msgid ""
-"Adds a DirectionalLight3D node matching the preview sun settings to the "
-"current scene.\n"
-"Hold Shift while clicking to also add the preview environment to the current "
-"scene."
-msgstr ""
-"將符合預覽太陽設定的 DirectionalLight3D 節點加入目前場景。\n"
-"按住 Shift 點擊可同時加入預覽環境。"
-
-msgid "Preview Environment"
-msgstr "預覽環境"
-
-msgid "Sky Color"
-msgstr "天空顏色"
-
-msgid "Ground Color"
-msgstr "地面顏色"
-
-msgid "Sky Energy"
-msgstr "天空能量"
-
-msgid "AO"
-msgstr "AO"
-
-msgid "Glow"
-msgstr "輝光"
-
-msgid "Tonemap"
-msgstr "色調對映"
-
-msgid "GI"
-msgstr "GI"
-
-msgid "Post Process"
-msgstr "後處理"
-
-msgid "Add Environment to Scene"
-msgstr "將環境加入場景"
-
-msgid ""
-"Adds a WorldEnvironment node matching the preview environment settings to the "
-"current scene.\n"
-"Hold Shift while clicking to also add the preview sun to the current scene."
-msgstr ""
-"將符合預覽環境設定的 WorldEnvironment 節點加入目前場景。\n"
-"按住 Shift 點擊可同時加入預覽太陽。"
 
 msgid ""
 "Can't determine a save path for the occluder.\n"
@@ -12875,6 +12364,12 @@ msgstr "重設所有骨骼姿勢"
 msgid "Reset Selected Poses"
 msgstr "重設選取的骨骼姿勢"
 
+msgid "Reset All Bone Poses & Skin Scales"
+msgstr "重設所有骨骼姿勢與蒙皮縮放"
+
+msgid "Reset Selected Poses & Skin Scales"
+msgstr "重設選取的骨骼姿勢與蒙皮縮放"
+
 msgid "Apply All Poses to Rests"
 msgstr "將所有姿勢套用為靜止姿勢"
 
@@ -12966,9 +12461,6 @@ msgstr "主要線條間隔："
 msgid "X Primary Step"
 msgstr "X 主步長"
 
-msgid "steps"
-msgstr "步"
-
 msgid "Y Primary Step"
 msgstr "Y 主步長"
 
@@ -12981,45 +12473,11 @@ msgstr "旋轉步長："
 msgid "Scale Step:"
 msgstr "縮放步長："
 
-msgid ""
-"Children of a container get their position and size determined only by their "
-"parent."
-msgstr "容器子項目的位置與大小僅由其父項決定。"
-
-msgid "Move Node(s) to Position"
-msgstr "將節點移動到指定位置"
-
-msgid "Move Vertical Guide"
-msgstr "移動垂直參考線"
-
-msgid "Create Vertical Guide"
-msgstr "建立垂直參考線"
-
-msgid "Remove Vertical Guide"
-msgstr "移除垂直參考線"
-
-msgid "Move Horizontal Guide"
-msgstr "移動水平參考線"
-
-msgid "Create Horizontal Guide"
-msgstr "建立水平參考線"
-
-msgid "Remove Horizontal Guide"
-msgstr "移除水平參考線"
-
-msgid "Create Horizontal and Vertical Guides"
-msgstr "建立水平與垂直參考線"
-
-msgid ""
-"Can't modify anchor offsets when the parent has a size of 0. Disable the "
-"anchors mode in the toolbar."
-msgstr "父節點大小為 0 時，無法修改錨點偏移。請在工具列停用錨點模式。"
-
 msgid "Add 2D Node Here..."
 msgstr "在此處新增 2D 節點…"
 
 msgid "Instantiate Scene Here..."
-msgstr "在此實例化場景..."
+msgstr "在此實體化場景..."
 
 msgid "Paste Node(s) Here"
 msgstr "將節點貼到此處"
@@ -13027,35 +12485,14 @@ msgstr "將節點貼到此處"
 msgid "Move Node(s) Here"
 msgstr "將節點移到此處"
 
-msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
-msgstr "將 CanvasItem「%s」的樞軸偏移設為 (%d, %d)"
+msgid "Paste Node(s) at Position"
+msgstr "貼上節點到指定位置"
 
-msgid "Rotate %d CanvasItems"
-msgstr "旋轉 %d 個 CanvasItem"
+msgid "Move Node(s) to Position"
+msgstr "將節點移動到指定位置"
 
-msgid "Rotate CanvasItem \"%s\" to %d degrees"
-msgstr "將 CanvasItem「%s」旋轉至 %d 度"
-
-msgid "Move CanvasItem \"%s\" Anchor"
-msgstr "移動 CanvasItem「%s」的錨點"
-
-msgid "Scale Node2D \"%s\" to (%s, %s)"
-msgstr "將 Node2D「%s」縮放至 (%s, %s)"
-
-msgid "Resize Control \"%s\" to (%d, %d)"
-msgstr "將 Control「%s」縮放至 (%d, %d)"
-
-msgid "Scale %d CanvasItems"
-msgstr "縮放 %d 個 CanvasItem"
-
-msgid "Scale CanvasItem \"%s\" to (%s, %s)"
-msgstr "將 CanvasItem「%s」縮放至 (%s, %s)"
-
-msgid "Move %d CanvasItems"
-msgstr "移動 %d 個 CanvasItem"
-
-msgid "Move CanvasItem \"%s\" to (%d, %d)"
-msgstr "將 CanvasItem「%s」移動至 (%d, %d)"
+msgid "Create 2D Node"
+msgstr "建立2D節點"
 
 msgid "px"
 msgstr "像素"
@@ -13072,35 +12509,8 @@ msgstr "旋轉中："
 msgid "Scaling:"
 msgstr "縮放："
 
-msgid "Alt+Drag: Move selected node."
-msgstr "Alt+拖曳：移動選取的節點。"
-
-msgid "%s+Alt+Drag: Scale selected node."
-msgstr "%s+Alt+拖曳：縮放選取的節點。"
-
-msgid "V: Set selected node's pivot position."
-msgstr "V：設定所選節點的樞軸位置。"
-
 msgid "RMB: Add node at position clicked."
 msgstr "滑鼠右鍵：在點擊位置新增節點。"
-
-msgid "Shift: Scale proportionally."
-msgstr "Shift：按比例縮放。"
-
-msgid "Click to change object's pivot."
-msgstr "點擊以變更物件的樞軸。"
-
-msgid "Shift: Set temporary pivot."
-msgstr "Shift：設定暫時樞軸。"
-
-msgid ""
-"Click this button while holding Shift to put the temporary pivot in the "
-"center of the selected nodes."
-msgstr "按住 Shift 並點擊此按鈕，將暫時樞軸置於選取節點的中心。"
-
-msgid ""
-"You can also use Pan View shortcut (Space by default) to pan in any mode."
-msgstr "您也可以使用「平移檢視」快捷鍵（預設為空白鍵）在任何模式下進行平移。"
 
 msgid "LMB+Drag: Measure the distance between two points in 2D space."
 msgstr "滑鼠左鍵+拖曳：測量 2D 空間中兩點距離。"
@@ -13144,6 +12554,9 @@ msgstr "縮放至 800%"
 msgid "Zoom to 1600%"
 msgstr "縮放至 1600%"
 
+msgid "Center View"
+msgstr "置中檢視"
+
 msgid "Scene Paint Mode"
 msgstr "場景繪製模式"
 
@@ -13155,6 +12568,13 @@ msgstr "變更樞軸"
 
 msgid "Pan Mode"
 msgstr "平移模式"
+
+msgid ""
+"Groups the selected node with its children. This causes the parent to be "
+"selected when any child node is clicked in 2D and 3D view."
+msgstr ""
+"將選取節點與其子節點分組。如此在 2D 與 3D 檢視中，點擊任何子節點時，父節點也會"
+"被選取。"
 
 msgid "Use Smart Snap"
 msgstr "使用智慧型吸附"
@@ -13198,13 +12618,6 @@ msgstr "吸附至參考線"
 msgid "Smart Snapping"
 msgstr "智慧型吸附"
 
-msgid ""
-"Groups the selected node with its children. This causes the parent to be "
-"selected when any child node is clicked in 2D and 3D view."
-msgstr ""
-"將選取節點與其子節點分組。如此在 2D 與 3D 檢視中，點擊任何子節點時，父節點也會"
-"被選取。"
-
 msgid "Skeleton Options"
 msgstr "骨架選項"
 
@@ -13237,6 +12650,12 @@ msgstr "顯示原點"
 
 msgid "Show Viewport"
 msgstr "顯示視埠"
+
+msgid "Show Information"
+msgstr "顯示資訊"
+
+msgid "Show Frame Time"
+msgstr "顯示影格時間"
 
 msgid "Transformation"
 msgstr "變換"
@@ -13317,13 +12736,8 @@ msgstr "實體化： "
 msgid "Dropping a Texture file as a %s node..."
 msgstr "將紋理檔案拖入並建立爲 %s 節點…"
 
-msgid "[b]Hold Alt + Shift:[/b] Add Texture as a different node type."
-msgstr "[b]按住 Alt + Shift：[/b]將紋理新增爲不同的節點類型。"
-
-msgid ""
-"All selected CanvasItems are either invisible or locked in some way and can't "
-"be transformed."
-msgstr "所有選取的 CanvasItem 不是不可見，就是已被鎖定，因而無法進行變形。"
+msgid "[b]Hold %s + Shift:[/b] Add Texture as a different node type."
+msgstr "[b]按住 %s + Shift：[/b]將紋理新增爲不同的節點類型。"
 
 msgid "Method in target node must be specified."
 msgstr "必須指定目標節點的方法。"
@@ -13386,6 +12800,12 @@ msgstr "接收器方法："
 
 msgid "Receiver Method"
 msgstr "接收器方法"
+
+msgid "Pick"
+msgstr "選取"
+
+msgid "Advanced"
+msgstr "進階"
 
 msgid "Deferred"
 msgstr "延遲"
@@ -13495,6 +12915,9 @@ msgstr "緩出"
 
 msgid "Smoothstep"
 msgstr "平滑插值"
+
+msgid "Toggle Grid Snap"
+msgstr "切換網格吸附"
 
 msgid "Snap Step"
 msgstr "吸附步距"
@@ -13609,6 +13032,9 @@ msgstr "自訂"
 msgid "Expand"
 msgstr "展開"
 
+msgid "Maximize"
+msgstr "最大化"
+
 msgid "Top Left"
 msgstr "左上"
 
@@ -13667,6 +13093,19 @@ msgstr ""
 msgid "Some parents of the selected nodes do not support the Expand flag."
 msgstr "所選節點的部分父節點不支援展開旗標。"
 
+msgid ""
+"Enable to also set the Maximize flag.\n"
+"Disable to only set Shrink/Fill/Expand flags."
+msgstr ""
+"啟用可同時設定最大化旗標。\n"
+"停用則僅設定收縮／填滿／展開旗標。"
+
+msgid "Some parents of the selected nodes do not support the Maximize flag."
+msgstr "所選節點的部分父節點不支援最大化旗標。"
+
+msgid "Change Anchors, Grow Direction"
+msgstr "更改錨點、生長方向"
+
 msgid "Change Anchors, Offsets, Grow Direction"
 msgstr "更改錨點、偏移、生長方向"
 
@@ -13685,11 +13124,25 @@ msgstr "更改垂直展開旗標"
 msgid "Change Horizontal Expand Flag"
 msgstr "更改水平展開旗標"
 
+msgid "Change Vertical Maximize Flag"
+msgstr "更改垂直最大化旗標"
+
+msgid "Change Horizontal Maximize Flag"
+msgstr "更改水平最大化旗標"
+
 msgid "Presets for the anchor and offset values of a Control node."
 msgstr "控制節點錨點與偏移值的預設組。"
 
 msgid "Anchor preset"
 msgstr "錨點預設"
+
+msgid "Reposition"
+msgstr "重新定位"
+
+msgid ""
+"If disabled, picking a preset will only adjust the anchors, without moving "
+"the Control."
+msgstr "如果禁用，選擇預設設定只會調整錨點，而不會移動控制項。"
 
 msgid "Set to Current Ratio"
 msgstr "設為目前比例"
@@ -13772,51 +13225,58 @@ msgstr "切換邊距預覽格線。"
 msgid "Styleboxes"
 msgstr "樣式盒"
 
-msgid "1 color"
-msgid_plural "{num} colors"
-msgstr[0] "{num} 顏色"
+msgid "%d color"
+msgid_plural "%d colors"
+msgstr[0] "%d 色"
 
 msgid "No colors found."
 msgstr "未找到任何顏色。"
 
-msgid "1 constant"
-msgid_plural "{num} constants"
-msgstr[0] "{num} 常數"
+msgid "%d constant"
+msgid_plural "%d constants"
+msgstr[0] "%d 個常數"
 
 msgid "No constants found."
 msgstr "未發現任何常數。"
 
-msgid "1 font"
-msgid_plural "{num} fonts"
-msgstr[0] "{num} 種字型"
+msgid "%d font"
+msgid_plural "%d fonts"
+msgstr[0] "%d 種字型"
 
 msgid "No fonts found."
 msgstr "未發現任何字型。"
 
-msgid "1 font size"
-msgid_plural "{num} font sizes"
-msgstr[0] "{num} 字型大小"
+msgid "%d font size"
+msgid_plural "%d font sizes"
+msgstr[0] "%d 個字型大小"
 
 msgid "No font sizes found."
 msgstr "未發現任何字型大小。"
 
-msgid "1 icon"
-msgid_plural "{num} icons"
-msgstr[0] "{num} 個圖示"
+msgid "%d icon"
+msgid_plural "%d icons"
+msgstr[0] "%d 個圖示"
 
 msgid "No icons found."
 msgstr "未發現任何圖示。"
 
-msgid "1 stylebox"
-msgid_plural "{num} styleboxes"
-msgstr[0] "{num}樣式盒"
+msgid "%d stylebox"
+msgid_plural "%d styleboxes"
+msgstr[0] "%d 個樣式盒"
 
 msgid "No styleboxes found."
 msgstr "未發現樣式盒。"
 
-msgid "{num} currently selected"
-msgid_plural "{num} currently selected"
-msgstr[0] "目前已選擇{num}個"
+msgid "%d sound"
+msgid_plural "%d sounds"
+msgstr[0] "%d 個聲音"
+
+msgid "No sounds found."
+msgstr "未發現聲音。"
+
+msgid "%d currently selected"
+msgid_plural "%d currently selected"
+msgstr[0] "目前已選擇 %d 個"
 
 msgid "Nothing was selected for the import."
 msgstr "未選擇任何項目進行匯入。"
@@ -13902,6 +13362,15 @@ msgstr "選擇所有可見樣式盒項目及其資料。"
 msgid "Deselect all visible stylebox items."
 msgstr "取消選擇所有可見樣式盒項目。"
 
+msgid "Select all visible sound items."
+msgstr "選擇所有可見的聲音項目。"
+
+msgid "Select all visible sound items and their data."
+msgstr "選擇所有可見聲音項目及其資料。"
+
+msgid "Deselect all visible sound items."
+msgstr "取消選擇所有可見的聲音項目。"
+
 msgid ""
 "Caution: Adding icon data may considerably increase the size of your Theme "
 "resource."
@@ -13973,6 +13442,9 @@ msgstr "移除所有圖示項目"
 msgid "Remove All StyleBox Items"
 msgstr "移除所有樣式盒項目"
 
+msgid "Remove All Sound Items"
+msgstr "移除所有聲音項目"
+
 msgid ""
 "This theme type is empty.\n"
 "Add more items to it manually or by importing from another theme."
@@ -14022,6 +13494,9 @@ msgstr "新增圖示項目"
 msgid "Add Stylebox Item"
 msgstr "新增樣式盒項目"
 
+msgid "Add Sound Item"
+msgstr "新增聲音項目"
+
 msgid "Rename Color Item"
 msgstr "重新命名顏色項目"
 
@@ -14039,6 +13514,9 @@ msgstr "重新命名圖示項目"
 
 msgid "Rename Stylebox Item"
 msgstr "重新命名樣式盒項目"
+
+msgid "Rename Sound Item"
+msgstr "重新命名聲音項目"
 
 msgid "Rename Theme Item"
 msgstr "重新命名主題項目"
@@ -14166,11 +13644,17 @@ msgstr "在主題中設定圖示項目"
 msgid "Set Stylebox Item in Theme"
 msgstr "在主題中設定樣式盒項目"
 
+msgid "Set Sound Item in Theme"
+msgstr "在主題中設定聲音項目"
+
 msgid "Pin Stylebox"
 msgstr "釘選樣式盒"
 
 msgid "Unpin Stylebox"
 msgstr "取消釘選樣式盒"
+
+msgid "A type cannot be set as a variation of itself."
+msgstr "型別不能被設為其自身的變體。"
 
 msgid "Set Theme Type Variation"
 msgstr "設定主題種類變化"
@@ -14201,6 +13685,9 @@ msgstr "覆寫全部"
 
 msgid "Override all default type items."
 msgstr "覆寫所有預設型別項目。"
+
+msgid "StyleBoxes"
+msgstr "樣式盒"
 
 msgid "Base Type"
 msgstr "基礎型別"
@@ -14314,7 +13801,7 @@ msgid "Invalid file, not a PackedScene resource."
 msgstr "檔案無效，並非 PackedScene 資源。"
 
 msgid "Invalid PackedScene resource, could not instantiate it."
-msgstr "PackedScene 資源無效，無法實例化。"
+msgstr "PackedScene 資源無效，無法實體化。"
 
 msgid "Reload the scene to reflect its most actual state."
 msgstr "重新載入場景以反映其最新狀態。"
@@ -14528,6 +14015,9 @@ msgstr ""
 "場景的根節點建議不要變形，因為場景的實例通常會覆蓋此變形。重設變形並重新載入場"
 "景以移除此警告。"
 
+msgid "Toggle Visibility of %d Nodes"
+msgstr "切換 %d 個節點的可見性"
+
 msgid "Toggle Visible"
 msgstr "切換可見／隱藏"
 
@@ -14563,8 +14053,10 @@ msgid_plural "Node has {num} connections."
 msgstr[0] "節點有 {num} 個連結。"
 
 msgid "Node is in this group:"
-msgid_plural "Node is in the following groups:"
-msgstr[0] "節點在這些群組中："
+msgstr "節點在此群組中："
+
+msgid "Node is in the following groups:"
+msgstr "節點在這些群組中："
 
 msgid "Click to show signals dock."
 msgstr "點擊顯示訊號面板。"
@@ -14714,6 +14206,9 @@ msgstr "複製動畫"
 msgid "Delete Animation"
 msgstr "刪除動畫"
 
+msgid "%s FPS"
+msgstr "%s FPS"
+
 msgid "Animation Speed"
 msgstr "動畫速度"
 
@@ -14725,6 +14220,9 @@ msgstr "該資源沒有任何動畫。"
 
 msgid "Animation Frames:"
 msgstr "動畫影格："
+
+msgid "Load"
+msgstr "載入"
 
 msgid "Load Sheet"
 msgstr "載入分格圖"
@@ -14864,6 +14362,9 @@ msgstr "記憶體：%s"
 msgid "No Mipmaps"
 msgstr "沒有 Mipmap"
 
+msgid "Toggle metadata overlay."
+msgstr "切換中繼資料疊加層。"
+
 msgid "Mipmap level index selector."
 msgstr "Mipmap 層級索引選擇器。"
 
@@ -14881,6 +14382,9 @@ msgstr "吸附模式："
 
 msgid "Pixel Snap"
 msgstr "像素吸附"
+
+msgid "Grid Snap"
+msgstr "網格吸附"
 
 msgid "Offset X"
 msgstr "X 偏移"
@@ -14912,52 +14416,74 @@ msgstr "編輯區域"
 msgid "Write your logic in the _run() method."
 msgstr "在 _run() 方法中填寫邏輯。"
 
-msgid "Replace in Files"
-msgstr "在檔案中取代"
+msgid ""
+"Include the files with the following extensions. Add or remove them in "
+"EditorSettings:\n"
+"\"text_editor/behavior/general/find_in_file_extensions\"."
+msgstr ""
+"包含有下列副檔名的檔案。可在編輯器設定中新增或移除：\n"
+"“text_editor/behavior/general/find_in_file_extensions”。"
+
+msgid ""
+"Symbol renaming is an experimental feature. It can be unreliable, and in "
+"worst case, cause data loss. Don't use without version control and/or backup."
+msgstr ""
+"符號重新命名是一項實驗性功能。它可能不夠穩定，在最壞的情況下，甚至會導致資料遺"
+"失。請勿在沒有版本控制或備份的情況下使用。"
+
+msgid "I understand the risk"
+msgstr "我了解其中的風險"
 
 msgid "Find in Files"
 msgstr "在檔案中搜尋"
 
-msgid "Find:"
-msgstr "搜尋："
+msgid "Toggle Replace Mode"
+msgstr "切換取代模式"
 
-msgid "Folder:"
-msgstr "資料夾："
+msgid "\"Replace all\" can't be undone."
+msgstr "\"全部取代\"操作無法復原。"
+
+msgid "Don't show again"
+msgstr "不再詢問"
+
+msgid "Replace all"
+msgstr "全部取代"
+
+msgid "Folder"
+msgstr "資料夾"
 
 msgid "Select Folder"
 msgstr "選擇資料夾"
 
-msgid "Includes:"
-msgstr "包含："
-
-msgid "Include the files with the following expressions. Use \",\" to separate."
-msgstr "包含符合下列表示式的檔案。使用「,」分隔。"
-
-msgid "example: scripts,scenes/*/test.gd"
-msgstr "範例：scripts,scenes/*/test.gd"
-
-msgid "Excludes:"
-msgstr "排除："
+msgid "Excludes"
+msgstr "排除"
 
 msgid "Exclude the files with the following expressions. Use \",\" to separate."
 msgstr "排除符合下列表示式的檔案。使用「,」分隔。"
 
-msgid "example: res://addons,scenes/test/*.gd"
+msgid "Example: res://addons,scenes/test/*.gd"
 msgstr "範例：res://addons,scenes/test/*.gd"
 
-msgid "Filters:"
-msgstr "篩選："
+msgid "Includes"
+msgstr "包含"
 
-msgid ""
-"Include the files with the following extensions. Add or remove them in "
-"ProjectSettings."
-msgstr "包含有下列副檔名的檔案。可在專案設定中新增或移除。"
+msgid "Include the files with the following expressions. Use \",\" to separate."
+msgstr "包含符合下列表示式的檔案。使用「,」分隔。"
 
-msgid "Find..."
-msgstr "尋找…"
+msgid "Example: scripts,scenes/*/test.gd"
+msgstr "範例：scripts,scenes/*/test.gd"
 
-msgid "Replace..."
-msgstr "取代…"
+msgid "Rename Symbol"
+msgstr "重新命名符號"
+
+msgid "Symbol to Rename"
+msgstr "要重新命名的符號"
+
+msgid "New Name"
+msgstr "新名稱"
+
+msgid "Rename Selected"
+msgstr "重新命名選擇項目"
 
 msgid "Searching..."
 msgstr "正在搜尋…"
@@ -14977,17 +14503,20 @@ msgstr "%d 筆符合項目（於 %d 個檔案內）"
 msgid "%d matches in %d files"
 msgstr "%d 筆符合項目（於 %d 個檔案內）"
 
-msgid "Keep Results"
-msgstr "保留結果"
+msgid "Create a new Search Tab"
+msgstr "建立新的搜尋分頁"
 
-msgid "Keep these results and show subsequent results in a new window"
-msgstr "保留這些結果，並在新視窗中顯示後續結果"
+msgid "Find:"
+msgstr "搜尋："
 
-msgid "Replace all (no undo)"
-msgstr "全部取代（不可復原）"
+msgid "Rename: %s"
+msgstr "重新命名：%s"
 
-msgid "Toggle Search Results Bottom Panel"
-msgstr "切換搜尋結果底部面板"
+msgid "Find: %s"
+msgstr "搜尋：%s"
+
+msgid "Toggle Find in Files Bottom Panel"
+msgstr "切換在檔案中尋找底部面板"
 
 msgid "Path is empty."
 msgstr "路徑是空的。"
@@ -15004,9 +14533,6 @@ msgstr "名稱以點開頭。"
 msgid "Path is not local."
 msgstr "路徑不在本機。"
 
-msgid "Base path is invalid."
-msgstr "基本路徑無效。"
-
 msgid "A directory with the same name exists."
 msgstr "已有資料夾具有相同名稱。"
 
@@ -15021,6 +14547,9 @@ msgstr "附檔名與所選語言不符。"
 
 msgid "Template:"
 msgstr "範本："
+
+msgid "Error - Could not create the directory for the script."
+msgstr "錯誤 - 無法為腳本建立目錄。"
 
 msgid "Error - Could not create script in filesystem."
 msgstr "錯誤 - 無法在檔案系統中建立腳本。"
@@ -15039,6 +14568,9 @@ msgstr "繼承 %s"
 
 msgid "Inherit"
 msgstr "繼承"
+
+msgid "Base path is invalid, the target folder will be created automatically."
+msgstr "基礎路徑無效，將自動建立目標資料夾。"
 
 msgid "Invalid path."
 msgstr "無效的路徑。"
@@ -15131,6 +14663,27 @@ msgstr "書籤"
 msgid "Emoji & Symbols"
 msgstr "表情符號與特殊字元"
 
+msgid "Open File in Inspector"
+msgstr "在屬性檢視器中開啟檔案"
+
+msgid "Inspect Native Shader Code..."
+msgstr "檢視原生著色器程式碼..."
+
+msgid "Unsaved file."
+msgstr "未儲存的檔案。"
+
+msgid "Unknown Help Class"
+msgstr "未知說明類別"
+
+msgid "%s Class Reference"
+msgstr "%s 類別參考"
+
+msgid "Filter Documents"
+msgstr "篩選文件"
+
+msgid "Toggle alphabetical sorting of the method list."
+msgstr "切換方法清單的字母排序。"
+
 msgid "(truncated)"
 msgstr "（已截斷）"
 
@@ -15193,9 +14746,6 @@ msgstr "匯入主題"
 msgid "Save Theme As..."
 msgstr "儲存主題為..."
 
-msgid "Make the script editor floating."
-msgstr "使腳本編輯器浮動。"
-
 msgid "Open '%s' in Godot online documentation."
 msgstr "在 Godot 線上說明文件中開啟「%s」。"
 
@@ -15208,11 +14758,8 @@ msgstr "線上說明文件"
 msgid "Open Godot online documentation."
 msgstr "開啟 Godot 線上說明文件。"
 
-msgid "Unsaved file."
-msgstr "未儲存的檔案。"
-
-msgid "%s Class Reference"
-msgstr "%s 類別參考"
+msgid "Find..."
+msgstr "尋找…"
 
 msgid "Find Next"
 msgstr "尋找下一個"
@@ -15220,23 +14767,20 @@ msgstr "尋找下一個"
 msgid "Find Previous"
 msgstr "尋找上一個"
 
-msgid "Filter Scripts"
-msgstr "篩選腳本"
+msgid "Sort Documents"
+msgstr "排序文件"
 
-msgid "Toggle alphabetical sorting of the method list."
-msgstr "切換方法清單的字母排序。"
+msgid "Move Document Up"
+msgstr "上移文件"
 
-msgid "Sort"
-msgstr "排序"
+msgid "Move Document Down"
+msgstr "下移文件"
 
 msgid "Next Script"
 msgstr "下一個腳本"
 
 msgid "Previous Script"
 msgstr "上一個腳本"
-
-msgid "Open..."
-msgstr "開啟…"
 
 msgid "Save All"
 msgstr "全部儲存"
@@ -15256,12 +14800,6 @@ msgstr "上一筆歷史"
 msgid "History Next"
 msgstr "下一筆歷史"
 
-msgid "Import Theme..."
-msgstr "匯入主題…"
-
-msgid "Reload Theme"
-msgstr "重新載入主題"
-
 msgid "Close All"
 msgstr "全部關閉"
 
@@ -15271,8 +14809,32 @@ msgstr "關閉下方分頁"
 msgid "Close Docs"
 msgstr "關閉說明文件"
 
-msgid "Navigate to script list."
-msgstr "前往腳本列表。"
+msgid "Toggle Files Panel"
+msgstr "切換檔案面板"
+
+msgid "Toggle Document List"
+msgstr "切換文件列表"
+
+msgid "Import Theme..."
+msgstr "匯入主題…"
+
+msgid "Reload Theme"
+msgstr "重新載入主題"
+
+msgid "Open..."
+msgstr "開啟…"
+
+msgid "New Shader Include..."
+msgstr "新增著色器 Include..."
+
+msgid "Load Shader File..."
+msgstr "載入著色器檔案..."
+
+msgid "Load Shader Include File..."
+msgstr "載入著色器 Include 檔案..."
+
+msgid "Navigate to document list."
+msgstr "前往文件列表。"
 
 msgid "Site Search"
 msgstr "站內搜尋"
@@ -15289,23 +14851,17 @@ msgstr "跳至下一個編輯的文件。"
 msgid "Discard"
 msgstr "放棄"
 
-msgid "Script Editor"
-msgstr "腳本編輯器"
+msgid "There are unsaved changes in the following built-in resource(s)"
+msgstr "以下內建資源有未儲存的變更："
 
-msgid "There are unsaved changes in the following built-in script(s):"
-msgstr "以下內建腳本有未儲存的變更："
-
-msgid "Save changes to the following script(s) before quitting?"
-msgstr "在退出前，是否儲存下列腳本？"
+msgid "Save changes to the following file(s) before quitting?"
+msgstr "退出前是否保存對以下檔案的更改？"
 
 msgid "Reopen Closed Script"
 msgstr "重新開啟已關閉的腳本"
 
 msgid "Clear Recent Scripts"
 msgstr "清除最近開啟的腳本"
-
-msgid "Replace in Files..."
-msgstr "在檔案中取代..."
 
 msgid "Uppercase"
 msgstr "大寫"
@@ -15351,32 +14907,46 @@ msgid "file path"
 msgstr "檔案路徑"
 
 msgid "Drop file path."
-msgid_plural "Drop file paths."
-msgstr[0] "拖放檔案路徑。"
+msgstr "拖放檔案路徑。"
+
+msgid "Drop file paths."
+msgstr "拖放檔案路徑。"
 
 msgid "Hold %s: Add const preload by %s."
-msgid_plural "Hold %s: Add const preloads by %s."
-msgstr[0] "按住 %s：依 %s加上 const preload。"
+msgstr "按住 %s：以 %s 加上 const preload。"
+
+msgid "Hold %s: Add const preloads by %s."
+msgstr "按住 %s：以 %s 加上 const preload。"
 
 msgid "Hold %s+Shift: Add const preload by %s."
-msgid_plural "Hold %s+Shift: Add const preloads by %s."
-msgstr[0] "按住 %s+Shift：依%s加上 const preload。"
+msgstr "按住 %s+Shift：以 %s 加上 const preload。"
 
-msgid "Hold Alt: Add @export var pointing to the resource."
-msgid_plural "Hold Alt: Add @export vars pointing to the resources."
-msgstr[0] "按住 Alt：新增指向資源的 @export var。"
+msgid "Hold %s+Shift: Add const preloads by %s."
+msgstr "按住 %s+Shift：以 %s 加上 const preload。"
+
+msgid "Hold %s: Add @export var pointing to the resource."
+msgstr "按住 %s：新增指向資源的 @export var。"
+
+msgid "Hold %s: Add @export vars pointing to the resources."
+msgstr "按住 %s：新增指向資源的 @export var。"
 
 msgid "Drop node path."
-msgid_plural "Drop node paths."
-msgstr[0] "拖放節點路徑。"
+msgstr "拖放節點路徑。"
+
+msgid "Drop node paths."
+msgstr "拖放節點路徑。"
 
 msgid "Hold %s: Add @onready var pointing to the node path."
-msgid_plural "Hold %s: Add @onready vars pointing to the node paths."
-msgstr[0] "按住 %s：加上 @onready var 並指向節點路徑。"
+msgstr "按住 %s：加上 @onready var 並指向節點路徑。"
 
-msgid "Hold Alt: Add @export var pointing to the node."
-msgid_plural "Hold Alt: Add @export vars pointing to the nodes."
-msgstr[0] "按住 Alt：加上 @export var 並指向節點。"
+msgid "Hold %s: Add @onready vars pointing to the node paths."
+msgstr "按住 %s：加上 @onready var 並指向節點路徑。"
+
+msgid "Hold %s: Add @export var pointing to the node."
+msgstr "按住 %s：加上 @export var 並指向節點。"
+
+msgid "Hold %s: Add @export vars pointing to the nodes."
+msgstr "按住 %s：加上 @export var 並指向節點。"
 
 msgid "Drop property path."
 msgstr "拖放屬性路徑。"
@@ -15396,6 +14966,9 @@ msgstr "尚未開啟場景，無法放置節點。"
 
 msgid "Can't drop nodes because script '%s' does not inherit Node."
 msgstr "無法放置節點，因腳本「%s」未繼承自 Node。"
+
+msgid "Rename Symbol (Experimental)"
+msgstr "重新命名符號（實驗性）"
 
 msgid "Pick Color"
 msgstr "選擇顏色"
@@ -15450,6 +15023,9 @@ msgstr "轉換縮排為 Tab"
 
 msgid "Auto Indent"
 msgstr "自動縮排"
+
+msgid "Replace..."
+msgstr "取代…"
 
 msgid "Show Tooltip"
 msgstr "顯示工具提示"
@@ -15507,6 +15083,9 @@ msgstr "Markdown"
 
 msgid "ConfigFile"
 msgstr "設定檔"
+
+msgid "GDShader"
+msgstr "GDShader"
 
 msgid ""
 "Invalid action name. It cannot be empty nor contain '/', ':', '=', '\\' or "
@@ -15635,6 +15214,15 @@ msgstr "全域變數"
 msgid "If enabled, this autoload can be accessed in scripts using its name."
 msgstr "啟用的話，就能在腳本中使用其名稱來存取。"
 
+msgid "Enter Autoload Name"
+msgstr "輸入自動載入名稱"
+
+msgid "Autoload name is valid."
+msgstr "自動載入名稱有效。"
+
+msgid "2D Engine"
+msgstr "2D 引擎"
+
 msgid "3D Engine"
 msgstr "3D 引擎"
 
@@ -15721,6 +15309,11 @@ msgstr "SIL Graphite 字型"
 
 msgid "Multi-channel Signed Distance Field Font Rendering"
 msgstr "多通道距離場(Multi-channel Signed Distance Field)字型渲染"
+
+msgid ""
+"2D Nodes for 2D games. Does not include Control nodes, which are always "
+"available."
+msgstr "用於2D遊戲的2D節點。不包含控制項節點，這類節點會一直保持可用。"
 
 msgid ""
 "3D Nodes as well as RenderingServer access to 3D features.\n"
@@ -15857,8 +15450,8 @@ msgstr "重設已編輯的設定檔？"
 msgid "File saving failed."
 msgstr "保存檔案時發生錯誤。"
 
-msgid "Create a new profile?"
-msgstr "建立新的設定檔？"
+msgid "Unset the current profile?"
+msgstr "取消設置目前的設定檔？"
 
 msgid ""
 "This will scan all files in the current project to detect used classes.\n"
@@ -15889,14 +15482,23 @@ msgstr "正在處理偵測到的類別"
 msgid "Nodes and Classes:"
 msgstr "節點與類別："
 
+msgid "[Unsaved Profile]"
+msgstr "[未儲存的設定檔]"
+
 msgid "File '%s' format is invalid, import aborted."
 msgstr "檔案「%s」的格式無效，已中止匯入。"
+
+msgid "Can't load build profile. File '%s' is invalid."
+msgstr "無法載入建置設定檔。檔案「%s」無效。"
 
 msgid "Error saving profile to path: '%s'."
 msgstr "在下列路徑保存設定檔時發生錯誤：%s。"
 
 msgid "Profile Path"
 msgstr "設定檔路徑"
+
+msgid "New/Unset"
+msgstr "新增/取消設置"
 
 msgid "Profile:"
 msgstr "設定:"
@@ -15952,6 +15554,9 @@ msgstr "清除所有搜尋篩選。"
 
 msgid "3D Editor"
 msgstr "3D 編輯器"
+
+msgid "Script Editor"
+msgstr "腳本編輯器"
 
 msgid "Scene Tree Editing"
 msgstr "正在編輯場景樹"
@@ -16169,6 +15774,12 @@ msgstr "前往專案設定中的覆寫項目。"
 
 msgid "Remove this override."
 msgstr "移除此覆寫。"
+
+msgid "Add project override for setting: %s"
+msgstr "新增專案覆寫項目：%s"
+
+msgid "Remove project override for setting: %s"
+msgstr "移除專案覆寫項目：%s"
 
 msgid "Left Stick Left, Joystick 0 Left"
 msgstr "左搖桿向左，搖桿 0 向左"
@@ -16406,6 +16017,9 @@ msgstr "匯入預設"
 msgid "Native Shader Source Inspector"
 msgstr "原生著色器原始碼檢視器"
 
+msgid "Error - Could not create the directory for the shader."
+msgstr "錯誤 - 無法為著色器建立目錄。"
+
 msgid "Error - Could not create shader include in filesystem."
 msgstr "錯誤 - 無法在檔案系統中建立著色器標頭檔。"
 
@@ -16423,9 +16037,6 @@ msgstr "開啟著色器／選擇位置"
 
 msgid "Invalid shader type selected."
 msgstr "選擇了無效的著色器型別。"
-
-msgid "Invalid base path."
-msgstr "無效的基礎路徑。"
 
 msgid "Invalid extension for selected shader type."
 msgstr "對於所選的著色器型別，副檔名無效。"
@@ -16456,30 +16067,6 @@ msgstr "內建著色器："
 
 msgid "Create Shader"
 msgstr "建立著色器"
-
-msgid "Save changes to the following shaders(s) before quitting?"
-msgstr "退出前要儲存以下著色器的變更嗎？"
-
-msgid "There are unsaved changes in the following built-in shaders(s):"
-msgstr "以下內建著色器有未儲存的變更："
-
-msgid "New Shader Include..."
-msgstr "新增著色器 Include..."
-
-msgid "Load Shader File..."
-msgstr "載入著色器檔案..."
-
-msgid "Load Shader Include File..."
-msgstr "載入著色器 Include 檔案..."
-
-msgid "Open File in Inspector"
-msgstr "在屬性檢視器中開啟檔案"
-
-msgid "Inspect Native Shader Code..."
-msgstr "檢視原生著色器程式碼..."
-
-msgid "Copy Shader Path"
-msgstr "複製著色器路徑"
 
 msgid "Shader Editor"
 msgstr "著色器編輯器"
@@ -16539,14 +16126,14 @@ msgstr "要預覽的程式碼行必須包含指定值的操作。"
 msgid "Preview only available for bool, int, float, vec2, vec3, vec4."
 msgstr "預覽僅適用於 bool、int、float、vec2、vec3、vec4。"
 
+msgid "Warnings should be fixed to prevent errors."
+msgstr "應修正警告以避免錯誤。"
+
 msgid "Error at line %d:"
 msgstr "錯誤於第 %d 行："
 
 msgid "Error at line %d in include %s:%d:"
 msgstr "錯誤於第 %d 行（於引入檔 %s:%d）："
-
-msgid "Warnings should be fixed to prevent errors."
-msgstr "應修正警告以避免錯誤。"
 
 msgid "Toggle Shader Preview"
 msgstr "切換著色器預覽"
@@ -16560,9 +16147,6 @@ msgstr "前往下一個著色器預覽"
 msgid "Go to Previous Shader Preview"
 msgstr "前往上一個著色器預覽"
 
-msgid "Shader Previews"
-msgstr "著色器預覽"
-
 msgid "Update Parameters"
 msgstr "更新參數"
 
@@ -16573,16 +16157,6 @@ msgstr "將預覽中的著色器參數更新為目前 ShaderMaterial 屬性檢�
 
 msgid "Remove all line shader previews."
 msgstr "移除所有行著色器預覽。"
-
-msgid ""
-"This shader has been modified on disk.\n"
-"What action should be taken?"
-msgstr ""
-"磁碟上的著色器已被修改。\n"
-"要採取何種動作？"
-
-msgid "Resave"
-msgstr "重新儲存"
 
 msgctxt "Locale"
 msgid "Script:"
@@ -16631,11 +16205,20 @@ msgstr "變體"
 msgid "Previewing: %s"
 msgstr "預覽：%s"
 
+msgid "pseudolocalized"
+msgstr "偽在地化"
+
+msgid "Previewing pseudolocalization"
+msgstr "正在預覽模擬翻譯"
+
 msgid "Disable Translation Preview"
 msgstr "停用翻譯預覽"
 
 msgid "Previewing translation. Click to disable."
 msgstr "正在預覽翻譯。按一下以停用。"
+
+msgid "Pseudolocalization"
+msgstr "模擬翻譯"
 
 msgid "No Translations Configured"
 msgstr "沒有設定翻譯"
@@ -16704,11 +16287,17 @@ msgstr "產生範本"
 msgid "Files with translation strings:"
 msgstr "帶有翻譯字串的文件："
 
+msgid "Quick Add..."
+msgstr "快速新增…"
+
 msgid "Add Built-in Strings"
 msgstr "新增內建字串"
 
 msgid "Add strings from built-in components such as certain Control nodes."
 msgstr "從內建元件中添加字串，例如某些 Control 節點。"
+
+msgid "Add Project Title"
+msgstr "新增專案標題"
 
 msgid "Generate Translation Template"
 msgstr "產生翻譯範本"
@@ -16978,67 +16567,6 @@ msgstr "變更環面內半徑"
 msgid "Change Torus Outer Radius"
 msgstr "變更環面外半徑"
 
-msgid "Invalid type argument to convert(), use TYPE_* constants."
-msgstr "convert() 的型別參數無效，請使用 TYPE_* 常數。"
-
-msgid "Expected an integer between 0 and 2^32 - 1."
-msgstr "應為 0 到 2^32 - 1 之間的整數。"
-
-msgid "Expected a string of length 1 (a character)."
-msgstr "應為長度為 1 的字串（單一字元）。"
-
-msgid "Range too big."
-msgstr "範圍過大。"
-
-msgid "Cannot resize array."
-msgstr "無法調整陣列大小。"
-
-msgid "Step argument is zero!"
-msgstr "Step 參數為 0！"
-
-msgid "Not a script with an instance."
-msgstr "腳本沒有實體。"
-
-msgid "Not based on a script."
-msgstr "不基於腳本。"
-
-msgid "Not based on a resource file."
-msgstr "不基於資源檔案。"
-
-msgid "Invalid instance dictionary format (missing @path)."
-msgstr "實例字典格式無效（缺少 @path）。"
-
-msgid "Invalid instance dictionary format (can't load script at @path)."
-msgstr "實例字典格式無效（無法在 @path 載入腳本）。"
-
-msgid "Invalid instance dictionary format (invalid script at @path)."
-msgstr "實例字典格式無效（@path 的腳本無效）。"
-
-msgid "Invalid instance dictionary (invalid subclasses)."
-msgstr "無效實例字典（子類別無效）。"
-
-msgid "Cannot instantiate GDScript class."
-msgstr "無法實例化 GDScript 類別。"
-
-msgid "Value of type '%s' can't provide a length."
-msgstr "「%s」型別的值無法取得長度。"
-
-msgid ""
-"Invalid type argument for is_instance_of(), use TYPE_* constants for built-in "
-"types."
-msgstr "is_instance_of() 的型別參數無效，對內建型別請使用 TYPE_* 常數。"
-
-msgid "Type argument is a previously freed instance."
-msgstr "型別參數指向已釋放的實體。"
-
-msgid ""
-"Invalid type argument for is_instance_of(), should be a TYPE_* constant, a "
-"class or a script."
-msgstr "is_instance_of() 的型別參數無效，應為 TYPE_* 常數、類別或腳本。"
-
-msgid "Value argument is a previously freed instance."
-msgstr "值參數指向已釋放的實體。"
-
 msgid "Export Scene to glTF 2.0 File"
 msgstr "將場景匯出為 glTF 2.0 檔案"
 
@@ -17100,6 +16628,12 @@ msgstr "停用 '.blend' 檔案匯入需要重新啟動編輯器。"
 msgid "GridMap Rotate"
 msgstr "網格地圖旋轉"
 
+msgid "Change Grid Floor"
+msgstr "變更網格樓層"
+
+msgid "Change Grid Plane"
+msgstr "變更網格平面"
+
 msgid "GridMap Delete Selection"
 msgstr "網格地圖刪除選取區域"
 
@@ -17122,13 +16656,15 @@ msgid "GridMap Selection"
 msgstr "網格地圖選取"
 
 msgid ""
-"Change Grid Floor:\n"
+"Change Grid Floor (%s + Mouse Wheel):\n"
 "Previous Plane (%s)\n"
-"Next Plane (%s)"
+"Next Plane (%s)\n"
+"Can be done while selecting for multi-floor selections."
 msgstr ""
-"變更格線樓層：\n"
-"前一平面 (%s)\n"
-"下一平面 (%s)"
+"變更網格樓層（%s + 滑鼠滾輪）：\n"
+"前一平面（%s）\n"
+"後一平面（%s）\n"
+"可在選擇多層樓層的過程中執行。"
 
 msgid "GridMap"
 msgstr "網格地圖"
@@ -17166,6 +16702,12 @@ msgstr "選取距離："
 msgid "Selection"
 msgstr "選取區域"
 
+msgid "Erase"
+msgstr "清除"
+
+msgid "Paint"
+msgstr "繪製"
+
 msgid "Cursor Rotate X"
 msgstr "以游標沿 X 軸旋轉"
 
@@ -17186,6 +16728,9 @@ msgstr "以縮圖檢視"
 
 msgid "View as List"
 msgstr "以清單檢視"
+
+msgid "Allow Viewport Override"
+msgstr "允許覆蓋視埠"
 
 msgid "Give a MeshLibrary resource to this GridMap to use its meshes."
 msgstr "請為此 GridMap 指定 MeshLibrary 以使用其網格。"
@@ -17350,16 +16895,16 @@ msgid ""
 "Unable to load .NET runtime, no compatible version was found.\n"
 "Attempting to create/edit a project will lead to a crash.\n"
 "\n"
-"Please install the .NET SDK 8.0 or later from https://get.dot.net and restart "
-"Godot."
+"Please install the .NET SDK 10.0 or later from https://get.dot.net and "
+"restart Godot."
 msgstr ""
-"無法載入 .NET 執行環境，找不到相容版本。\n"
+"無法載入 .NET runtime，找不到相容版本。\n"
 "嘗試建立或編輯專案將導致崩潰。\n"
 "\n"
-"請從 https://get.dot.net 安裝 .NET SDK 8.0 或更新版本後重新啟動 Godot。"
+"請從 https://get.dot.net 安裝 .NET SDK 10.0 或更新版本後重新啟動 Godot。"
 
 msgid "Failed to load .NET runtime"
-msgstr "無法載入 .NET 執行階段"
+msgstr "無法載入 .NET runtime"
 
 msgid ""
 "Unable to find the .NET assemblies directory.\n"
@@ -17375,13 +16920,13 @@ msgid ""
 "Unable to load .NET runtime, specifically hostfxr.\n"
 "Attempting to create/edit a project will lead to a crash.\n"
 "\n"
-"Please install the .NET SDK 8.0 or later from https://get.dot.net and restart "
-"Godot."
+"Please install the .NET SDK 10.0 or later from https://get.dot.net and "
+"restart Godot."
 msgstr ""
-"無法載入 .NET 執行環境（hostfxr）。\n"
+"無法載入 .NET runtime（hostfxr）。\n"
 "嘗試建立或編輯專案將導致崩潰。\n"
 "\n"
-"請從 https://get.dot.net 安裝 .NET SDK 8.0 或更新版本後重新啟動 Godot。"
+"請從 https://get.dot.net 安裝 .NET SDK 10.0 或更新版本後重新啟動 Godot。"
 
 msgctxt "Network"
 msgid "Down"
@@ -17793,6 +17338,12 @@ msgid ""
 "Was the same reference returned by multiple getters on the source object?"
 msgstr "來源物件的多個取值方法是否回傳相同的參照？"
 
+msgid "Yes"
+msgstr "是"
+
+msgid "No"
+msgstr "否"
+
 msgid "Sort By %s (Ascending)"
 msgstr "按 %s 排序（遞增）"
 
@@ -17886,6 +17437,9 @@ msgstr "ObjectDB 分析器"
 
 msgid "Diff Against:"
 msgstr "比較對象："
+
+msgid "(Runtime Instance)"
+msgstr "（執行實例）"
 
 msgid "Rename Action"
 msgstr "重新命名動作"
@@ -18098,6 +17652,887 @@ msgstr "若排序值不小於 0，挖洞效果將無法正常運作。"
 msgid "OpenXR visibility mask must have an XRCamera3D node as their parent."
 msgstr "OpenXR 可見度遮罩的父節點必須是 XRCamera3D。"
 
+msgid "Merge TileSetAtlasSource"
+msgstr "合併 TileSetAtlasSource"
+
+msgid "%s (ID: %d)"
+msgstr "%s（ID：%d）"
+
+msgid "Atlas Merging"
+msgstr "圖集合併"
+
+msgid "Merge (Keep original Atlases)"
+msgstr "合併（保留原始圖集）"
+
+msgid "Merge"
+msgstr "合併"
+
+msgid "Next Line After Column"
+msgstr "欄後換行"
+
+msgid "Please select two atlases or more."
+msgstr "請選擇至少兩個圖集。"
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: 0"
+msgstr ""
+"來源：%d\n"
+"圖集座標：%s\n"
+"替代：0"
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"來源：%d\n"
+"圖集座標：%s\n"
+"替代：%d"
+
+msgid ""
+"The selected atlas source has no valid texture. Assign a texture in the "
+"TileSet bottom tab."
+msgstr "所選圖集來源沒有有效的材質。請在「TileSet」底部分頁指定材質。"
+
+msgid "Base Tiles"
+msgstr "基礎圖塊"
+
+msgid "Alternative Tiles"
+msgstr "替代圖塊"
+
+msgid "Reset Polygons"
+msgstr "重設多邊形"
+
+msgid "Clear Polygons"
+msgstr "清除多邊形"
+
+msgid "Rotate Polygons Right"
+msgstr "往右旋轉多邊形"
+
+msgid "Rotate Polygons Left"
+msgstr "往左旋轉多邊形"
+
+msgid "Flip Polygons Horizontally"
+msgstr "水平翻轉多邊形"
+
+msgid "Flip Polygons Vertically"
+msgstr "垂直翻轉多邊形"
+
+msgid "Edit Polygons"
+msgstr "編輯多邊形"
+
+msgid "Expand editor"
+msgstr "展開編輯器"
+
+msgid "Add polygon tool"
+msgstr "新增多邊形工具"
+
+msgid "Edit points tool"
+msgstr "編輯點工具"
+
+msgid "Delete points tool"
+msgstr "刪除點工具"
+
+msgid "Reset to default tile shape"
+msgstr "重設為預設圖塊形狀"
+
+msgid "Rotate Right"
+msgstr "向右旋轉"
+
+msgid "Rotate Left"
+msgstr "向左旋轉"
+
+msgid "Flip Horizontally"
+msgstr "水平翻轉"
+
+msgid "Flip Vertically"
+msgstr "垂直翻轉"
+
+msgid "Disable Snap"
+msgstr "停用貼齊"
+
+msgid "Half-Pixel Snap"
+msgstr "半畫素貼齊"
+
+msgid "Subdivision"
+msgstr "細分"
+
+msgid "Painting Tiles Property"
+msgstr "繪製圖塊屬性"
+
+msgid "Painting:"
+msgstr "繪製："
+
+msgid "Polygon %d"
+msgstr "多邊形 %d"
+
+msgid "One Way"
+msgstr "單向"
+
+msgid "One Way Margin"
+msgstr "單向邊距"
+
+msgid "Linear Velocity"
+msgstr "線性速度"
+
+msgid "Angular Velocity"
+msgstr "角速度"
+
+msgid "No terrains"
+msgstr "沒有地形"
+
+msgid "No terrain"
+msgstr "沒地形"
+
+msgid "Painting Terrain Set"
+msgstr "繪製地形集"
+
+msgid "Painting Terrain"
+msgstr "繪製地形"
+
+msgid "Drawing Rect:"
+msgstr "繪製矩形："
+
+msgid "Can't rotate patterns when using non-square tile grid."
+msgstr "使用非正方形圖塊格線時無法旋轉圖案。"
+
+msgid "Shift: Draw line."
+msgstr "Shift：繪製線條。"
+
+msgid "%s+Shift: Draw rectangle."
+msgstr "%s+Shift：繪製矩形。"
+
+msgid "No Texture Atlas Source (ID: %d)"
+msgstr "無材質圖集來源（ID：%d）"
+
+msgid "Scene Collection Source (ID: %d)"
+msgstr "場景集合來源（ID：%d）"
+
+msgid "Empty Scene Collection Source (ID: %d)"
+msgstr "空場景集合來源（ID：%d）"
+
+msgid "Unknown Type Source (ID: %d)"
+msgstr "未知的來源型別 (ID: %d)"
+
+msgid "Add TileSet pattern"
+msgstr "新增圖案至 TileSet"
+
+msgid "Remove TileSet patterns"
+msgstr "移除 TileSet 圖案"
+
+msgid "Index: %d"
+msgstr "索引：%d"
+
+msgid "Tile with Invalid Scene"
+msgstr "含有無效場景的圖塊"
+
+msgid ""
+"The selected scene collection source has no scenes. Add scenes in the TileSet "
+"bottom tab."
+msgstr "所選場景集合來源沒有場景。請在 TileSet 底部分頁新增場景。"
+
+msgid "Delete tiles"
+msgstr "刪除圖塊"
+
+msgid "Change selection"
+msgstr "變更選取"
+
+msgid "Move tiles"
+msgstr "移動圖塊"
+
+msgid "Paint tiles"
+msgstr "繪製圖塊"
+
+msgid "Paste tiles"
+msgstr "貼上圖塊"
+
+msgid "Selection Tool"
+msgstr "選取工具"
+
+msgid "Paint Tool"
+msgstr "筆刷工具"
+
+msgid "Line Tool"
+msgstr "線條工具"
+
+msgid "Rect Tool"
+msgstr "矩形工具"
+
+msgid "Bucket Tool"
+msgstr "油漆桶工具"
+
+msgid "Alternatively hold %s with other tools to pick tile."
+msgstr "或是與其他工具同時按住 %s 以選取圖塊。"
+
+msgid "Alternatively use RMB to erase tiles."
+msgstr "或是使用滑鼠右鍵刪除圖塊。"
+
+msgid "Rotate Tile Left"
+msgstr "向左旋轉圖塊"
+
+msgid "Rotate Tile Right"
+msgstr "向右旋轉圖塊"
+
+msgid "Flip Tile Horizontally"
+msgstr "水平翻轉圖塊"
+
+msgid "Flip Tile Vertically"
+msgstr "垂直翻轉圖塊"
+
+msgid "Contiguous"
+msgstr "連續"
+
+msgid "Place Random Tile"
+msgstr "放置隨機圖塊"
+
+msgid ""
+"Modifies the chance of painting nothing instead of a randomly selected tile."
+msgstr "調整以不繪製內容取代隨機圖塊的機率。"
+
+msgid "Scattering:"
+msgstr "散佈："
+
+msgid "Tiles"
+msgstr "圖塊"
+
+msgid ""
+"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
+"bottom panel to add one."
+msgstr "此 TileMap 的 TileSet 未設定圖塊來源。請至 TileSet 底部面板新增。"
+
+msgid "Sort sources"
+msgstr "排序來源"
+
+msgid "Sort by ID (Ascending)"
+msgstr "按 ID 升冪排序"
+
+msgid "Sort by ID (Descending)"
+msgstr "按 ID 降冪排序"
+
+msgid "Invalid source selected."
+msgstr "所選來源無效。"
+
+msgid "Patterns"
+msgstr "圖案"
+
+msgid "Drag and drop or paste a TileMap selection here to store a pattern."
+msgstr "將 TileMap 選取拖放或貼到此處以儲存為圖案。"
+
+msgid "Paint terrain"
+msgstr "繪製地形"
+
+msgid "Matches Corners and Sides"
+msgstr "符合角落與邊緣"
+
+msgid "Matches Corners Only"
+msgstr "僅符合角落"
+
+msgid "Matches Sides Only"
+msgstr "僅符合邊緣"
+
+msgid "Terrain Set %d (%s)"
+msgstr "地形集 %d (%s)"
+
+msgid ""
+"Connect mode: paints a terrain, then connects it with the surrounding tiles "
+"with the same terrain."
+msgstr "連結模式：繪製地形後，將其與周圍相同地形的圖塊連結。"
+
+msgid ""
+"Path mode: paints a terrain, then connects it to the previous tile painted "
+"within the same stroke."
+msgstr "路徑模式：繪製地形後，將其連結至同一次筆劃中的上一個圖塊。"
+
+msgid "Terrains"
+msgstr "地形"
+
+msgid "No Layers"
+msgstr "沒有圖層"
+
+msgid "Replace Tiles with Proxies"
+msgstr "以代理取代圖塊"
+
+msgid "Extract TileMap layers as individual TileMapLayer nodes"
+msgstr "將 TileMap 圖層提取為獨立的 TileMapLayer 節點"
+
+msgid "Can't edit multiple layers at once."
+msgstr "無法一次編輯多個圖層。"
+
+msgid "The selected TileMap has no layer to edit."
+msgstr "所選 TileMap 沒有可編輯的圖層。"
+
+msgid "The edited layer is disabled or invisible"
+msgstr "編輯中的圖層已停用或隱藏"
+
+msgid ""
+"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
+"Create or load a TileSet resource in the Tile Set property in the inspector."
+msgstr ""
+"正在編輯的 TileMap 或 TileMapLayer 節點沒有 TileSet 資源。\n"
+"請在屬性檢視器的 TileSet 屬性中建立或載入 TileSet 資源。"
+
+msgid "TileMap"
+msgstr "TileMap"
+
+msgid "Open TileMap Dock"
+msgstr "開啟 TileMap 面板"
+
+msgid "Select Next Tile Map Layer"
+msgstr "選擇下一個圖塊地圖層"
+
+msgid "Select Previous Tile Map Layer"
+msgstr "選擇上一個圖塊地圖層"
+
+msgid "TileMap Layers"
+msgstr "TileMap 圖層"
+
+msgid "Select previous layer"
+msgstr "選擇上一個圖塊地圖層"
+
+msgid "Select next layer"
+msgstr "選擇下一個圖塊地圖層"
+
+msgid "Select all TileMapLayers in scene"
+msgstr "選取場景中的所有 TileMapLayer"
+
+msgid "Highlight Selected TileMap Layer"
+msgstr "突顯所選 TileMap 圖層"
+
+msgid "Toggle grid visibility."
+msgstr "切換格線可見度。"
+
+msgid "Advanced settings."
+msgstr "進階設定。"
+
+msgid "Automatically Replace Tiles with Proxies"
+msgstr "自動以代理取代圖塊"
+
+msgid "Remove Tile Proxies"
+msgstr "移除圖塊代理"
+
+msgid "Create Alternative-level Tile Proxy"
+msgstr "建立替代層級圖塊代理"
+
+msgid "Create Coords-level Tile Proxy"
+msgstr "建立座標層級圖塊代理"
+
+msgid "Create source-level Tile Proxy"
+msgstr "建立來源層級圖塊代理"
+
+msgid "Delete All Invalid Tile Proxies"
+msgstr "刪除所有無效的圖塊代理"
+
+msgid "Delete All Tile Proxies"
+msgstr "刪除所有圖塊代理"
+
+msgid "Tile Proxies Management"
+msgstr "圖塊代理管理"
+
+msgid "Source-level proxies"
+msgstr "來源層級代理"
+
+msgid "Coords-level proxies"
+msgstr "座標層級代理"
+
+msgid "Alternative-level proxies"
+msgstr "替代層級代理"
+
+msgid "Add a new tile proxy:"
+msgstr "新增圖塊代理："
+
+msgid "From Source"
+msgstr "從來源"
+
+msgid "From Coords"
+msgstr "從座標"
+
+msgid "From Alternative"
+msgstr "從替代"
+
+msgid "To Source"
+msgstr "至來源"
+
+msgid "To Coords"
+msgstr "至座標"
+
+msgid "To Alternative"
+msgstr "至替代"
+
+msgid "Global actions:"
+msgstr "全域動作："
+
+msgid "Clear Invalid"
+msgstr "清除無效"
+
+msgid "Atlas"
+msgstr "圖集"
+
+msgid "Base Tile"
+msgstr "基礎圖塊"
+
+msgid "Alternative Tile"
+msgstr "替代圖塊"
+
+msgid ""
+"Selected tile:\n"
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"選取圖塊：\n"
+"來源：%d\n"
+"圖集座標：%s\n"
+"替代：%d"
+
+msgid "Rendering"
+msgstr "渲染"
+
+msgid "Occlusion Layer %d"
+msgstr "遮擋圖層 %d"
+
+msgid "Physics"
+msgstr "物理"
+
+msgid "Physics Layer %d"
+msgstr "物理層 %d"
+
+msgid "No physics layers"
+msgstr "無物理層"
+
+msgid ""
+"Create and customize physics layers in the inspector of the TileSet resource."
+msgstr "在 TileSet 資源的屬性檢視器中建立並自訂物理圖層。"
+
+msgid "Navigation"
+msgstr "導航"
+
+msgid "Navigation Layer %d"
+msgstr "導航層 %d"
+
+msgid "No navigation layers"
+msgstr "無導航層"
+
+msgid ""
+"Create and customize navigation layers in the inspector of the TileSet "
+"resource."
+msgstr "在 TileSet 資源的屬性檢視器中建立並自訂導航圖層。"
+
+msgid "Custom Data"
+msgstr "自訂資料"
+
+msgid "Custom Data %d"
+msgstr "自訂資料 %d"
+
+msgid "No custom data layers"
+msgstr "無自訂資料層"
+
+msgid ""
+"Create and customize custom data layers in the inspector of the TileSet "
+"resource."
+msgstr "在 TileSet 資源的屬性檢視器中建立並自訂自訂資料圖層。"
+
+msgid "Select a property editor"
+msgstr "選取屬性編輯器"
+
+msgid "Hold %s to create multiple tiles."
+msgstr "按住 %s 可建立多個圖塊。"
+
+msgid "Hold %s to create big tiles."
+msgstr "按住 %s 可建立大型圖塊。"
+
+msgid "Hold %s to select multiple regions."
+msgstr "按住 %s 可選取多個區域。"
+
+msgid ""
+"TileSet is in read-only mode. Make the resource unique to edit TileSet "
+"properties."
+msgstr "TileSet 目前為唯讀模式。請將資源設為獨立以編輯 TileSet 屬性。"
+
+msgid "Paint properties."
+msgstr "繪製屬性。"
+
+msgid "Create tiles"
+msgstr "建立圖塊"
+
+msgid "Create a tile"
+msgstr "建立圖塊"
+
+msgid "Remove tiles"
+msgstr "移除圖塊"
+
+msgid "Move a tile"
+msgstr "移動圖塊"
+
+msgid "Resize a tile"
+msgstr "調整圖塊大小"
+
+msgid "Remove tile"
+msgstr "移除圖塊"
+
+msgid "Create tile alternatives"
+msgstr "建立替代圖塊"
+
+msgid "Remove Tiles Outside the Texture"
+msgstr "移除紋理外的圖塊"
+
+msgid "Create tiles in non-transparent texture regions"
+msgstr "在不透明紋理區域中建立圖塊"
+
+msgid "Remove tiles in fully transparent texture regions"
+msgstr "從全透明紋理區域中移除圖塊"
+
+msgid ""
+"The tile's unique identifier within this TileSet. Each tile stores its source "
+"ID, so changing one may make tiles invalid."
+msgstr ""
+"此 TileSet 中的圖塊唯一識別碼。每個圖塊都會儲存其來源 ID，因此變更其中一個可能"
+"會使圖塊失效。"
+
+msgid ""
+"The human-readable name for the atlas. Use a descriptive name here for "
+"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
+msgstr ""
+"圖集的可讀名稱。請在此輸入描述性名稱以便整理（例如「地形」、「裝飾」等）。"
+
+msgid "The image from which the tiles will be created."
+msgstr "用以建立圖塊的影像。"
+
+msgid ""
+"The margins on the image's edges that should not be selectable as tiles (in "
+"pixels). Increasing this can be useful if you download a tilesheet image that "
+"has margins on the edges (e.g. for attribution)."
+msgstr ""
+"影像邊緣不應選作圖塊的邊距（像素）。若下載的圖塊影像邊緣帶有邊距（例如署名），"
+"可適度增加本值。"
+
+msgid ""
+"The separation between each tile on the atlas in pixels. Increasing this can "
+"be useful if the tilesheet image you're using contains guides (such as "
+"outlines between every tile)."
+msgstr ""
+"圖集中各圖塊間隔（像素）。若所用圖塊影像含有導線（如各圖塊外框），可增加本值。"
+
+msgid ""
+"The size of each tile on the atlas in pixels. In most cases, this should "
+"match the tile size defined in the TileMap property (although this is not "
+"strictly necessary)."
+msgstr ""
+"圖集中每個圖塊的大小（像素）。大多數情況下應與 TileMap 屬性中定義的圖塊大小一"
+"致（非絕對必要）。"
+
+msgid ""
+"If checked, adds a 1-pixel transparent edge around each tile to prevent "
+"texture bleeding when filtering is enabled. It's recommended to leave this "
+"enabled unless you're running into rendering issues due to texture padding."
+msgstr ""
+"若勾選，將在每個圖塊周圍加入 1 像素透明邊，以避免啟用過濾時產生紋理滲色。除非"
+"因填補量導致渲染問題，建議保持啟用。"
+
+msgid ""
+"The position of the tile's top-left corner in the atlas. The position and "
+"size must be within the atlas and can't overlap another tile.\n"
+"Each painted tile has associated atlas coords, so changing this property may "
+"cause your TileMaps to not display properly."
+msgstr ""
+"圖塊在圖集中的左上角位置。位置與大小必須位於圖集範圍內，且不得與其他圖塊重"
+"疊。\n"
+"每個已繪製圖塊皆關聯對應的圖集座標，變更此屬性可能導致 TileMap 顯示異常。"
+
+msgid "The unit size of the tile."
+msgstr "圖塊的單位尺寸。"
+
+msgid ""
+"Number of columns for the animation grid. If number of columns is lower than "
+"number of frames, the animation will automatically adjust row count."
+msgstr "動畫網格的列數。若列數少於影格數，動畫將自動調整行數。"
+
+msgid "The space (in tiles) between each frame of the animation."
+msgstr "動畫各影格之間的間距（圖塊數）。"
+
+msgid "Animation speed in frames per second."
+msgstr "動畫速度（影格/秒）。"
+
+msgid ""
+"Determines how animation will start. In \"Default\" mode all tiles start "
+"animating at the same frame. In \"Random Start Times\" mode, each tile starts "
+"animation with a random offset."
+msgstr ""
+"決定動畫啟動方式。「預設」模式：所有圖塊從同一影格開始；「隨機起始時間」模式："
+"各圖塊以隨機偏移開始。"
+
+msgid "If [code]true[/code], the tile is horizontally flipped."
+msgstr "若為 [code]true[/code]，圖塊將水平翻轉。"
+
+msgid "If [code]true[/code], the tile is vertically flipped."
+msgstr "若為 [code]true[/code]，圖塊將垂直翻轉。"
+
+msgid ""
+"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
+"and then flipped vertically. In practice, this means that to rotate a tile by "
+"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
+"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
+"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
+"[b]Flip V[/b] and [b]Transpose[/b]."
+msgstr ""
+"若為 [code]true[/code]，圖塊將先以 90° [i]逆時針[/i] 旋轉，再垂直翻轉。實務"
+"上，若要順時針旋轉 90° 而不翻轉，請同時啟用 [b]水平翻轉[/b] 與 [b]轉置[/b]；順"
+"時針 180°：啟用 [b]水平翻轉[/b] 與 [b]垂直翻轉[/b]；順時針 270°：啟用 [b]垂直"
+"翻轉[/b] 與 [b]轉置[/b]。"
+
+msgid ""
+"The origin to use for drawing the tile. This can be used to visually offset "
+"the tile compared to the base tile."
+msgstr "繪製圖塊時採用的原點，可用於相對基礎圖塊的視覺位移。"
+
+msgid "The color multiplier to use when rendering the tile."
+msgstr "渲染圖塊時使用的顏色乘數。"
+
+msgid ""
+"The material to use for this tile. This can be used to apply a different "
+"blend mode or custom shaders to a single tile."
+msgstr "此圖塊使用的材質，可為單一圖塊套用不同混合模式或自訂著色器。"
+
+msgid ""
+"The sorting order for this tile. Higher values will make the tile render in "
+"front of others on the same layer. The index is relative to the TileMap's own "
+"Z index."
+msgstr ""
+"此圖塊的排序順序。數值越高，會在同層其他圖塊之前渲染；該索引相對於 TileMap 自"
+"身的 Z 索引。"
+
+msgid ""
+"The vertical offset to use for tile sorting based on its Y coordinate (in "
+"pixels). This allows using layers as if they were on different height for top-"
+"down games. Adjusting this can help alleviate issues with sorting certain "
+"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
+"is placed on."
+msgstr ""
+"依據圖塊 Y 座標進行排序所使用的垂直偏移量（像素）。可在俯視遊戲中模擬不同高度"
+"圖層。調整本值可改善部分圖塊排序問題；僅於放置圖塊的 TileMap 層啟用「Y 排序」"
+"時生效。"
+
+msgid ""
+"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
+"will not be used in terrains."
+msgstr "圖塊所屬地形集索引。[code]-1[/code] 代表此圖塊不參與地形。"
+
+msgid ""
+"The index of the terrain inside the terrain set this tile belongs to. "
+"[code]-1[/code] means it will not be used in terrains."
+msgstr "圖塊於地形集內的地形索引。[code]-1[/code] 代表此圖塊不參與地形。"
+
+msgid ""
+"The relative probability of this tile appearing when painting with \"Place "
+"Random Tile\" enabled."
+msgstr "啟用「隨機放置圖塊」時，此圖塊出現的相對機率。"
+
+msgid ""
+"The current atlas source has tiles outside the texture.\n"
+"You can clear it using \"%s\" option in the 3 dots menu."
+msgstr ""
+"目前圖集來源含有超出紋理範圍的圖塊。\n"
+"可透過三點功能表中的「%s」選項清除。"
+
+msgid "Setup"
+msgstr "設定"
+
+msgid ""
+"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
+"control for rectangle editing)."
+msgstr "圖集設定。新增/移除圖塊工具（Shift 建立大型圖塊，Ctrl 進行矩形編輯）。"
+
+msgid "Select tiles."
+msgstr "選取圖塊。"
+
+msgid ""
+"No tiles selected.\n"
+"Select one or more tiles from the palette to edit its properties."
+msgstr ""
+"尚未選取圖塊。\n"
+"請從面板選取一個或多個圖塊以編輯其屬性。"
+
+msgid "Paint Properties:"
+msgstr "繪製屬性："
+
+msgid "Create Tiles in Non-Transparent Texture Regions"
+msgstr "在不透明紋理區域建立圖塊"
+
+msgid "Remove Tiles in Fully Transparent Texture Regions"
+msgstr "在全透明紋理區域移除圖塊"
+
+msgid "Create an Alternative Tile"
+msgstr "建立替代圖塊"
+
+msgid "Create a Tile"
+msgstr "建立圖塊"
+
+msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
+msgstr "要自動在不透明紋理區域建立圖塊嗎？"
+
+msgid ""
+"The atlas's texture was modified.\n"
+"Would you like to automatically create tiles in the atlas?"
+msgstr ""
+"該圖集的紋理已變更。\n"
+"是否自動在圖集中建立圖塊？"
+
+msgid "Invalid texture selected."
+msgstr "所選紋理無效。"
+
+msgid "Add a new atlas source"
+msgstr "新增圖集來源"
+
+msgid "Remove source"
+msgstr "移除來源"
+
+msgid "Add atlas source"
+msgstr "新增圖集來源"
+
+msgid "TileSet"
+msgstr "TileSet"
+
+msgid "Open TileSet Dock"
+msgstr "開啟 TileSet 面板"
+
+msgid "Tile Sources"
+msgstr "圖塊來源"
+
+msgid "Sort Sources"
+msgstr "來源排序"
+
+msgid "A palette of tiles made from a texture."
+msgstr "由紋理建立的圖塊面板。"
+
+msgid "Scenes Collection"
+msgstr "場景集合"
+
+msgid "A collection of scenes that can be instantiated and placed as tiles."
+msgstr "可實體化並作為圖塊放置的場景集合。"
+
+msgid "Open Atlas Merging Tool"
+msgstr "開啟圖集合併工具"
+
+msgid "Manage Tile Proxies"
+msgstr "管理圖塊代理"
+
+msgid ""
+"No TileSet source selected. Select or create a TileSet source.\n"
+"You can create a new source by using the Add button on the left or by "
+"dropping a tileset texture onto the source list."
+msgstr ""
+"尚未選取 TileSet 來源。請選取或建立 TileSet 來源。\n"
+"可使用左側「新增」按鈕，或將圖塊集紋理拖放到來源清單來建立新來源。"
+
+msgid "Add new patterns in the TileMap editing mode."
+msgstr "請在 TileMap 編輯模式中新增圖案。"
+
+msgid ""
+"Warning: Modifying a source ID will result in all TileMaps using that source "
+"to reference an invalid source instead. This may result in unexpected data "
+"loss. Change this ID carefully."
+msgstr ""
+"警告：修改來源 ID 會使所有使用該來源的 TileMap 轉而引用無效來源，可能造成資料"
+"遺失。請謹慎修改。"
+
+msgid "Add a Scene Tile"
+msgstr "新增場景圖塊"
+
+msgid "Remove a Scene Tile"
+msgstr "移除場景圖塊"
+
+msgid "Drag and drop scenes here or use the Add button."
+msgstr "將場景拖放到此處或使用「新增」按鈕。"
+
+msgid ""
+"The human-readable name for the scene collection. Use a descriptive name here "
+"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
+msgstr ""
+"場景集合的可讀名稱。請在此使用描述性名稱以利管理（例如「障礙物」、「裝飾」"
+"等）。"
+
+msgid ""
+"ID of the scene tile in the collection. Each painted tile has associated ID, "
+"so changing this property may cause your TileMaps to not display properly."
+msgstr ""
+"集合中場景圖塊的 ID。每個已繪製圖塊皆關聯此 ID，變更後可能導致 TileMap 顯示異"
+"常。"
+
+msgid "Absolute path to the scene associated with this tile."
+msgstr "此圖塊所對應場景的絕對路徑。"
+
+msgid ""
+"If [code]true[/code], a placeholder marker will be displayed on top of the "
+"scene's preview. The marker is displayed anyway if the scene has no valid "
+"preview."
+msgstr ""
+"若為 [code]true[/code]，將在場景預覽頂端顯示佔位標記；如場景無有效預覽亦會顯示"
+"標記。"
+
+msgid "Scenes collection properties:"
+msgstr "場景集合屬性："
+
+msgid "Tile properties:"
+msgstr "圖塊屬性："
+
+msgid "Eraser Tool"
+msgstr "橡皮擦工具"
+
+msgid "Picker Tool"
+msgstr "選取工具"
+
+msgid ""
+"Source ID: %d\n"
+"Texture path: %s"
+msgstr ""
+"來源 ID：%d\n"
+"紋理路徑：%s"
+
+msgid "Source ID: %d"
+msgstr "來源 ID：%d"
+
+msgid ""
+"The TileMap node is deprecated as it is superseded by the use of multiple "
+"TileMapLayer nodes.\n"
+"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
+"panel with this node selected, click the toolbox icon in the top-right corner "
+"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
+msgstr ""
+"TileMap（圖塊地圖）節點已被淘汰，功能由多個 TileMapLayer（圖塊地圖層）節點取"
+"代。\n"
+"若要將 TileMap 轉換為一組 TileMapLayer 節點：選取該節點後，開啟下方的 TileMap "
+"面板，點擊右上角的工具箱圖示，並選擇「將 TileMap 圖層擷取為獨立的 "
+"TileMapLayer 節點」。"
+
+msgid ""
+"A Y-sorted layer has the same Z-index value as a not Y-sorted layer.\n"
+"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
+"Y-sorted as a whole with tiles from Y-sorted layers."
+msgstr ""
+"Y 排序圖層與未進行 Y 排序的圖層具有相同的 Z 索引值。\n"
+"這可能導致非預期行為，因為未啟用 Y 排序的圖層會與 Y 排序圖層的圖塊一起整體做 "
+"Y 排序。"
+
+msgid ""
+"A TileMap layer is set as Y-sorted, but Y-sort is not enabled on the TileMap "
+"node itself."
+msgstr "某一 TileMap 圖層已設為 Y 排序，但 TileMap 節點本身未啟用 Y 排序。"
+
+msgid ""
+"The TileMap node is set as Y-sorted, but Y-sort is not enabled on any of the "
+"TileMap's layers.\n"
+"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
+"Y-sorted as a whole."
+msgstr ""
+"TileMap 節點已啟用 Y 排序，但其任何圖層皆未啟用 Y 排序。\n"
+"這可能導致非預期行為，因未排序的圖層將被當作整體進行 Y 排序。"
+
+msgid ""
+"Isometric TileSet will likely not look as intended without Y-sort enabled for "
+"the TileMap and all of its layers."
+msgstr "若未對 TileMap 及其所有圖層啟用 Y 排序，等軸 TileSet 可能無法正確顯示。"
+
 msgid "E constant (2.718282). Represents the base of the natural logarithm."
 msgstr "E 常數 (2.718282)，自然對數的底。"
 
@@ -18122,14 +18557,35 @@ msgstr "τ 常數 (6.283185)，即 360 度。"
 msgid "Sqrt2 constant (1.414214). Square root of 2."
 msgstr "Sqrt2 常數 (1.414214)，2 的平方根。"
 
-msgid "Drag and drop nodes here to attach them."
-msgstr "將節點拖放到此處以附加。"
+msgid "Add Group Port"
+msgstr "新增群組埠"
 
-msgid "Add Input"
-msgstr "新增輸入"
+msgid "Remove Group Port"
+msgstr "移除群組埠"
 
-msgid "Add Output"
-msgstr "新增輸出"
+msgid "Move Group Port"
+msgstr "移動群組埠"
+
+msgid "Change Group Port Name"
+msgstr "變更群組埠名稱"
+
+msgid "Change Group Port Type"
+msgstr "變更群組埠型別"
+
+msgid "Edit Group Ports"
+msgstr "編輯群組埠"
+
+msgid "Add Port"
+msgstr "新增埠"
+
+msgid "Remove Port"
+msgstr "移除埠"
+
+msgid "Move Port Up"
+msgstr "將埠上移"
+
+msgid "Move Port Down"
+msgstr "將埠下移"
 
 msgid "Int"
 msgstr "整數"
@@ -18146,6 +18602,15 @@ msgstr "Vector4"
 msgid "Sampler"
 msgstr "取樣器"
 
+msgid "Drag and drop nodes here to attach them."
+msgstr "將節點拖放到此處以附加。"
+
+msgid "Add Input"
+msgstr "新增輸入"
+
+msgid "Add Output"
+msgstr "新增輸出"
+
 msgid "[default]"
 msgstr "[預設]"
 
@@ -18159,6 +18624,9 @@ msgid ""
 "The 2D preview cannot correctly show the result retrieved from instance "
 "parameter."
 msgstr "2D 預覽無法正確顯示從實例參數取得的結果。"
+
+msgid "Edit Ports"
+msgstr "編輯埠"
 
 msgid "Copy Preview Shader Parameters From Material"
 msgstr "自材質複製預覽著色器參數"
@@ -18292,6 +18760,15 @@ msgstr "複製 Visual Shader 節點"
 msgid "Paste VisualShader Node(s)"
 msgstr "貼上 Visual Shader 節點"
 
+msgid "Cannot create a node group: %s can't be used inside a node group."
+msgstr "無法建立節點群組：%s 不能在節點群組內使用。"
+
+msgid "Cannot create a node group: grouping these nodes would create a cycle."
+msgstr "無法建立節點群組：將這些節點設為群組會導致循環。"
+
+msgid "Make Group"
+msgstr "轉為群組"
+
 msgid "Cut VisualShader Node(s)"
 msgstr "剪下 Visual Shader 節點"
 
@@ -18360,6 +18837,9 @@ msgstr "顯示產生的著色器程式碼。"
 
 msgid "Toggle shader preview."
 msgstr "切換著色器預覽。"
+
+msgid "Exit the currently edited group."
+msgstr "退出目前在編輯的群組。"
 
 msgid "Generated Shader Code"
 msgstr "產生的著色器程式碼"
@@ -18592,18 +19072,6 @@ msgstr "光照著色器模式的「%s」輸入參數。"
 
 msgid "'%s' input parameter for vertex shader mode."
 msgstr "頂點著色器模式的「%s」輸入參數。"
-
-msgid "'%s' input parameter for start shader mode."
-msgstr "啟動著色器模式的「%s」輸入參數。"
-
-msgid "'%s' input parameter for process shader mode."
-msgstr "處理著色器模式的「%s」輸入參數。"
-
-msgid "'%s' input parameter for start and process shader modes."
-msgstr "啟動與處理著色器模式的「%s」輸入參數。"
-
-msgid "'%s' input parameter for process and collide shader modes."
-msgstr "處理與碰撞著色器模式的「%s」輸入參數。"
 
 msgid ""
 "A node for help to multiply a position input vector by rotation using "
@@ -18940,8 +19408,8 @@ msgstr "回傳線上性空間中從深度預通道取得的深度值。"
 msgid "Reconstructs the World Position of the Node from the depth texture."
 msgstr "從深度紋理重建節點的世界位置。"
 
-msgid "Unpacks the Screen Normal Texture in World Space"
-msgstr "在世界空間中解包螢幕法線紋理"
+msgid "Unpacks the Screen Normal Texture in World Space."
+msgstr "在世界空間中解包螢幕法線紋理。"
 
 msgid "Perform the 2D texture lookup."
 msgstr "執行 2D 紋理查找。"
@@ -19052,8 +19520,8 @@ msgid "Returns a random value between the minimum and maximum input values."
 msgstr "傳回介於最小與最大輸入值之間的隨機值。"
 
 msgid ""
-"Builds a rotation matrix from the given axis and angle, multiply the input "
-"vector by it and returns both this vector and a matrix."
+"Builds a rotation matrix from the given axis and angle, multiplies the input "
+"vector by it, and returns both this vector and a matrix."
 msgstr ""
 "根據指定的軸與角度建立旋轉矩陣，將輸入向量與其相乘，並傳回該向量及矩陣。"
 
@@ -19288,6 +19756,10 @@ msgstr ""
 "插入頂點／片段／光照函式內，請勿在其中撰寫函式宣告。"
 
 msgid ""
+"A node group/subgraph. Analogous to a function in textual shader languages."
+msgstr "節點群組/子圖。相當於文字型著色器的函式。"
+
+msgid ""
 "Custom Godot Shader Language expression, which is placed on top of the "
 "resulted shader. You can place various function definitions inside and call "
 "it later in the Expressions. You can also declare varyings, parameters and "
@@ -19295,6 +19767,12 @@ msgid ""
 msgstr ""
 "自訂 Godot 著色器語言表示式，會被放置於最終著色器開頭。可在其中撰寫多個函式定"
 "義，並於其他表示式中呼叫，也能宣告 varying、參數與常數。"
+
+msgid "Input node for the group. Represents the input ports of the group."
+msgstr "此群組的輸入節點。代表此群組的所有輸入埠。"
+
+msgid "Output node for the group. Represents the output ports of the group."
+msgstr "此群組的輸出節點。代表此群組的所有輸出埠。"
 
 msgid "A reference to an existing parameter."
 msgstr "現有參數的參照。"
@@ -19357,6 +19835,26 @@ msgstr ""
 "全域參數「%s」的型別與此類節點不相容。\n"
 "請於專案設定中調整。"
 
+msgid "No group resource assigned."
+msgstr "未指定群組資源。"
+
+msgid "Group is missing an output node."
+msgstr "群組缺少輸出節點。"
+
+msgid "Group has multiple output nodes. Only one is allowed."
+msgstr "群組有多個輸出節點，但是只能有一個。"
+
+msgid "Parameters are not supported inside groups."
+msgstr "群組內部不支援參數。"
+
+msgid "Varyings are not supported inside groups."
+msgstr "在群組內部不支援 varying 。"
+
+msgid ""
+"Group contains nodes incompatible with the current shader. Outputs will use "
+"default values."
+msgstr "群組有和目前著色器不相容的節點。輸出將使用預設值。"
+
 msgid ""
 "The sampler port is connected but not used. Consider changing the source to "
 "'SamplerPort'."
@@ -19405,6 +19903,9 @@ msgstr "表面索引"
 msgid "Building Android Project (gradle)"
 msgstr "建置 Android 專案（Gradle）"
 
+msgid "Copy Output"
+msgstr "複製輸出"
+
 msgid "> Connecting to Gradle Build Environment..."
 msgstr "> 正在連接到 Gradle 建置環境……"
 
@@ -19438,9 +19939,6 @@ msgstr "字元「%s」不能是套件名稱區段的第一個字元。"
 msgid "The package must have at least one '.' separator."
 msgstr "套件名稱至少需要一個 '.' 分隔符號。"
 
-msgid "Error creating keystores directory:"
-msgstr "建立金鑰庫目錄時發生錯誤："
-
 msgid "Invalid package name:"
 msgstr "無效的套件名稱："
 
@@ -19455,7 +19953,13 @@ msgid ""
 "enabled."
 msgstr "只有啟用「使用 Gradle 建置」時，才能使用「壓縮原生函式庫」。"
 
+msgid "\"Minification\" is only valid when \"Use Gradle Build\" is enabled."
+msgstr "\"最小化\"僅在啟用\"使用Gradle建置\"時有效。"
+
 msgid "\"Export AAB\" is only valid when \"Use Gradle Build\" is enabled."
+msgstr "只有在啟用「使用 Gradle 建置」時，「匯出 AAB」才有效。"
+
+msgid "\"Export AAR\" is only valid when \"Use Gradle Build\" is enabled."
 msgstr "只有在啟用「使用 Gradle 建置」時，「匯出 AAB」才有效。"
 
 msgid "\"Min SDK\" can only be overridden when \"Use Gradle Build\" is enabled."
@@ -19545,13 +20049,16 @@ msgstr "C# 專案目標為「%s」，但匯出範本僅支援「%s」。建議�
 msgid "Exporting to Android when using C#/.NET is experimental."
 msgstr "使用 C#/.NET 時匯出到 Android 為實驗性功能。"
 
+msgid ""
+"Invalid build directory. Manually delete \"%s\" or enable automatic deletion "
+"in the Editor Settings (Export > Android > Build > Automatically Delete Build "
+"Directory)."
+msgstr ""
+"無效的建置目錄。請手動刪除「%s」或在編輯器設定中啟動自動刪除（匯出 > Andriod "
+"> 建置 > 自動刪除建置目錄）。"
+
 msgid "Custom Android source template not found."
 msgstr "找不到自訂 Android 來源範本。"
-
-msgid ""
-"Android build template not installed in the project. Install it from the "
-"Project menu."
-msgstr "尚未在專案中安裝 Android 建置樣板。請於「專案」選單中安裝。"
 
 msgid ""
 "Either Debug Keystore, Debug User AND Debug Password settings must be "
@@ -19560,6 +20067,9 @@ msgstr "必須同時設定或完全不設定 Debug Keystore、Debug User 與 Deb
 
 msgid "Debug keystore not configured in the Editor Settings nor in the preset."
 msgstr "尚未於編輯器設定或匯出預設中設定除錯 keystore。"
+
+msgid "Debug keystore incorrectly configured in the export preset."
+msgstr "匯出預設中的除錯 keystore 設定不正確。"
 
 msgid ""
 "Either Release Keystore, Release User AND Release Password settings must be "
@@ -19570,51 +20080,20 @@ msgstr ""
 msgid "Release keystore incorrectly configured in the export preset."
 msgstr "匯出預設中的發行 keystore 設定不正確。"
 
-msgid "A valid Java SDK path is required in Editor Settings."
-msgstr "需要在編輯器設定中提供有效的 Java SDK 路徑。"
-
-msgid "Invalid Java SDK path in Editor Settings."
-msgstr "編輯器設定中的 Java SDK 路徑無效。"
-
-msgid "Missing 'bin' directory!"
-msgstr "找不到「bin」目錄！"
-
-msgid "Unable to find 'java' command using the Java SDK path."
-msgstr "無法在提供的 Java SDK 路徑中找到「java」指令。"
-
-msgid "Please check the Java SDK directory specified in Editor Settings."
-msgstr "請檢查編輯器設定中指定的 Java SDK 目錄。"
-
-msgid "A valid Android SDK path is required in Editor Settings."
-msgstr "必須在編輯器設定中提供有效的 Android SDK 路徑。"
-
-msgid "Invalid Android SDK path in Editor Settings."
-msgstr "編輯器設定中指定的 Android SDK 路徑無效。"
-
-msgid "Missing 'platform-tools' directory!"
-msgstr "缺少「platform-tools」資料夾！"
-
-msgid "Unable to find Android SDK platform-tools' adb command."
-msgstr "找不到 Android SDK platform-tools 的 adb 指令。"
+msgid "Unable to find Android SDK build-tools' apksigner command."
+msgstr "找不到 Android SDK build-tools 的 apksigner 指令。"
 
 msgid "Please check in the Android SDK directory specified in Editor Settings."
 msgstr "請檢查編輯器設定中指定的 Android SDK 目錄。"
 
-msgid "Missing 'build-tools' directory!"
-msgstr "缺少「build-tools」資料夾！"
-
-msgid "Unable to find Android SDK build-tools' apksigner command."
-msgstr "找不到 Android SDK build-tools 的 apksigner 指令。"
-
 msgid ""
-"ETC2/ASTC texture compression is required for Android export. In Project "
+"ETC2/ASTC texture compression is required for Android export. In the Project "
 "Settings, search for 'ETC2' in the search field, or enable 'Advanced "
-"Settings' and go to Rendering > Textures > VRAM Compression to enable 'Import "
-"ETC2 ASTC'."
+"Settings', and go to Rendering > Textures > VRAM Compression to enable "
+"'Import ETC2 ASTC'."
 msgstr ""
-"匯出 Android 版本需要 ETC2/ASTC 紋理壓縮格式。請在“專案設定”中搜尋欄位 "
-"'ETC2'，或者啟用“進階設定”並進入 渲染 > 紋理 > VRAM 壓縮，以開啟 匯入 ETC2 "
-"ASTC 選項。"
+"匯出 Android 版本需要 ETC2/ASTC 紋理壓縮格式。請在專案設定中搜尋「ETC2」，或者"
+"啟用「進階設定」並進入 渲染 > 紋理 > VRAM 壓縮，以開啟 匯入 ETC2 ASTC 選項。"
 
 msgid "\"Use Gradle Build\" is required for transparent background on Android"
 msgstr "在 Android 上使用透明背景需要啟用「使用 Gradle 建置」"
@@ -19641,8 +20120,8 @@ msgstr ""
 "專案名稱不符合套件名稱格式要求，將自動更新為「%s」。如有需要，請明確指定套件名"
 "稱。"
 
-msgid "AAB signing is not supported"
-msgstr "不支援 AAB 簽名"
+msgid "Only APK signing is supported"
+msgstr "僅支援 APK 簽名"
 
 msgid "Signing debug APK..."
 msgstr "正在簽署除錯 APK…"
@@ -19657,7 +20136,7 @@ msgid "Could not find release keystore, unable to export."
 msgstr "找不到發行 keystore，無法匯出。"
 
 msgid "Unable to sign apk."
-msgstr "無法簽署 APK。"
+msgstr "無法簽署 apk。"
 
 msgid ""
 "All 'apksigner' tools located in Android SDK 'build-tools' directory failed "
@@ -19691,7 +20170,7 @@ msgid "Verifying APK..."
 msgstr "正在驗證 APK…"
 
 msgid "Unable to verify signed apk."
-msgstr "無法驗證已簽署的 APK。"
+msgstr "無法驗證已簽署的 apk。"
 
 msgid "'apksigner' verification of APK failed."
 msgstr "APK 的「apksigner」驗證失敗。"
@@ -19708,15 +20187,25 @@ msgstr "無效的檔案名稱！Android App Bundle 必須使用 *.aab 副檔名�
 msgid "Invalid filename! Android APK requires the *.apk extension."
 msgstr "無效的檔案名稱！Android APK 必須使用 *.apk 副檔名。"
 
+msgid "Invalid filename! Android Archive requires the *.aar extension."
+msgstr "無效的檔案名稱！Android 封存檔必須使用 *.aar 副檔名。"
+
 msgid "Unsupported export format!"
 msgstr "不支援的匯出格式！"
 
+msgid "Starting gradle build..."
+msgstr "開始 Gradle 建置……"
+
+msgid "Checking build directory..."
+msgstr "正在檢查建置目錄…"
+
 msgid ""
-"Trying to build from a gradle built template, but no version info for it "
-"exists. Please reinstall from the 'Project' menu."
+"Unable to set up Android build directory. Please fix by manually deleting the "
+"\"%s\" directory and try again. Or enable automatic deletion in the Editor "
+"Settings (Export > Android > Build > Automatically Delete Build Directory)."
 msgstr ""
-"嘗試使用 Gradle 建置範本進行建置，但找不到其版本資訊。請於「專案」選單重新安"
-"裝。"
+"無法設置 Android 建置目錄。請手動修復，作法是先刪除「%s」目錄再重試。或在編輯"
+"器設定啟動自動刪除（匯出 > 建置 > Android > 自動刪除建置目錄）。"
 
 msgid ""
 "Java SDK path must be configured in Editor Settings at 'export/android/"
@@ -19733,14 +20222,23 @@ msgstr ""
 msgid "Unable to overwrite res/*.xml files with project name."
 msgstr "無法使用專案名稱覆寫 res/*.xml 檔案。"
 
+msgid "Exporting project files..."
+msgstr "正在匯出專案檔案…"
+
 msgid "Could not generate sparse pck metadata!"
-msgstr "無法產生稀疏 PCK 中繼資料！"
+msgstr "無法產生稀疏 pck中繼資料！"
 
 msgid "Could not write PCK directory!"
 msgstr "無法寫入 PCK 目錄！"
 
 msgid "Could not export project files to gradle project."
 msgstr "無法匯出專案檔至 Gradle 專案。"
+
+msgid "Storing command line flags..."
+msgstr "正在儲存指令列旗標…"
+
+msgid "Build Android project..."
+msgstr "建置 Android 專案..."
 
 msgid "Failed to copy debug keystore to temp directory."
 msgstr "無法將除錯版金鑰儲存區複製至暫存目錄。"
@@ -19756,6 +20254,9 @@ msgstr "移動輸出"
 
 msgid "Unable to copy and rename export file:"
 msgstr "無法複製並重新命名匯出檔："
+
+msgid "Build complete."
+msgstr "建構完成。"
 
 msgid "Debug export template not found: \"%s\"."
 msgstr "找不到除錯匯出範本：「%s」。"
@@ -19792,12 +20293,6 @@ msgstr "無法解壓縮暫時未對齊的 APK。"
 msgid "Metal renderer require iOS 14+."
 msgstr "Metal 渲染器需要 iOS 14 以上版本。"
 
-msgid "Export Icons"
-msgstr "匯出圖示"
-
-msgid "Could not open a directory at path \"%s\"."
-msgstr "無法開啟路徑「%s」的目錄。"
-
 msgid "Debug Script Export"
 msgstr "除錯腳本匯出"
 
@@ -19825,11 +20320,17 @@ msgid ""
 "\"%s\", expected \"%s\"."
 msgstr "自訂發行匯出範本執行檔架構不符：找到「%s」，預期「%s」。"
 
+msgid "Debug Symbols Link"
+msgstr "偵錯符號連結"
+
 msgid "Failed to open executable file \"%s\"."
 msgstr "無法開啟執行檔「%s」。"
 
 msgid "Executable file header corrupted."
 msgstr "可執行檔標頭已損毀。"
+
+msgid "Executable \".gnu_debuglink\" section not found."
+msgstr "未找到可執行檔的「.gnu_debuglink」區段。"
 
 msgid "32-bit executables cannot have embedded data >= 4 GiB."
 msgstr "32 位元可執行檔無法內嵌 4 GiB 以上的資料。"
@@ -20026,6 +20527,16 @@ msgstr "無法簽署目錄 %s。"
 msgid "Cannot sign file %s."
 msgstr "無法簽署檔案 %s。"
 
+msgid ""
+"Could not find binary for architecture \"%s\" in universal binary \"%s\"."
+msgstr "無法在通用的執行檔中 \"%s\"，找到適用於架構\"%s\"的執行檔。"
+
+msgid "Could not open \"%s\"."
+msgstr "無法開啟「%s」。"
+
+msgid "Mismatching binary \"%s\" architecture: found \"%s\", expected \"%s\""
+msgstr "可執行檔 %s 架構不符：找到「%s」，預期為「%s」"
+
 msgid "Relative symlinks are not supported, exported \"%s\" might be broken!"
 msgstr "不支援相對符號連結，匯出的「%s」可能無法正常運作！"
 
@@ -20053,6 +20564,21 @@ msgstr "`hdiutil create` 失敗－檔案已存在。"
 msgid "`hdiutil create` failed."
 msgstr "`hdiutil create` 失敗。"
 
+msgid "Could not create directory \"%s\"."
+msgstr "無法建立目錄「%s」。"
+
+msgid "Could not create directory: \"%s\"."
+msgstr "無法建立目錄：「%s」。"
+
+msgid "Cannot create directory \"%s\"."
+msgstr "無法建立目錄「%s」。"
+
+msgid "Cannot change current directory to \"%s\"."
+msgstr "無法變更目前目錄至「%s」。"
+
+msgid "\"%s\" is not a relative path."
+msgstr "「%s」不是一個相對路徑。"
+
 msgid "Exporting for macOS"
 msgstr "正在為 macOS 匯出"
 
@@ -20064,12 +20590,6 @@ msgstr "找不到可供匯出的 App 範本：「%s」。"
 
 msgid "Invalid export format."
 msgstr "無效的匯出格式。"
-
-msgid "Could not create directory: \"%s\"."
-msgstr "無法建立目錄：「%s」。"
-
-msgid "Could not create directory \"%s\"."
-msgstr "無法建立目錄「%s」。"
 
 msgid ""
 "Relative symlinks are not supported on this OS, the exported project might be "
@@ -20086,8 +20606,8 @@ msgstr ""
 "無法設定執行檔「%s」的 Unix 權限。請在將匯出的 .app 傳到 macOS 或 Linux 後，"
 "以 「chmod +x」手動設定。"
 
-msgid "Could not open \"%s\"."
-msgstr "無法開啟「%s」。"
+msgid "Unable to create universal binary \"%s\""
+msgstr "無法建立通用的可執行檔 \"%s\""
 
 msgid ""
 "Requested template binary \"%s\" not found. It might be missing from your "
@@ -20155,6 +20675,16 @@ msgid ""
 msgstr ""
 "若停用 ETC2 ASTC 紋理格式，無法匯出 Universal 或 arm64 版本。請至「專案設定 → "
 "渲染 → 紋理 → VRAM 壓縮 → 匯入 ETC2 ASTC」啟用。"
+
+msgid ""
+"Export Debug Symbols is set, but no debug export template .dSYM "
+"nor .debugsymbols.zip found."
+msgstr "已設置匯出除錯符號，但未找到除錯匯出範本 .dSYM 或 .debugsymbols.zip。"
+
+msgid ""
+"Export Debug Symbols is set, but no release export template .dSYM "
+"nor .debugsymbols.zip found."
+msgstr "已設置匯出除錯符號，但未找到發行匯出範本 .dSYM 或 .debugsymbols.zip。"
 
 msgid "Notarization: Xcode command line tools are not installed."
 msgstr "公證：未安裝 Xcode 命令列工具。"
@@ -20228,6 +20758,15 @@ msgid ""
 "If this project does not use C#, use a non-C# editor build to export the "
 "project."
 msgstr "若本專案未使用 C#，請改用無 C# 支援的編輯器版本進行匯出。"
+
+msgid ""
+"ETC2/ASTC texture compression is required for Web export. In the Project "
+"Settings, search for 'ETC2' in the search field, or enable 'Advanced "
+"Settings', and go to Rendering > Textures > VRAM Compression to enable "
+"'Import ETC2 ASTC'."
+msgstr ""
+"匯出 Android 版本需要 ETC2/ASTC 紋理壓縮格式。請在專案設定中搜尋「ETC2」，或者"
+"啟用「進階設定」並進入 渲染 > 紋理 > VRAM 壓縮，以開啟 匯入 ETC2 ASTC 選項。"
 
 msgid "Could not read HTML shell: \"%s\"."
 msgstr "無法讀取 HTML 外殼：「%s」。"
@@ -20557,47 +21096,6 @@ msgid ""
 msgstr "此骨骼缺少正確的靜止姿勢。請至 Skeleton2D 節點設定。"
 
 msgid ""
-"The TileMap node is deprecated as it is superseded by the use of multiple "
-"TileMapLayer nodes.\n"
-"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
-"panel with this node selected, click the toolbox icon in the top-right corner "
-"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
-msgstr ""
-"TileMap（圖塊地圖）節點已被淘汰，功能由多個 TileMapLayer（圖塊地圖層）節點取"
-"代。\n"
-"若要將 TileMap 轉換為一組 TileMapLayer 節點：選取該節點後，開啟下方的 TileMap "
-"面板，點擊右上角的工具箱圖示，並選擇「將 TileMap 圖層擷取為獨立的 "
-"TileMapLayer 節點」。"
-
-msgid ""
-"A Y-sorted layer has the same Z-index value as a not Y-sorted layer.\n"
-"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
-"Y-sorted as a whole with tiles from Y-sorted layers."
-msgstr ""
-"Y 排序圖層與未進行 Y 排序的圖層具有相同的 Z 索引值。\n"
-"這可能導致非預期行為，因為未啟用 Y 排序的圖層會與 Y 排序圖層的圖塊一起整體做 "
-"Y 排序。"
-
-msgid ""
-"A TileMap layer is set as Y-sorted, but Y-sort is not enabled on the TileMap "
-"node itself."
-msgstr "某一 TileMap 圖層已設為 Y 排序，但 TileMap 節點本身未啟用 Y 排序。"
-
-msgid ""
-"The TileMap node is set as Y-sorted, but Y-sort is not enabled on any of the "
-"TileMap's layers.\n"
-"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
-"Y-sorted as a whole."
-msgstr ""
-"TileMap 節點已啟用 Y 排序，但其任何圖層皆未啟用 Y 排序。\n"
-"這可能導致非預期行為，因未排序的圖層將被當作整體進行 Y 排序。"
-
-msgid ""
-"Isometric TileSet will likely not look as intended without Y-sort enabled for "
-"the TileMap and all of its layers."
-msgstr "若未對 TileMap 及其所有圖層啟用 Y 排序，等軸 TileSet 可能無法正確顯示。"
-
-msgid ""
 "Forward axis and primary rotation axis must not be parallel in setting %s."
 msgstr "在設定 %s 時，前軸與主要旋轉軸不得平行。"
 
@@ -20619,6 +21117,12 @@ msgid ""
 "attach this node."
 msgstr "BoneAttachment3D 節點尚未綁定骨骼！請選擇一個骨骼來附加此節點。"
 
+msgid ""
+"BoneAttachment3D should have physics_interpolation_mode set to OFF in order "
+"to avoid jitter."
+msgstr ""
+"為避免抖動，應將 BoneAttachment3D 的 physics_interpolation_mode 設為 OFF。"
+
 msgid "Nothing is visible because no mesh has been assigned."
 msgstr "由於尚未指定網格，未顯示任何內容。"
 
@@ -20628,9 +21132,6 @@ msgid ""
 msgstr ""
 "CPUParticles3D 動畫需要使用 Billboard 模式設為「Particle Billboard」的 "
 "StandardMaterial3D。"
-
-msgid "Decals are only available when using the Forward+ or Mobile renderer."
-msgstr "貼花僅在使用 Forward+ 或 Mobile 渲染器時可用。"
 
 msgid ""
 "The decal has no textures loaded into any of its texture properties, and will "
@@ -20668,9 +21169,10 @@ msgstr "由於未將網格指派至繪製 Pass，因此未顯示任何內容。"
 
 msgid ""
 "Particles animation requires the usage of a BaseMaterial3D whose Billboard "
-"Mode is set to \"Particle Billboard\"."
+"Mode is set to \"Particle Billboard\", or has \"Particles Anim\" enabled."
 msgstr ""
-"粒子動畫需要使用 Billboard 模式設為「Particle Billboard」的 BaseMaterial3D。"
+"粒子動畫需要將 BaseMaterial3D 的 Billboard 模式設為「Particle Billboard」，或"
+"是啟動其「Particles Anim」。"
 
 msgid ""
 "Using Trail meshes with a skin causes Skin to override Trail poses. Suggest "
@@ -20799,6 +21301,12 @@ msgid ""
 "MeshInstance3D requires a Mesh to render anything. Please add a mesh resource "
 "for it!"
 msgstr "MeshInstance3D 需要網格才能渲染任何內容。請為其新增網格資源！"
+
+msgid ""
+"ModifierBoneTarget3D should have physics_interpolation_mode set to OFF in "
+"order to avoid jitter."
+msgstr ""
+"為避免抖動，應將 ModifierBoneTarget3D 的 physics_interpolation_mode 設為 OFF。"
 
 msgid ""
 "The NavigationAgent3D can be used only under a Node3D inheriting parent node."
@@ -21037,6 +21545,13 @@ msgid "Parent node should be a SpringBoneSimulator3D node."
 msgstr "父節點應為 SpringBoneSimulator3D 節點。"
 
 msgid ""
+"SpringBoneCollision3D should have physics_interpolation_mode set to OFF in "
+"order to avoid jitter."
+msgstr ""
+"為避免抖動，應將 SpringBoneCollision3D 的 physics_interpolation_mode 設為 "
+"OFF。"
+
+msgid ""
 "A SpriteFrames resource must be created or set in the \"Sprite Frames\" "
 "property in order for AnimatedSprite3D to display frames."
 msgstr ""
@@ -21123,12 +21638,18 @@ msgstr ""
 msgid ""
 "Only one WorldEnvironment is allowed per scene (or set of instantiated "
 "scenes)."
-msgstr "每個場景（或一組實例化場景）僅允許一個 WorldEnvironment。"
+msgstr "每個場景（或一組實體化場景）僅允許一個 WorldEnvironment。"
 
 msgid ""
 "XRCamera3D may not function as expected without an XROrigin3D node as its "
 "parent."
 msgstr "若未以 XROrigin3D 為父節點，XRCamera3D 可能無法正常運作。"
+
+msgid ""
+"XRCamera3Ds process mode must be set to always to ensure camera tracking is "
+"active even when your game is paused."
+msgstr ""
+"XRCamera3D的處理模式必須設為「始終」，才能確保遊戲暫停時仍有攝影機追蹤。"
 
 msgid ""
 "XRCamera3D should have physics_interpolation_mode set to OFF in order to "
@@ -21200,6 +21721,57 @@ msgid ""
 msgstr ""
 "AnimationTree 節點（或其某個父級節點）的處理模式已被設定為“已停用”。\n"
 "請在屬性檢視器中更改處理模式以允許播放。"
+
+msgid "Create Horizontal and Vertical Guides"
+msgstr "建立水平與垂直參考線"
+
+msgid ""
+"Can't modify anchor offsets when the parent has a size of 0. Disable the "
+"anchors mode in the toolbar."
+msgstr "父節點大小為 0 時，無法修改錨點偏移。請在工具列停用錨點模式。"
+
+msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
+msgstr "將 CanvasItem「%s」的樞軸偏移設為 (%d, %d)"
+
+msgid "Rotate %d CanvasItems"
+msgstr "旋轉 %d 個 CanvasItem"
+
+msgid "Rotate CanvasItem \"%s\" to %d degrees"
+msgstr "將 CanvasItem「%s」旋轉至 %d 度"
+
+msgid "Move CanvasItem \"%s\" Anchor"
+msgstr "移動 CanvasItem「%s」的錨點"
+
+msgid "Scale Node2D \"%s\" to (%s, %s)"
+msgstr "將 Node2D「%s」縮放至 (%s, %s)"
+
+msgid "Resize Control \"%s\" to (%d, %d)"
+msgstr "將 Control「%s」縮放至 (%d, %d)"
+
+msgid "Scale %d CanvasItems"
+msgstr "縮放 %d 個 CanvasItem"
+
+msgid "Scale CanvasItem \"%s\" to (%s, %s)"
+msgstr "將 CanvasItem「%s」縮放至 (%s, %s)"
+
+msgid "Move %d CanvasItems"
+msgstr "移動 %d 個 CanvasItem"
+
+msgid "Move CanvasItem \"%s\" to (%d, %d)"
+msgstr "將 CanvasItem「%s」移動至 (%d, %d)"
+
+msgid ""
+"Children of a container get their position and size determined only by their "
+"parent."
+msgstr "容器子項目的位置與大小僅由其父項決定。"
+
+msgid ""
+"All selected CanvasItems are either invisible or locked in some way and can't "
+"be transformed."
+msgstr "所有選取的 CanvasItem 不是不可見，就是已被鎖定，因而無法進行變形。"
+
+msgid "Camera override must be enabled to allow panning."
+msgstr "必須啟用攝影機覆蓋才能允許平移。"
 
 msgid "Top Orthogonal"
 msgstr "正交上視圖"
@@ -21328,6 +21900,25 @@ msgid ""
 msgstr ""
 "ScrollContainer 設計為僅搭配單一子控制項使用。\n"
 "請放入容器 (VBox、HBox 等) 或 Control 並手動設定自訂最小尺寸。"
+
+msgid "<Invalid>"
+msgstr "<無效>"
+
+msgid "The format property is not valid: %s."
+msgstr "format屬性無效：\"%s\"。"
+
+msgid "The plural_format property is not valid: %s."
+msgstr "plural_format 屬性無效：%s。"
+
+msgid ""
+"The format property is empty, while plural_format was specified. It will have "
+"no effect."
+msgstr "format 屬性為空，但已指定 plural_format。該設置將不會生效。"
+
+msgid ""
+"The format and plural_format properties have inconsistent %s placeholder "
+"usage."
+msgstr "foramt 和 plural_format 屬性的 %s 預留位置用法不一致。"
 
 msgid "Drag to resize"
 msgstr "拖曳以調整大小"
@@ -21909,6 +22500,9 @@ msgstr "此提示僅適用於取樣器型別。"
 
 msgid "Redefinition of hint: '%s'. The hint has already been set to '%s'."
 msgstr "提示「%s」被重新定義。已設為「%s」。"
+
+msgid "Duplicated property usage flag '%s'."
+msgstr "重複的屬性用法旗標：「%s」。"
 
 msgid "Duplicated filter mode: '%s'."
 msgstr "重複的過濾模式：「%s」。"

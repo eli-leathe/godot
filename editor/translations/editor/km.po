@@ -555,6 +555,9 @@ msgstr "ColorPicker: លុបការកំណត់ជាមុន"
 msgid "Accessibility: Keyboard Drag and Drop"
 msgstr "ភាពងាយស្រួល: អូស និងទម្លាក់ដោយក្ដារចុច"
 
+msgid "Toggle Fullscreen"
+msgstr "បិទ/បើក Fullscreen"
+
 msgid "Invalid input %d (not passed) in expression"
 msgstr "ការបញ្ចូល %d មិនត្រឹមត្រូវ (មិនបានបញ្ជូន) នៅក្នុង expression"
 
@@ -783,8 +786,8 @@ msgstr ""
 msgid "Blend"
 msgstr "លាយ (Blend)"
 
-msgid "Open Editor"
-msgstr "បើកកម្មវិធីកែសម្រួល"
+msgid "Open"
+msgstr "បើក"
 
 msgid "Index"
 msgstr "Index"
@@ -801,9 +804,6 @@ msgstr ""
 
 msgid "Position"
 msgstr "ទីតាំង"
-
-msgid "Blend Value"
-msgstr "តម្លៃលាយ"
 
 msgid "Min"
 msgstr "Min"
@@ -861,12 +861,6 @@ msgstr "ជំហានក្រឡា X"
 
 msgid "Grid Y Step"
 msgstr "ជំហានក្រឡា Y"
-
-msgid "Blend X Value"
-msgstr "តម្លៃលាយ X"
-
-msgid "Blend Y Value"
-msgstr "តម្លៃលាយ Y"
 
 msgid "Max Y"
 msgstr "Y អតិបរមា"
@@ -1395,12 +1389,6 @@ msgstr "មិនអាច Transition ពី \"End\" បានទេ!"
 
 msgid "Transition from \"%s\" to \"%s\" already exists!"
 msgstr "Transition ពី \"%s\" ទៅ \"%s\" មានរួចហើយ!"
-
-msgid "Play/Travel to %s"
-msgstr "ចាក់/ធ្វើដំណើរទៅ %s"
-
-msgid "Edit %s"
-msgstr "កែសម្រួល %s"
 
 msgid "Add Node and Transition"
 msgstr "បន្ថែមណូត និង Transition"
@@ -1971,19 +1959,6 @@ msgstr ""
 "ជម្រើសមួយចំនួន រួមទាំង Looping មាននៅទីនេះ។ ដើម្បីបន្ថែម Track ផ្ទាល់ខ្លួន សូមបើក \"Save To "
 "File\" និង\n"
 "\"Keep Custom Tracks\"។"
-
-msgid ""
-"Some AnimationPlayerEditor's options are disabled since this is the dummy "
-"AnimationPlayer for preview.\n"
-"\n"
-"The dummy player is forced active, non-deterministic and doesn't have the "
-"root motion track. Furthermore, the original node is inactive temporary."
-msgstr ""
-"ជម្រើសមួយចំនួនរបស់ AnimationPlayerEditor ត្រូវបានបិទ ព្រោះនេះគឺជា AnimationPlayer "
-"ក្លែងក្លាយសម្រាប់មើលជាមុន។\n"
-"\n"
-"Player ក្លែងក្លាយត្រូវបានបង្ខំឱ្យសកម្ម មិន Deterministic និងគ្មាន Root Motion Track ទេ។ "
-"លើសពីនេះ ណូតដើមក៏អសកម្មជាបណ្ដោះអាសន្នដែរ។"
 
 msgid "AnimationPlayer is inactive. The playback will not be processed."
 msgstr "AnimationPlayer កំពុងអសកម្ម។ ការចាក់នឹងមិនត្រូវបានដំណើរការទេ។"
@@ -2560,6 +2535,9 @@ msgstr "គ្មានលទ្ធផលដែលឆបគ្នានឹង %s
 msgid "Unstable"
 msgstr "មិនស្ថិតស្ថេរ"
 
+msgid "Asset Store"
+msgstr "ហាង Asset"
+
 msgid "Search templates. Use tags by including \"#tagname\"."
 msgstr "ស្វែងរក Template។ ប្រើ Tag ដោយដាក់បញ្ចូល \"#tagname\"។"
 
@@ -2586,9 +2564,6 @@ msgstr "អាជ្ញាបណ្ណ"
 
 msgid "Assets ZIP File"
 msgstr "ឯកសារ ZIP របស់ Asset"
-
-msgid "Asset Store"
-msgstr "ហាង Asset"
 
 msgid "Error opening asset file for \"%s\" (not in ZIP format)."
 msgstr "កំហុសក្នុងការបើកឯកសារ Asset សម្រាប់ \"%s\" (មិនមែនជាទម្រង់ ZIP)។"
@@ -2787,29 +2762,14 @@ msgstr "បិទ/បើកផ្ទាំង Audio"
 msgid "Layout:"
 msgstr "Layout:"
 
+msgid "Save As..."
+msgstr "រក្សាទុកជា (Save As)..."
+
 msgid "Add Bus"
 msgstr "បន្ថែម Bus"
 
 msgid "Add a new Audio Bus to this layout."
 msgstr "បន្ថែម Audio Bus ថ្មីទៅ Layout នេះ។"
-
-msgid "Load"
-msgstr "ផ្ទុក"
-
-msgid "Load an existing Bus Layout."
-msgstr "ផ្ទុក Layout Bus ដែលមានស្រាប់។"
-
-msgid "Save this Bus Layout to a file."
-msgstr "រក្សាទុក Layout Bus នេះទៅឯកសារ។"
-
-msgid "Load Default"
-msgstr "ផ្ទុកលំនាំដើម"
-
-msgid "Load the default Bus Layout."
-msgstr "ផ្ទុក Layout Bus លំនាំដើម។"
-
-msgid "Create a new Bus Layout."
-msgstr "បង្កើត Layout Bus ថ្មី។"
 
 msgid "Audio Bus Layout"
 msgstr "Layout Audio Bus"
@@ -2835,35 +2795,8 @@ msgstr "Debug ជាមួយ External Editor"
 msgid "Deploy with Remote Debug"
 msgstr "Deploy ជាមួយ Remote Debug"
 
-msgid ""
-"When this option is enabled, using one-click deploy will make the executable "
-"attempt to connect to this computer's IP so the running project can be "
-"debugged.\n"
-"This option is intended to be used for remote debugging (typically with a "
-"mobile device).\n"
-"You don't need to enable it to use the GDScript debugger locally."
-msgstr ""
-"នៅពេលជម្រើសនេះត្រូវបានបើក ការប្រើ One-click Deploy នឹងធ្វើឱ្យ Executable "
-"ព្យាយាមតភ្ជាប់ទៅ IP របស់កុំព្យូទ័រនេះ ដើម្បីឱ្យគម្រោងដែលកំពុងដំណើរការអាច Debug បាន។\n"
-"ជម្រើសនេះមានបំណងប្រើសម្រាប់ Remote Debugging (ជាធម្មតាជាមួយឧបករណ៍ចល័ត)។\n"
-"អ្នកមិនចាំបាច់បើកវាដើម្បីប្រើ GDScript Debugger ក្នុង Local ទេ។"
-
 msgid "Small Deploy with Network Filesystem"
 msgstr "Small Deploy ជាមួយ Network Filesystem"
-
-msgid ""
-"When this option is enabled, using one-click deploy for Android will only "
-"export an executable without the project data.\n"
-"The filesystem will be provided from the project by the editor over the "
-"network.\n"
-"On Android, deploying will use the USB cable for faster performance. This "
-"option speeds up testing for projects with large assets."
-msgstr ""
-"នៅពេលជម្រើសនេះត្រូវបានបើក ការប្រើ One-click Deploy សម្រាប់ Android នឹង Export តែ "
-"Executable ដោយគ្មានទិន្នន័យគម្រោង។\n"
-"Filesystem នឹងត្រូវបានផ្ដល់ពីគម្រោងដោយ Editor តាមរយៈ Network។\n"
-"នៅលើ Android ការ Deploy នឹងប្រើខ្សែ USB សម្រាប់ Performance លឿនជាងមុន។ "
-"ជម្រើសនេះជួយពន្លឿនការ Test សម្រាប់គម្រោងដែលមាន Asset ធំ។"
 
 msgid "Visible Collision Shapes"
 msgstr "បង្ហាញ Collision Shape"
@@ -3546,23 +3479,11 @@ msgstr "ចុចដើម្បីចម្លង។"
 msgid "Click to open in browser."
 msgstr "ចុចដើម្បីបើកក្នុង Browser។"
 
-msgid "Toggle Files Panel"
-msgstr "បិទ/បើកផ្ទាំង Files"
-
-msgid "Scripts"
-msgstr "Script"
-
 msgid "No description available."
 msgstr "គ្មានការពិពណ៌នាអាចប្រើបានទេ។"
 
 msgid "This annotation may be changed or removed in future versions."
 msgstr "Annotation នេះអាចត្រូវបានផ្លាស់ប្ដូរ ឬដកចេញនៅ Version អនាគត។"
-
-msgid "Open"
-msgstr "បើក"
-
-msgid "Open in File Manager"
-msgstr "បើកក្នុង File Manager"
 
 msgid "This property can only be set in the Inspector."
 msgstr "លក្ខណៈនេះអាចកំណត់បានតែក្នុង Inspector ប៉ុណ្ណោះ។"
@@ -3900,21 +3821,6 @@ msgstr "កែសម្រួលភាពអាស្រ័យ (Dependencies)...
 msgid "Create New"
 msgstr "បង្កើតថ្មី (Create New)"
 
-msgid "Folder..."
-msgstr "ថតឯកសារ (Folder)..."
-
-msgid "Scene..."
-msgstr "ឈុតឆាក (Scene)..."
-
-msgid "Script..."
-msgstr "ស្គ្រីប (Script)..."
-
-msgid "Resource..."
-msgstr "ធនធាន (Resource)..."
-
-msgid "TextFile..."
-msgstr "ឯកសារអត្ថបទ (TextFile)..."
-
 msgid "Expand Folder"
 msgstr "ពង្រីកថតឯកសារ (Expand Folder)"
 
@@ -3954,17 +3860,32 @@ msgstr "បើកថតឯកសារក្នុង Terminal"
 msgid "New Folder..."
 msgstr "ថតឯកសារថ្មី..."
 
+msgid "Folder..."
+msgstr "ថតឯកសារ (Folder)..."
+
 msgid "New Scene..."
 msgstr "ឈុតឆាកថ្មី..."
+
+msgid "Scene..."
+msgstr "ឈុតឆាក (Scene)..."
 
 msgid "New Script..."
 msgstr "ស្គ្រីបថ្មី..."
 
+msgid "Script..."
+msgstr "ស្គ្រីប (Script)..."
+
 msgid "New Resource..."
 msgstr "ធនធានថ្មី..."
 
+msgid "Resource..."
+msgstr "ធនធាន (Resource)..."
+
 msgid "New TextFile..."
 msgstr "ឯកសារអត្ថបទថ្មី..."
+
+msgid "TextFile..."
+msgstr "ឯកសារអត្ថបទ (TextFile)..."
 
 msgid "Sort Files"
 msgstr "តម្រៀបឯកសារ"
@@ -4047,11 +3968,11 @@ msgstr "តម្រងឯកសារ (Filter Files)"
 msgid "Directories"
 msgstr "ថតឯកសារ (Directories)"
 
-msgid "Display Mode"
-msgstr "របៀបបង្ហាញ (Display Mode)"
-
 msgid "Files"
 msgstr "ឯកសារ (Files)"
+
+msgid "Display Mode"
+msgstr "របៀបបង្ហាញ (Display Mode)"
 
 msgid ""
 "Scanning Files,\n"
@@ -4207,6 +4128,9 @@ msgstr "លំនាំដើម (Default)"
 msgid "Set as Default for '%s'"
 msgstr "កំណត់ជាលំនាំដើមសម្រាប់ '%s'"
 
+msgid "Load Default"
+msgstr "ផ្ទុកលំនាំដើម"
+
 msgid "Clear Default for '%s'"
 msgstr "សម្អាតលំនាំដើមសម្រាប់ '%s'"
 
@@ -4255,11 +4179,6 @@ msgid ""
 "settings."
 msgstr "ជ្រើសរើសឯកសារធនធានក្នុង FileSystem ឬក្នុង Inspector ដើម្បីកែសម្រួលការកំណត់ Import។"
 
-msgid ""
-"The following resources will be duplicated and embedded within this resource/"
-"object."
-msgstr "ធនធានខាងក្រោមនឹងត្រូវបានចម្លង ហើយបញ្ចូលទៅក្នុងធនធាន ឬ Object នេះ។"
-
 msgid "This object has no resources to duplicate."
 msgstr "Object នេះមិនមានធនធានសម្រាប់ចម្លងទេ។"
 
@@ -4271,6 +4190,9 @@ msgstr "បរាជ័យក្នុងការផ្ទុកធនធាន
 
 msgid "(Current)"
 msgstr "(បច្ចុប្បន្ន)"
+
+msgid "Go to previous edited object in history."
+msgstr "ទៅកាន់ Object ដែលបានកែសម្រួលមុនក្នុងប្រវត្តិ។"
 
 msgid "Expand Non-Default"
 msgstr "ពង្រីកលក្ខណៈដែលមិនមែនជាលំនាំដើម"
@@ -4302,20 +4224,20 @@ msgstr "ផ្ទាំងត្រួតពិនិត្យ (Inspector)"
 msgid "Open Inspector Dock"
 msgstr "បើកផ្ទាំងត្រួតពិនិត្យ (Inspector Dock)"
 
-msgid "Create a new resource in memory and edit it."
-msgstr "បង្កើតធនធានថ្មីក្នុង Memory ហើយកែសម្រួលវា។"
-
-msgid "Load an existing resource from disk and edit it."
-msgstr "ផ្ទុកធនធានដែលមានស្រាប់ពី Disk ហើយកែសម្រួលវា។"
+msgid "Go to next edited object in history."
+msgstr "ទៅកាន់ Object ដែលបានកែសម្រួលបន្ទាប់ក្នុងប្រវត្តិ។"
 
 msgid "Save the currently edited resource."
 msgstr "រក្សាទុកធនធានដែលកំពុងកែសម្រួល។"
 
-msgid "Save As..."
-msgstr "រក្សាទុកជា (Save As)..."
-
 msgid "Extra resource options."
 msgstr "ជម្រើសធនធានបន្ថែម។"
+
+msgid "Create a new resource in memory and edit it."
+msgstr "បង្កើតធនធានថ្មីក្នុង Memory ហើយកែសម្រួលវា។"
+
+msgid "Save Resource As..."
+msgstr "រក្សាទុកធនធានជា..."
 
 msgid "Edit Resource from Clipboard"
 msgstr "កែសម្រួលធនធានពី Clipboard"
@@ -4323,23 +4245,11 @@ msgstr "កែសម្រួលធនធានពី Clipboard"
 msgid "Copy Resource"
 msgstr "ចម្លងធនធាន (Copy Resource)"
 
-msgid "Make Resource Built-In"
-msgstr "ធ្វើឱ្យធនធានជាប់ក្នុងឯកសារ (Built-In)"
-
-msgid "Go to previous edited object in history."
-msgstr "ទៅកាន់ Object ដែលបានកែសម្រួលមុនក្នុងប្រវត្តិ។"
-
-msgid "Go to next edited object in history."
-msgstr "ទៅកាន់ Object ដែលបានកែសម្រួលបន្ទាប់ក្នុងប្រវត្តិ។"
-
-msgid "History of recently edited objects."
-msgstr "ប្រវត្តិនៃ Object ដែលបានកែសម្រួលថ្មីៗ។"
-
-msgid "Open documentation for this object."
-msgstr "បើកឯកសារណែនាំសម្រាប់ Object នេះ។"
-
 msgid "Open Documentation"
 msgstr "បើកឯកសារណែនាំ (Open Documentation)"
+
+msgid "Make Resource Built-In"
+msgstr "ធ្វើឱ្យធនធានជាប់ក្នុងឯកសារ (Built-In)"
 
 msgid "Filter Properties"
 msgstr "តម្រងលក្ខណៈ (Filter Properties)"
@@ -4367,16 +4277,8 @@ msgid ""
 "of its nodes."
 msgstr "មិនអាចបង្កើតឈុតឆាក '%s' បានទេ ព្រោះឈុតឆាកបច្ចុប្បន្នស្ថិតនៅក្នុងណូតមួយរបស់វា។"
 
-msgid "Instantiate Scene"
-msgid_plural "Instantiate Scenes"
-msgstr[0] "បង្កើតឈុតឆាក (Instantiate Scene)"
-
 msgid "Error loading audio stream from %s"
 msgstr "កំហុសក្នុងការផ្ទុក Audio Stream ពី %s"
-
-msgid "Create AudioStreamPlayer"
-msgid_plural "Create AudioStreamPlayers"
-msgstr[0] "បង្កើត AudioStreamPlayer"
 
 msgid "Replace with Branch Scene"
 msgstr "ជំនួសដោយឈុតឆាកសាខា (Branch Scene)"
@@ -4466,26 +4368,6 @@ msgstr ""
 "មិនអាចរក្សាទុក Branch ដែលជាផ្នែកនៃឈុតឆាកទទួលមរតកបានទេ។\n"
 "ដើម្បីរក្សាទុក Branch នេះជាឈុតឆាកផ្ទាល់ខ្លួន សូមបើកឈុតឆាកដើម ចុច Right Click លើ Branch "
 "នេះ ហើយជ្រើស \"Save Branch as Scene\"។"
-
-msgid "Save New Scene As..."
-msgstr "រក្សាទុកឈុតឆាកថ្មីជា..."
-
-msgid ""
-"Disabling \"Editable Children\" will cause all properties of this subscene's "
-"descendant nodes to be reverted to their default."
-msgstr ""
-"ការបិទ \"Editable Children\" នឹងធ្វើឱ្យលក្ខណៈទាំងអស់នៃណូតកូនចៅរបស់ Subscene នេះ "
-"ត្រឡប់ទៅជាលំនាំដើមវិញ។"
-
-msgid ""
-"Enabling \"Load as Placeholder\" will disable \"Editable Children\" and cause "
-"all properties of the node to be reverted to their default."
-msgstr ""
-"ការបើក \"Load as Placeholder\" នឹងបិទ \"Editable Children\" "
-"ហើយធ្វើឱ្យលក្ខណៈទាំងអស់នៃណូតត្រឡប់ទៅជាលំនាំដើមវិញ។"
-
-msgid "Toggle Load as Placeholder"
-msgstr "បិទ/បើក Load as Placeholder"
 
 msgid "Make Local"
 msgstr "ធ្វើជា Local (Make Local)"
@@ -4791,6 +4673,9 @@ msgstr "Local (ក្នុងម៉ាស៊ីន)"
 msgid "Delete Related Animation Tracks"
 msgstr "លុប Animation Tracks ដែលពាក់ព័ន្ធ"
 
+msgid "Save New Scene As..."
+msgstr "រក្សាទុកឈុតឆាកថ្មីជា..."
+
 msgid "Clear Inheritance? (No Undo!)"
 msgstr "សម្អាតការទទួលមរតកឬ? (មិនអាច Undo បានទេ!)"
 
@@ -4863,15 +4748,6 @@ msgstr "សារកម្មវិធីកែសម្រួល"
 
 msgid "Toggle visibility of editor messages."
 msgstr "បិទ/បើកការបង្ហាញសារ Editor។"
-
-msgid ""
-"The Android build template is already installed in this project and it won't "
-"be overwritten.\n"
-"Remove the \"%s\" directory manually before attempting this operation again."
-msgstr ""
-"Template សម្រាប់ Build Android ត្រូវបានដំឡើងរួចហើយក្នុងគម្រោងនេះ ហើយវានឹងមិនត្រូវបាន "
-"Overwrite ទេ។\n"
-"សូមលុប Directory \"%s\" ដោយដៃជាមុនសិន មុនពេលព្យាយាមធ្វើប្រតិបត្តិការនេះម្ដងទៀត។"
 
 msgid ""
 "This will set up your project for gradle Android builds by installing the "
@@ -4949,9 +4825,6 @@ msgid ""
 msgstr ""
 "ធនធាននេះមិនអាចរក្សាទុកបានទេ ព្រោះវាមិនមែនជាកម្មសិទ្ធិរបស់ឈុតឆាក (Scene) ដែលកំពុងកែសម្រួល។ "
 "សូមធ្វើឱ្យវា Unique ជាមុនសិន។"
-
-msgid "Save Resource As..."
-msgstr "រក្សាទុកធនធានជា..."
 
 msgid "Can't open file for writing:"
 msgstr "មិនអាចបើកឯកសារដើម្បីសរសេរ:"
@@ -5142,13 +5015,6 @@ msgid ""
 msgstr ""
 "ឈុតឆាក (Scene) បច្ចុប្បន្នគ្មានណូត Root ទេ ប៉ុន្តែធនធានខាងក្រៅដែលបានកែប្រែ %d និង/ឬទិន្នន័យ "
 "Plugin ត្រូវបានរក្សាទុក។"
-
-msgid ""
-"A root node is required to save the scene. You can add a root node using the "
-"Scene tree dock."
-msgstr ""
-"ណូត Root ត្រូវបានទាមទារដើម្បីរក្សាទុកឈុតឆាក (Scene)។ អ្នកអាចបន្ថែមណូត Root ដោយប្រើផ្ទាំង "
-"Scene Tree។"
 
 msgid "Save Scene As..."
 msgstr "រក្សាទុកឈុតឆាក (Scene) ជា..."
@@ -5494,9 +5360,6 @@ msgstr "ការកំណត់ Version Control..."
 msgid "Pack Project as ZIP..."
 msgstr "Pack គម្រោងជា ZIP..."
 
-msgid "Install Android Build Template..."
-msgstr "ដំឡើង Android Build Template..."
-
 msgid "Open User Data Folder"
 msgstr "បើក Folder User Data"
 
@@ -5629,6 +5492,9 @@ msgstr "ការកំណត់គម្រោង"
 msgid "Find in Files..."
 msgstr "ស្វែងរកក្នុងឯកសារ..."
 
+msgid "Replace in Files..."
+msgstr "ជំនួសនៅក្នុងឯកសារ..."
+
 msgid "Export..."
 msgstr "Export..."
 
@@ -5655,9 +5521,6 @@ msgstr "បន្ទះពាក្យបញ្ជា..."
 
 msgid "Take Screenshot"
 msgstr "ថត Screenshot"
-
-msgid "Toggle Fullscreen"
-msgstr "បិទ/បើក Fullscreen"
 
 msgid "Search Help..."
 msgstr "ស្វែងរកជំនួយ..."
@@ -5803,11 +5666,14 @@ msgstr "ជ្រើសរើសបច្ចុប្បន្ន"
 msgid "Open Project Settings"
 msgstr "បើកការកំណត់គម្រោង (Project Settings)"
 
-msgid "Ok"
-msgstr "យល់ព្រម"
-
 msgid "Warning!"
 msgstr "ព្រមាន!"
+
+msgid "Invalid Java SDK path in Editor Settings."
+msgstr "Java SDK path មិនត្រឹមត្រូវនៅក្នុង Editor Settings។"
+
+msgid "Invalid Android SDK path in Editor Settings."
+msgstr "Android SDK path មិនត្រឹមត្រូវនៅក្នុង Editor Settings។"
 
 msgid "Can't get filesystem access."
 msgstr "មិនអាចទទួលបានការចូលប្រើ Filesystem ទេ។"
@@ -5973,7 +5839,7 @@ msgstr "\"Shader Baker\" មិនដំណើរការជាមួយ Compat
 msgid ""
 "The editor is currently using a different renderer than what the target "
 "platform will use. \"Shader Baker\" won't be able to include core shaders. "
-"Switch to \"%s\" renderer temporarily to fix this."
+"Switch to the \"%s\" renderer temporarily to fix this."
 msgstr ""
 "Editor បច្ចុប្បន្នកំពុងប្រើ Renderer ផ្សេងពីអ្វីដែល Target Platform នឹងប្រើ។ \"Shader "
 "Baker\" នឹងមិនអាចរួមបញ្ចូល Core Shader បានទេ។ សូមប្ដូរទៅ Renderer \"%s\" "
@@ -6086,6 +5952,12 @@ msgstr "Module Camera ត្រូវបានបើក ប៉ុន្តែក
 msgid "Invalid additional PList content: "
 msgstr "មាតិកា PList បន្ថែមមិនត្រឹមត្រូវ: "
 
+msgid "Export Icons"
+msgstr "Export Icons"
+
+msgid "Could not open a directory at path \"%s\"."
+msgstr "មិនអាចបើកថតនៅ path \"%s\" បានទេ។"
+
 msgid "Select device from the list"
 msgstr "ជ្រើសរើសឧបករណ៍ពីបញ្ជី"
 
@@ -6112,15 +5984,6 @@ msgstr "ការ Run បរាជ័យ សូមមើល Editor Log សម្
 
 msgid "\"Shader Baker\" is not supported when using the Compatibility renderer."
 msgstr "\"Shader Baker\" មិនត្រូវបានគាំទ្រនៅពេលប្រើ Compatibility Renderer ទេ។"
-
-msgid ""
-"The editor is currently using a different renderer than what the target "
-"platform will use. \"Shader Baker\" won't be able to include core shaders. "
-"Switch to the \"%s\" renderer temporarily to fix this."
-msgstr ""
-"Editor បច្ចុប្បន្នកំពុងប្រើ Renderer ផ្សេងពីអ្វីដែល Target Platform នឹងប្រើ។ \"Shader "
-"Baker\" នឹងមិនអាចរួមបញ្ចូល Core Shader បានទេ។ សូមប្ដូរទៅ Renderer \"%s\" "
-"ជាបណ្ដោះអាសន្នដើម្បីជួសជុល។"
 
 msgid ""
 "A texture format must be selected to export the project. Please select at "
@@ -6510,6 +6373,9 @@ msgstr "Export គម្រោងសម្រាប់ Preset ទាំងអស
 msgid "All presets must have an export path defined for Export All to work."
 msgstr "Preset ទាំងអស់ត្រូវតែមានផ្លូវ Export ដែលបានកំណត់ ដើម្បីឱ្យ Export All ដំណើរការ។"
 
+msgid "Advanced settings are always shown when searching."
+msgstr "ការកំណត់កម្រិតខ្ពស់ តែងតែបង្ហាញនៅពេលស្វែងរក។"
+
 msgid "Hide encryption key"
 msgstr "លាក់ Encryption Key"
 
@@ -6554,13 +6420,6 @@ msgstr "Preset"
 
 msgid "Add..."
 msgstr "បន្ថែម..."
-
-msgid ""
-"If checked, the preset will be available for use in one-click deploy.\n"
-"Only one preset per platform may be marked as runnable."
-msgstr ""
-"ប្រសិនបើ Check, Preset នឹងអាចប្រើបានក្នុង One-click Deploy។\n"
-"មានតែ Preset មួយប៉ុណ្ណោះក្នុងមួយ Platform ដែលអាចសម្គាល់ថា Runnable បាន។"
 
 msgid "Advanced Options"
 msgstr "ជម្រើសកម្រិតខ្ពស់"
@@ -6722,6 +6581,9 @@ msgstr ""
 
 msgid "More Info..."
 msgstr "ព័ត៌មានបន្ថែម..."
+
+msgid "Scripts"
+msgstr "Script"
 
 msgid "GDScript Export Mode:"
 msgstr "របៀប Export GDScript:"
@@ -7230,8 +7092,8 @@ msgstr "ផ្លាស់ទី"
 msgid "No sub-resources found."
 msgstr "រកមិនឃើញ Sub-resource ទេ។"
 
-msgid "Open a list of sub-resources."
-msgstr "បើកបញ្ជី Sub-resource។"
+msgid "Type: %s"
+msgstr "ប្រភេទ: %s"
 
 msgid "Search files..."
 msgstr "ស្វែងរកឯកសារ..."
@@ -7524,17 +7386,8 @@ msgstr "កម្មវិធីនាំចូលសំឡេង: %s"
 msgid "Enable"
 msgstr "បើកដំណើរការ"
 
-msgid "Enable looping."
-msgstr "បើកការចាក់សំឡេងវិលជុំ។"
-
 msgid "Offset:"
 msgstr "គម្លាត:"
-
-msgid ""
-"Loop offset (from beginning). Note that if BPM is set, this setting will be "
-"ignored."
-msgstr ""
-"គម្លាតចាក់វិលជុំ (ពីចំណុចចាប់ផ្តើម)។ សូមចំណាំថា ប្រសិនបើ BPM ត្រូវបានកំណត់ ការកំណត់នេះនឹងត្រូវបានរំលង។"
 
 msgid "Loop:"
 msgstr "ចាក់វិលជុំ:"
@@ -7542,39 +7395,11 @@ msgstr "ចាក់វិលជុំ:"
 msgid "BPM:"
 msgstr "BPM:"
 
-msgid ""
-"Configure the Beats Per Measure (tempo) used for the interactive streams.\n"
-"This is required in order to configure beat information."
-msgstr ""
-"កំណត់ចំនួនជីពចរក្នុងមួយវាល់ (Tempo) សម្រាប់សំឡេងអន្តរកម្ម។\n"
-"វាចាំបាច់ដើម្បីកំណត់ព័ត៌មានអំពីជីពចរតន្ត្រី។"
-
 msgid "Beat Count:"
 msgstr "ចំនួនជីពចរ:"
 
-msgid ""
-"Configure the amount of Beats used for music-aware looping. If zero, it will "
-"be autodetected from the length.\n"
-"It is recommended to set this value (either manually or by clicking on a beat "
-"number in the preview) to ensure looping works properly."
-msgstr ""
-"កំណត់ចំនួនជីពចរសម្រាប់ការចាក់វិលជុំតាមតន្ត្រី។ ប្រសិនបើដាក់សូន្យ "
-"វានឹងស្គាល់ដោយស្វ័យប្រវត្តិតាមរយៈប្រវែងសំឡេង។\n"
-"យើងសូមណែនាំឱ្យអ្នកកំណត់តម្លៃនេះ (ដោយដៃ ឬចុចលើលេខជីពចរក្នុងផ្ទាំងមើលសាកល្បង) "
-"ដើម្បីធានាថាការចាក់វិលជុំដំណើរការបានត្រឹមត្រូវ។"
-
 msgid "Bar Beats:"
 msgstr "ជីពចរក្នុងមួយវាល់:"
-
-msgid ""
-"Configure the Beats Per Bar. This used for music-aware transitions between "
-"AudioStreams."
-msgstr ""
-"កំណត់ចំនួនជីពចរក្នុងមួយវាល់។ វាត្រូវបានប្រើសម្រាប់ការផ្លាស់ប្តូរសំឡេង (AudioStreams) "
-"ឱ្យស៊ីគ្នាតាមចង្វាក់តន្ត្រី។"
-
-msgid "Music Playback:"
-msgstr "ការចាក់តន្ត្រី:"
 
 msgid "Preview:"
 msgstr "មើលសាកល្បង:"
@@ -7867,6 +7692,15 @@ msgid "(%d change)"
 msgid_plural "(%d changes)"
 msgstr[0] "(%d ការផ្លាស់ប្តូរ)"
 
+msgid "Copy Value"
+msgstr "ចម្លងតម្លៃ"
+
+msgid "Paste Value"
+msgstr "បិទភ្ចាប់តម្លៃ"
+
+msgid "Copy Property Path"
+msgstr "ចម្លងផ្លូវលក្ខណៈ"
+
 msgid "Copy Section Values"
 msgstr "ចម្លងតម្លៃផ្នែក"
 
@@ -7953,15 +7787,6 @@ msgstr "បានដក %s"
 
 msgid "Add metadata %s"
 msgstr "បន្ថែមទិន្នន័យមេតា %s"
-
-msgid "Copy Value"
-msgstr "ចម្លងតម្លៃ"
-
-msgid "Paste Value"
-msgstr "បិទភ្ចាប់តម្លៃ"
-
-msgid "Copy Property Path"
-msgstr "ចម្លងផ្លូវលក្ខណៈ"
 
 msgid "Edit Text:"
 msgstr "កែសម្រួលអត្ថបទ:"
@@ -8050,17 +7875,17 @@ msgstr "Euler បណ្តោះអាសន្ន"
 msgid "Temporary Euler %s"
 msgstr "Euler បណ្តោះអាសន្ន %s"
 
-msgid "Assign..."
-msgstr "កំណត់..."
-
-msgid "Assign Node"
-msgstr "កំណត់ណូត (Node)"
-
 msgid "Copy as Text"
 msgstr "ចម្លងជាអត្ថបទ"
 
 msgid "Show Node in Tree"
 msgstr "បង្ហាញណូត (Node) ក្នុងមែកធាង"
+
+msgid "Assign..."
+msgstr "កំណត់..."
+
+msgid "Assign Node"
+msgstr "កំណត់ណូត (Node)"
 
 msgid "Node Path"
 msgstr "ផ្លូវណូត (Node Path)"
@@ -8241,9 +8066,6 @@ msgstr "ទំហំ: %s"
 msgid "Invalid file or broken link."
 msgstr "ឯកសារមិនត្រឹមត្រូវ ឬតំណខូច។"
 
-msgid "Type: %s"
-msgstr "ប្រភេទ: %s"
-
 msgid "Dimensions: %d × %d"
 msgstr "វិមាត្រ: %d × %d"
 
@@ -8255,9 +8077,6 @@ msgstr "ប្រវែង: %0.1fs"
 
 msgid "Length: %0.3fs"
 msgstr "ប្រវែង: %0.3fs"
-
-msgid "Advanced settings are always shown when searching."
-msgstr "ការកំណត់កម្រិតខ្ពស់ តែងតែបង្ហាញនៅពេលស្វែងរក។"
 
 msgid "Event Configured"
 msgstr "ព្រឹត្តិការណ៍ត្រូវបានកំណត់"
@@ -8652,9 +8471,6 @@ msgstr "ការបើកវា នឹងបន្ថយកំណែវាទ�
 msgid "Downgrading projects is not recommended."
 msgstr "ការបន្ថយកំណែគម្រោង មិនត្រូវបានណែនាំទេ។"
 
-msgid "Unknown version"
-msgstr "កំណែមិនស្គាល់"
-
 msgid "This project uses an unknown version of Godot."
 msgstr "គម្រោងនេះប្រើកំណែ Godot ដែលមិនស្គាល់។"
 
@@ -8666,9 +8482,6 @@ msgstr "កំហុស: គម្រោងបាត់នៅក្នុងប�
 
 msgid "Toggle Favorite"
 msgstr "បិទ/បើក ការចូលចិត្ត"
-
-msgid "Open in file manager"
-msgstr "បើកនៅក្នុងកម្មវិធីគ្រប់គ្រងឯកសារ"
 
 msgid "Last edited timestamp"
 msgstr "ពេលវេលាកែសម្រួលចុងក្រោយ"
@@ -9049,9 +8862,6 @@ msgstr "កែសម្រួលជាធម្មតា"
 msgid "Edit in Recovery Mode"
 msgstr "កែសម្រួលក្នុង Recovery Mode"
 
-msgid "Backup project first"
-msgstr "Backup គម្រោងជាមុនសិន"
-
 msgid "Convert Full Project"
 msgstr "បំប្លែងគម្រោងទាំងមូល"
 
@@ -9129,9 +8939,6 @@ msgstr "រចនាប័ទ្ម"
 
 msgid "Color Preset"
 msgstr "Preset ពណ៌"
-
-msgid "Custom preset can be further configured in the editor."
-msgstr "Preset ផ្ទាល់ខ្លួនអាចត្រូវបានកំណត់បន្ថែមនៅក្នុង Editor។"
 
 msgid "Display Scale"
 msgstr "មាត្រដ្ឋានបង្ហាញ"
@@ -9367,9 +9174,6 @@ msgstr "ដាក់ពង្រាយពីចម្ងាយ"
 msgid "Project Run"
 msgstr "ដំណើរការគម្រោង"
 
-msgid "Suspend/Resume Embedded Project"
-msgstr "ផ្អាក/បន្តគម្រោងដែល Embed"
-
 msgid "Next Frame"
 msgstr "Frame បន្ទាប់"
 
@@ -9384,12 +9188,6 @@ msgstr "ហ្គេមកំពុងចាប់ផ្តើម..."
 
 msgid "Game running not embedded."
 msgstr "ហ្គេមកំពុង Run ប៉ុន្តែមិនបាន Embed ទេ។"
-
-msgid "Press play to start the game."
-msgstr "ចុច Play ដើម្បីចាប់ផ្តើមហ្គេម។"
-
-msgid "Embedding is disabled."
-msgstr "ការ Embed ត្រូវបានបិទ។"
 
 msgid "Game embedding not available on your OS."
 msgstr "ការ Embed ហ្គេមមិនមាននៅលើ OS របស់អ្នកទេ។"
@@ -9419,9 +9217,6 @@ msgstr "ការ Embed ហ្គេមមិនមាននៅពេលហ្�
 
 msgid "Game embedding not available when the game starts in fullscreen."
 msgstr "ការ Embed ហ្គេមមិនមាននៅពេលហ្គេមចាប់ផ្តើមក្នុង Fullscreen។"
-
-msgid "Game embedding not available in single window mode."
-msgstr "ការ Embed ហ្គេមមិនមានក្នុងរបៀប Single Window។"
 
 msgid "Game embedding not available when the game starts in headless mode."
 msgstr "ការ Embed ហ្គេមមិនមាននៅពេលហ្គេមចាប់ផ្តើមក្នុង Headless Mode។"
@@ -9495,18 +9290,40 @@ msgstr ""
 "ការកំណត់គម្រោងកម្រិតខ្ពស់ rendering/rendering_device/driver\n"
 "ទៅជា Driver ដែលគាំទ្រ HDR Output។"
 
-msgid "%s+Alt+RMB: Show list of all nodes at position clicked."
-msgstr "%s+Alt+RMB: បង្ហាញបញ្ជីណូត (Node) ទាំងអស់នៅទីតាំងដែលបានចុច។"
+msgid "%s+Drag: Rotate selected node around pivot."
+msgstr "%s+Drag: បង្វិលណូតដែលបានជ្រើសរើសជុំវិញ Pivot។"
+
+msgid "V: Set selected node's pivot position."
+msgstr "V: កំណត់ទីតាំង Pivot របស់ណូតដែលបានជ្រើសរើស។"
+
+msgid "Shift: Scale proportionally."
+msgstr "Shift: ផ្លាស់ប្ដូរមាត្រដ្ឋានសមាមាត្រ។"
+
+msgid "Show list of selectable nodes at position clicked."
+msgstr "បង្ហាញបញ្ជីណូត (Node) ដែលអាចជ្រើសរើសបាននៅទីតាំងដែលបានចុច។"
+
+msgid "Click to change object's pivot."
+msgstr "ចុចដើម្បីផ្លាស់ប្ដូរ Pivot របស់វត្ថុ។"
+
+msgid "Shift: Set temporary pivot."
+msgstr "Shift: កំណត់ Pivot បណ្ដោះអាសន្ន។"
+
+msgid ""
+"Click this button while holding Shift to put the temporary pivot in the "
+"center of the selected nodes."
+msgstr ""
+"ចុចប៊ូតុងនេះខណៈពេលចុច Shift ជាប់ ដើម្បីដាក់ Pivot បណ្ដោះអាសន្ននៅចំកណ្ដាលនៃណូតដែលបានជ្រើសរើស។"
+
+msgid ""
+"You can also use Pan View shortcut (Space by default) to pan in any mode."
+msgstr ""
+"អ្នកក៏អាចប្រើ Shortcut Pan View (Space ជាលំនាំដើម) ដើម្បី Pan ក្នុងរបៀបណាមួយផងដែរ។"
+
+msgid "Game"
+msgstr "ហ្គេម"
 
 msgid "Suspend"
 msgstr "ផ្អាក"
-
-msgid ""
-"Force pause at SceneTree level. Stops all processing, but you can still "
-"interact with the project."
-msgstr ""
-"បង្ខំឱ្យផ្អាកនៅកម្រិត SceneTree។ បញ្ឈប់ការ Process ទាំងអស់ ប៉ុន្តែអ្នកនៅតែអាច Interact "
-"ជាមួយគម្រោងបាន។"
 
 msgid "Change the game speed."
 msgstr "ផ្លាស់ប្តូរល្បឿនហ្គេម។"
@@ -9514,47 +9331,11 @@ msgstr "ផ្លាស់ប្តូរល្បឿនហ្គេម។"
 msgid "Speed State"
 msgstr "ស្ថានភាពល្បឿន"
 
-msgid "Reset the game speed."
-msgstr "កំណត់ល្បឿនហ្គេមឡើងវិញ។"
-
-msgid "Reset Speed"
-msgstr "កំណត់ល្បឿនឡើងវិញ"
-
 msgid "Input"
 msgstr "Input"
 
-msgid "Allow game input."
-msgstr "អនុញ្ញាតឱ្យមាន Game Input។"
-
-msgid ""
-"Disable game input and allow to select Node2Ds, Controls, and manipulate the "
-"2D camera."
-msgstr "បិទ Game Input និងអនុញ្ញាតឱ្យជ្រើសរើស Node2D, Control និងគ្រប់គ្រងកាមេរ៉ា 2D។"
-
-msgid ""
-"Disable game input and allow to select Node3Ds and manipulate the 3D camera."
-msgstr "បិទ Game Input និងអនុញ្ញាតឱ្យជ្រើសរើស Node3D និងគ្រប់គ្រងកាមេរ៉ា 3D។"
-
-msgid "Show list of selectable nodes at position clicked."
-msgstr "បង្ហាញបញ្ជីណូត (Node) ដែលអាចជ្រើសរើសបាននៅទីតាំងដែលបានចុច។"
-
-msgid "Toggle Selection Visibility"
-msgstr "បិទ/បើកការមើលឃើញនៃការជ្រើសរើស"
-
-msgid "Selection Options"
-msgstr "ជម្រើសការជ្រើសរើស"
-
-msgid "Don't Select Locked Nodes"
-msgstr "កុំជ្រើសរើសណូត (Node) ដែលចាក់សោ"
-
-msgid "Select Group Over Children"
-msgstr "ជ្រើសរើសក្រុមជំនួស Children"
-
 msgid "Override the in-game camera."
 msgstr "Override កាមេរ៉ាក្នុងហ្គេម។"
-
-msgid "Camera Override Options"
-msgstr "ជម្រើស Camera Override"
 
 msgid "Reset 2D Camera"
 msgstr "កំណត់កាមេរ៉ា 2D ឡើងវិញ"
@@ -9568,28 +9349,17 @@ msgstr "គ្រប់គ្រងក្នុងហ្គេម"
 msgid "Manipulate From Editors"
 msgstr "គ្រប់គ្រងពី Editor"
 
-msgid "Game Window Options"
-msgstr "ជម្រើស Game Window"
+msgid "Don't Select Locked Nodes"
+msgstr "កុំជ្រើសរើសណូត (Node) ដែលចាក់សោ"
 
-msgid "Embed Game on Next Play"
-msgstr "Embed ហ្គេមនៅពេល Play លើកបន្ទាប់"
-
-msgid "Make Game Workspace Floating on Next Play"
-msgstr "ធ្វើឱ្យ Game Workspace អណ្តែតនៅពេល Play លើកបន្ទាប់"
+msgid "Select Group Over Children"
+msgstr "ជ្រើសរើសក្រុមជំនួស Children"
 
 msgid "Embedded Window Sizing"
 msgstr "ការកំណត់ទំហំ Embedded Window"
 
 msgid "Fixed Size"
 msgstr "ទំហំថេរ"
-
-msgid ""
-"Embedded game size is based on project settings.\n"
-"The 'Keep Aspect' mode is used when the Game Workspace is smaller than the "
-"desired size."
-msgstr ""
-"ទំហំហ្គេមដែល Embed គឺផ្អែកលើការកំណត់គម្រោង។\n"
-"របៀប 'Keep Aspect' ត្រូវបានប្រើនៅពេល Game Workspace តូចជាងទំហំដែលចង់បាន។"
 
 msgid "Keep Aspect Ratio"
 msgstr "រក្សា Aspect Ratio"
@@ -9600,14 +9370,8 @@ msgstr "រក្សា Aspect Ratio របស់ហ្គេមដែល Embed�
 msgid "Stretch to Fit"
 msgstr "ពង្រីកឱ្យពេញ"
 
-msgid "Embedded game size stretches to fit the Game Workspace."
-msgstr "ទំហំហ្គេមដែល Embed ត្រូវបានពង្រីកឱ្យពេញ Game Workspace។"
-
 msgid "Game Workspace"
 msgstr "តំបន់ធ្វើការហ្គេម"
-
-msgid "Game"
-msgstr "ហ្គេម"
 
 msgid "Clear All"
 msgstr "សម្អាតទាំងអស់"
@@ -10036,6 +9800,10 @@ msgstr ""
 "នៃឈុតឆាក (Scene) បច្ចុប្បន្ន។"
 
 msgid ""
+"The selected scene could not be found. It may have been moved or deleted."
+msgstr "រកមិនឃើញឈុតឆាក (Scene) ដែលបានជ្រើសរើសទេ។ វាប្រហែលជាត្រូវបានផ្លាស់ទី ឬលុប។"
+
+msgid ""
 "Pin the current node.\n"
 "When enabled, the painting parent node will not change when selecting other "
 "nodes in the scene."
@@ -10047,17 +9815,8 @@ msgstr ""
 msgid "Pinned Node: %s"
 msgstr "ណូត (Node) ដែល Pin: %s"
 
-msgid ""
-"The selected scene could not be found. It may have been moved or deleted."
-msgstr "រកមិនឃើញឈុតឆាក (Scene) ដែលបានជ្រើសរើសទេ។ វាប្រហែលជាត្រូវបានផ្លាស់ទី ឬលុប។"
-
 msgid "Advanced Settings"
 msgstr "ការកំណត់កម្រិតខ្ពស់"
-
-msgid ""
-"Hold Alt while painting to temporarily switch to the previously used paint "
-"snap mode."
-msgstr "ចុច Alt ជាប់ពេលលាប ដើម្បីប្តូរទៅរបៀប Paint Snap ដែលបានប្រើមុនជាបណ្តោះអាសន្ន។"
 
 msgid "Pin Node"
 msgstr "Pin ណូត (Node)"
@@ -10185,913 +9944,6 @@ msgstr "ធ្វើបច្ចុប្បន្នភាព Preview"
 
 msgid "Settings:"
 msgstr "ការកំណត់:"
-
-msgid "Merge TileSetAtlasSource"
-msgstr "បញ្ចូល TileSetAtlasSource"
-
-msgid "%s (ID: %d)"
-msgstr "%s (ID: %d)"
-
-msgid "Atlas Merging"
-msgstr "ការបញ្ចូល Atlas"
-
-msgid "Merge (Keep original Atlases)"
-msgstr "បញ្ចូល (រក្សា Atlases ដើម)"
-
-msgid "Merge"
-msgstr "បញ្ចូល"
-
-msgid "Next Line After Column"
-msgstr "បន្ទាត់បន្ទាប់បន្ទាប់ពី Column"
-
-msgid "Please select two atlases or more."
-msgstr "សូមជ្រើសរើស Atlases ពីរ ឬច្រើនជាងនេះ។"
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: 0"
-msgstr ""
-"Source: %d\n"
-"Atlas Coordinates: %s\n"
-"Alternative: 0"
-
-msgid ""
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"Source: %d\n"
-"Atlas Coordinates: %s\n"
-"Alternative: %d"
-
-msgid "Center View"
-msgstr "ទិដ្ឋភាពកណ្តាល"
-
-msgid ""
-"The selected atlas source has no valid texture. Assign a texture in the "
-"TileSet bottom tab."
-msgstr ""
-"Atlas Source ដែលបានជ្រើសរើសគ្មាន Texture ត្រឹមត្រូវទេ។ សូមកំណត់ Texture នៅក្នុង Tab "
-"ខាងក្រោមនៃ TileSet។"
-
-msgid "Base Tiles"
-msgstr "Base Tiles (ក្បឿងគោល)"
-
-msgid "Alternative Tiles"
-msgstr "Alternative Tiles (ក្បឿងជំនួស)"
-
-msgid "Reset Polygons"
-msgstr "កំណត់ Polygons ឡើងវិញ"
-
-msgid "Clear Polygons"
-msgstr "សម្អាត Polygons"
-
-msgid "Rotate Polygons Right"
-msgstr "បង្វិល Polygons ទៅស្តាំ"
-
-msgid "Rotate Polygons Left"
-msgstr "បង្វិល Polygons ទៅឆ្វេង"
-
-msgid "Flip Polygons Horizontally"
-msgstr "ត្រឡប់ Polygons ផ្តេក"
-
-msgid "Flip Polygons Vertically"
-msgstr "ត្រឡប់ Polygons បញ្ឈរ"
-
-msgid "Edit Polygons"
-msgstr "កែសម្រួល Polygons"
-
-msgid "Expand editor"
-msgstr "ពង្រីក Editor"
-
-msgid "Add polygon tool"
-msgstr "ឧបករណ៍បន្ថែម Polygon"
-
-msgid "Edit points tool"
-msgstr "ឧបករណ៍កែសម្រួល Points"
-
-msgid "Delete points tool"
-msgstr "ឧបករណ៍លុប Points"
-
-msgid "Advanced"
-msgstr "កម្រិតខ្ពស់"
-
-msgid "Reset to default tile shape"
-msgstr "កំណត់ទៅរាង Tile លំនាំដើមឡើងវិញ"
-
-msgid "Rotate Right"
-msgstr "បង្វិលទៅស្តាំ"
-
-msgid "Rotate Left"
-msgstr "បង្វិលទៅឆ្វេង"
-
-msgid "Flip Horizontally"
-msgstr "ត្រឡប់ផ្តេក"
-
-msgid "Flip Vertically"
-msgstr "ត្រឡប់បញ្ឈរ"
-
-msgid "Toggle Grid Snap"
-msgstr "បិទ/បើក Grid Snap"
-
-msgid "Disable Snap"
-msgstr "បិទ Snap"
-
-msgid "Half-Pixel Snap"
-msgstr "Snap ពាក់កណ្តាលភីកសែល"
-
-msgid "Grid Snap"
-msgstr "Grid Snap (ស្អិតជាប់ក្រឡា)"
-
-msgid "Subdivision"
-msgstr "ការបែងចែករង"
-
-msgid "Painting Tiles Property"
-msgstr "កំពុងលាបលក្ខណៈ Tiles"
-
-msgid "Painting:"
-msgstr "កំពុងលាប:"
-
-msgid "Polygon %d"
-msgstr "Polygon %d"
-
-msgid "One Way"
-msgstr "ទិសដៅតែមួយ"
-
-msgid "One Way Margin"
-msgstr "រឹមទិសដៅតែមួយ"
-
-msgid "Linear Velocity"
-msgstr "ល្បឿនលីនេអ៊ែរ"
-
-msgid "Angular Velocity"
-msgstr "ល្បឿនមុំ"
-
-msgid "No terrains"
-msgstr "គ្មាន Terrains"
-
-msgid "No terrain"
-msgstr "គ្មាន Terrain"
-
-msgid "Painting Terrain Set"
-msgstr "កំពុងលាប Terrain Set"
-
-msgid "Painting Terrain"
-msgstr "កំពុងលាប Terrain"
-
-msgid "Pick"
-msgstr "ជ្រើសរើស"
-
-msgid "Drawing Rect:"
-msgstr "ចតុកោណគូរ:"
-
-msgid "Can't rotate patterns when using non-square tile grid."
-msgstr "មិនអាចបង្វិល Patterns បានទេ នៅពេលប្រើ Tile Grid ដែលមិនមែនជាការ៉េ។"
-
-msgid "Shift: Draw line."
-msgstr "Shift: គូរបន្ទាត់។"
-
-msgid "%s+Shift: Draw rectangle."
-msgstr "%s+Shift: គូរចតុកោណកែង។"
-
-msgid "No Texture Atlas Source (ID: %d)"
-msgstr "គ្មាន Texture Atlas Source (ID: %d)"
-
-msgid "Scene Collection Source (ID: %d)"
-msgstr "ប្រភព Scene Collection (ID: %d)"
-
-msgid "Empty Scene Collection Source (ID: %d)"
-msgstr "ប្រភព Scene Collection ទទេ (ID: %d)"
-
-msgid "Unknown Type Source (ID: %d)"
-msgstr "ប្រភពប្រភេទមិនស្គាល់ (ID: %d)"
-
-msgid "Add TileSet pattern"
-msgstr "បន្ថែម TileSet Pattern"
-
-msgid "Remove TileSet patterns"
-msgstr "លុប TileSet Patterns"
-
-msgid "Index: %d"
-msgstr "Index: %d"
-
-msgid "Tile with Invalid Scene"
-msgstr "Tile ដែលមានឈុតឆាក (Scene) មិនត្រឹមត្រូវ"
-
-msgid ""
-"The selected scene collection source has no scenes. Add scenes in the TileSet "
-"bottom tab."
-msgstr ""
-"Scene Collection Source ដែលបានជ្រើសរើសគ្មានឈុតឆាក (Scene) ទេ។ សូមបន្ថែមឈុតឆាក "
-"(Scene) នៅក្នុង Tab ខាងក្រោមនៃ TileSet។"
-
-msgid "Delete tiles"
-msgstr "លុប Tiles"
-
-msgid "Change selection"
-msgstr "ផ្លាស់ប្តូរការជ្រើសរើស"
-
-msgid "Move tiles"
-msgstr "ផ្លាស់ទី Tiles"
-
-msgid "Paint tiles"
-msgstr "លាប Tiles"
-
-msgid "Paste tiles"
-msgstr "Paste Tiles"
-
-msgid "Selection Tool"
-msgstr "ឧបករណ៍ជ្រើសរើស"
-
-msgid "Paint Tool"
-msgstr "ឧបករណ៍លាប"
-
-msgid "Line Tool"
-msgstr "ឧបករណ៍បន្ទាត់"
-
-msgid "Rect Tool"
-msgstr "ឧបករណ៍ចតុកោណកែង"
-
-msgid "Bucket Tool"
-msgstr "ឧបករណ៍ Bucket"
-
-msgid "Alternatively hold %s with other tools to pick tile."
-msgstr "ជាជម្រើសមួយទៀត ចុច %s ជាប់ជាមួយឧបករណ៍ផ្សេងទៀត ដើម្បីជ្រើសរើស Tile។"
-
-msgid "Alternatively use RMB to erase tiles."
-msgstr "ជាជម្រើសមួយទៀត ប្រើ RMB ដើម្បីលុប Tiles។"
-
-msgid "Erase"
-msgstr "លុប"
-
-msgid "Rotate Tile Left"
-msgstr "បង្វិល Tile ទៅឆ្វេង"
-
-msgid "Rotate Tile Right"
-msgstr "បង្វិល Tile ទៅស្តាំ"
-
-msgid "Flip Tile Horizontally"
-msgstr "ត្រឡប់ Tile ផ្តេក"
-
-msgid "Flip Tile Vertically"
-msgstr "ត្រឡប់ Tile បញ្ឈរ"
-
-msgid "Contiguous"
-msgstr "ជាប់គ្នា"
-
-msgid "Place Random Tile"
-msgstr "ដាក់ Tile ចៃដន្យ"
-
-msgid ""
-"Modifies the chance of painting nothing instead of a randomly selected tile."
-msgstr "កែប្រែឱកាសនៃការមិនលាបអ្វីសោះ ជំនួសឱ្យការលាប Tile ដែលបានជ្រើសរើសដោយចៃដន្យ។"
-
-msgid "Scattering:"
-msgstr "ការបាចសាច:"
-
-msgid "Tiles"
-msgstr "Tiles (ក្បឿង)"
-
-msgid ""
-"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
-"bottom panel to add one."
-msgstr ""
-"TileSet របស់ TileMap នេះមិនបានកំណត់ Tile Source ទេ។ សូមទៅកាន់ Panel ខាងក្រោមនៃ "
-"TileSet ដើម្បីបន្ថែម។"
-
-msgid "Sort sources"
-msgstr "តម្រៀបប្រភព"
-
-msgid "Sort by ID (Ascending)"
-msgstr "តម្រៀបតាម ID (ឡើង)"
-
-msgid "Sort by ID (Descending)"
-msgstr "តម្រៀបតាម ID (ចុះ)"
-
-msgid "Invalid source selected."
-msgstr "Source ដែលបានជ្រើសរើសមិនត្រឹមត្រូវទេ។"
-
-msgid "Patterns"
-msgstr "លំនាំ"
-
-msgid "Drag and drop or paste a TileMap selection here to store a pattern."
-msgstr "អូស និងទម្លាក់ ឬ Paste ការជ្រើសរើស TileMap នៅទីនេះ ដើម្បីរក្សាទុក Pattern។"
-
-msgid "Paint terrain"
-msgstr "លាប Terrain"
-
-msgid "Matches Corners and Sides"
-msgstr "ផ្គូផ្គង Corners និង Sides"
-
-msgid "Matches Corners Only"
-msgstr "ផ្គូផ្គងតែ Corners ប៉ុណ្ណោះ"
-
-msgid "Matches Sides Only"
-msgstr "ផ្គូផ្គងតែ Sides ប៉ុណ្ណោះ"
-
-msgid "Terrain Set %d (%s)"
-msgstr "Terrain Set %d (%s) (សំណុំភូមិសាស្ត្រ)"
-
-msgid ""
-"Connect mode: paints a terrain, then connects it with the surrounding tiles "
-"with the same terrain."
-msgstr ""
-"របៀប Connect: លាប Terrain បន្ទាប់មក Connect វាជាមួយ Tiles ជុំវិញដែលមាន Terrain "
-"ដូចគ្នា។"
-
-msgid ""
-"Path mode: paints a terrain, then connects it to the previous tile painted "
-"within the same stroke."
-msgstr ""
-"របៀប Path: លាប Terrain បន្ទាប់មក Connect វាទៅ Tile មុនដែលបានលាបក្នុង Stroke តែមួយ។"
-
-msgid "Terrains"
-msgstr "Terrains (ភូមិសាស្ត្រ)"
-
-msgid "No Layers"
-msgstr "គ្មាន Layers"
-
-msgid "Replace Tiles with Proxies"
-msgstr "ជំនួស Tiles ដោយ Proxies"
-
-msgid "Extract TileMap layers as individual TileMapLayer nodes"
-msgstr "Extract TileMap Layers ជាណូត (Node) TileMapLayer ដាច់ដោយឡែក"
-
-msgid "Can't edit multiple layers at once."
-msgstr "មិនអាចកែសម្រួល Layers ច្រើនក្នុងពេលតែមួយបានទេ។"
-
-msgid "The selected TileMap has no layer to edit."
-msgstr "TileMap ដែលបានជ្រើសរើសគ្មាន Layer ដើម្បីកែសម្រួលទេ។"
-
-msgid "The edited layer is disabled or invisible"
-msgstr "Layer ដែលកំពុងកែសម្រួលត្រូវបានបិទ ឬមើលមិនឃើញ"
-
-msgid ""
-"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
-"Create or load a TileSet resource in the Tile Set property in the inspector."
-msgstr ""
-"ណូត (Node) TileMap ឬ TileMapLayer ដែលកំពុងកែសម្រួលគ្មានធនធាន TileSet ទេ។\n"
-"បង្កើត ឬ Load ធនធាន TileSet នៅក្នុងលក្ខណៈ Tile Set ក្នុង Inspector។"
-
-msgid "TileMap"
-msgstr "TileMap"
-
-msgid "Open TileMap Dock"
-msgstr "បើក TileMap Dock"
-
-msgid "Select Next Tile Map Layer"
-msgstr "ជ្រើសរើស Tile Map Layer បន្ទាប់"
-
-msgid "Select Previous Tile Map Layer"
-msgstr "ជ្រើសរើស Tile Map Layer មុន"
-
-msgid "TileMap Layers"
-msgstr "TileMap Layers (ស្រទាប់ TileMap)"
-
-msgid "Select previous layer"
-msgstr "ជ្រើសរើស Layer មុន"
-
-msgid "Select next layer"
-msgstr "ជ្រើសរើស Layer បន្ទាប់"
-
-msgid "Select all TileMapLayers in scene"
-msgstr "ជ្រើសរើស TileMapLayers ទាំងអស់ក្នុងឈុតឆាក (Scene)"
-
-msgid "Highlight Selected TileMap Layer"
-msgstr "បន្លេច TileMap Layer ដែលបានជ្រើសរើស"
-
-msgid "Toggle grid visibility."
-msgstr "បិទ/បើកការមើលឃើញ Grid។"
-
-msgid "Advanced settings."
-msgstr "ការកំណត់កម្រិតខ្ពស់។"
-
-msgid "Automatically Replace Tiles with Proxies"
-msgstr "ជំនួស Tiles ដោយ Proxies ដោយស្វ័យប្រវត្តិ"
-
-msgid "Remove Tile Proxies"
-msgstr "លុប Tile Proxies"
-
-msgid "Create Alternative-level Tile Proxy"
-msgstr "បង្កើត Alternative-level Tile Proxy"
-
-msgid "Create Coords-level Tile Proxy"
-msgstr "បង្កើត Coords-level Tile Proxy"
-
-msgid "Create source-level Tile Proxy"
-msgstr "បង្កើត Source-level Tile Proxy"
-
-msgid "Delete All Invalid Tile Proxies"
-msgstr "លុប Tile Proxies ដែលមិនត្រឹមត្រូវទាំងអស់"
-
-msgid "Delete All Tile Proxies"
-msgstr "លុប Tile Proxies ទាំងអស់"
-
-msgid "Tile Proxies Management"
-msgstr "ការគ្រប់គ្រង Tile Proxies"
-
-msgid "Source-level proxies"
-msgstr "Source-level Proxies"
-
-msgid "Coords-level proxies"
-msgstr "Coords-level Proxies"
-
-msgid "Alternative-level proxies"
-msgstr "Alternative-level Proxies"
-
-msgid "Add a new tile proxy:"
-msgstr "បន្ថែម Tile Proxy ថ្មី:"
-
-msgid "From Source"
-msgstr "ពី Source"
-
-msgid "From Coords"
-msgstr "ពី Coords"
-
-msgid "From Alternative"
-msgstr "ពី Alternative"
-
-msgid "To Source"
-msgstr "ទៅ Source"
-
-msgid "To Coords"
-msgstr "ទៅ Coords"
-
-msgid "To Alternative"
-msgstr "ទៅ Alternative"
-
-msgid "Global actions:"
-msgstr "សកម្មភាព Global:"
-
-msgid "Clear Invalid"
-msgstr "សម្អាតអ្វីដែលមិនត្រឹមត្រូវ"
-
-msgid "Atlas"
-msgstr "Atlas"
-
-msgid "Base Tile"
-msgstr "Base Tile (ក្បឿងគោល)"
-
-msgid "Alternative Tile"
-msgstr "Alternative Tile (ក្បឿងជំនួស)"
-
-msgid ""
-"Selected tile:\n"
-"Source: %d\n"
-"Atlas coordinates: %s\n"
-"Alternative: %d"
-msgstr ""
-"Tile ដែលបានជ្រើសរើស:\n"
-"Source: %d\n"
-"Atlas Coordinates: %s\n"
-"Alternative: %d"
-
-msgid "Rendering"
-msgstr "ការបង្ហាញ"
-
-msgid "Texture Origin"
-msgstr "ប្រភព Texture"
-
-msgid "Modulate"
-msgstr "កែសម្រួលពណ៌"
-
-msgid "Z Index"
-msgstr "Z Index"
-
-msgid "Y Sort Origin"
-msgstr "ប្រភពតម្រៀប Y"
-
-msgid "Occlusion Layer %d"
-msgstr "Occlusion Layer %d (ស្រទាប់បិទបាំង)"
-
-msgid "Probability"
-msgstr "ប្រូបាប៊ីលីតេ"
-
-msgid "Physics"
-msgstr "រូបវិទ្យា"
-
-msgid "Physics Layer %d"
-msgstr "Physics Layer %d (ស្រទាប់រូបវិទ្យា)"
-
-msgid "No physics layers"
-msgstr "គ្មាន Physics Layers"
-
-msgid ""
-"Create and customize physics layers in the inspector of the TileSet resource."
-msgstr "បង្កើត និងកែសម្រួល Physics Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
-
-msgid "Navigation"
-msgstr "Navigation"
-
-msgid "Navigation Layer %d"
-msgstr "Navigation Layer %d (ស្រទាប់ផ្លូវ)"
-
-msgid "No navigation layers"
-msgstr "គ្មាន Navigation Layers"
-
-msgid ""
-"Create and customize navigation layers in the inspector of the TileSet "
-"resource."
-msgstr "បង្កើត និងកែសម្រួល Navigation Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
-
-msgid "Custom Data"
-msgstr "ទិន្នន័យផ្ទាល់ខ្លួន"
-
-msgid "Custom Data %d"
-msgstr "ទិន្នន័យផ្ទាល់ខ្លួន %d"
-
-msgid "No custom data layers"
-msgstr "គ្មាន Custom Data Layers"
-
-msgid ""
-"Create and customize custom data layers in the inspector of the TileSet "
-"resource."
-msgstr "បង្កើត និងកែសម្រួល Custom Data Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
-
-msgid "Select a property editor"
-msgstr "ជ្រើសរើស Property Editor"
-
-msgid ""
-"TileSet is in read-only mode. Make the resource unique to edit TileSet "
-"properties."
-msgstr ""
-"TileSet ស្ថិតក្នុង Read-only Mode។ សូមធ្វើឱ្យធនធាន Unique ដើម្បីកែសម្រួលលក្ខណៈ TileSet។"
-
-msgid "Paint properties."
-msgstr "លាបលក្ខណៈ។"
-
-msgid "Create tiles"
-msgstr "បង្កើត Tiles"
-
-msgid "Create a tile"
-msgstr "បង្កើត Tile"
-
-msgid "Remove tiles"
-msgstr "លុប Tiles"
-
-msgid "Move a tile"
-msgstr "ផ្លាស់ទី Tile"
-
-msgid "Resize a tile"
-msgstr "ផ្លាស់ប្តូរទំហំ Tile"
-
-msgid "Remove tile"
-msgstr "លុប Tile"
-
-msgid "Create tile alternatives"
-msgstr "បង្កើត Tile Alternatives"
-
-msgid "Remove Tiles Outside the Texture"
-msgstr "លុប Tiles នៅខាងក្រៅ Texture"
-
-msgid "Create tiles in non-transparent texture regions"
-msgstr "បង្កើត Tiles នៅក្នុង Texture Regions ដែលមិនថ្លា"
-
-msgid "Remove tiles in fully transparent texture regions"
-msgstr "លុប Tiles នៅក្នុង Texture Regions ដែលថ្លាទាំងស្រុង"
-
-msgid ""
-"The tile's unique identifier within this TileSet. Each tile stores its source "
-"ID, so changing one may make tiles invalid."
-msgstr ""
-"Unique Identifier របស់ Tile នៅក្នុង TileSet នេះ។ Tile នីមួយៗរក្សាទុក Source ID របស់វា "
-"ដូច្នេះការផ្លាស់ប្តូរមួយអាចធ្វើឱ្យ Tiles មិនត្រឹមត្រូវ។"
-
-msgid ""
-"The human-readable name for the atlas. Use a descriptive name here for "
-"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
-msgstr ""
-"ឈ្មោះដែលអាចអានបានសម្រាប់ Atlas។ ប្រើឈ្មោះដែលពិពណ៌នានៅទីនេះសម្រាប់គោលបំណងរៀបចំ (ដូចជា "
-"\"terrain\", \"decoration\" ជាដើម)។"
-
-msgid "The image from which the tiles will be created."
-msgstr "រូបភាពដែល Tiles នឹងត្រូវបានបង្កើតពី។"
-
-msgid ""
-"The margins on the image's edges that should not be selectable as tiles (in "
-"pixels). Increasing this can be useful if you download a tilesheet image that "
-"has margins on the edges (e.g. for attribution)."
-msgstr ""
-"Margins នៅគែមរូបភាពដែលមិនគួរជ្រើសរើសជា Tiles (គិតជា Pixels)។ "
-"ការបង្កើនវាអាចមានប្រយោជន៍ ប្រសិនបើអ្នក Download រូបភាព Tilesheet ដែលមាន Margins "
-"នៅគែម (ឧ. សម្រាប់ Attribution)។"
-
-msgid ""
-"The separation between each tile on the atlas in pixels. Increasing this can "
-"be useful if the tilesheet image you're using contains guides (such as "
-"outlines between every tile)."
-msgstr ""
-"ការបំបែករវាង Tile នីមួយៗនៅលើ Atlas គិតជា Pixels។ ការបង្កើនវាអាចមានប្រយោជន៍ "
-"ប្រសិនបើរូបភាព Tilesheet ដែលអ្នកកំពុងប្រើមាន Guides (ដូចជា Outlines រវាង Tile នីមួយៗ)។"
-
-msgid ""
-"The size of each tile on the atlas in pixels. In most cases, this should "
-"match the tile size defined in the TileMap property (although this is not "
-"strictly necessary)."
-msgstr ""
-"ទំហំនៃ Tile នីមួយៗនៅលើ Atlas គិតជា Pixels។ ក្នុងករណីភាគច្រើន វាគួរតែត្រូវនឹងទំហំ Tile "
-"ដែលបានកំណត់នៅក្នុងលក្ខណៈ TileMap (ទោះបីជាវាមិនចាំបាច់ក៏ដោយ)។"
-
-msgid ""
-"If checked, adds a 1-pixel transparent edge around each tile to prevent "
-"texture bleeding when filtering is enabled. It's recommended to leave this "
-"enabled unless you're running into rendering issues due to texture padding."
-msgstr ""
-"ប្រសិនបើបានធីក វានឹងបន្ថែមគែមថ្លា 1 Pixel នៅជុំវិញ Tile នីមួយៗ ដើម្បីការពារ Texture "
-"Bleeding នៅពេល Filtering ត្រូវបានបើក។ វាត្រូវបានណែនាំឱ្យបើកវា លើកលែងតែអ្នកជួបបញ្ហា "
-"Rendering ដោយសារ Texture Padding។"
-
-msgid ""
-"The position of the tile's top-left corner in the atlas. The position and "
-"size must be within the atlas and can't overlap another tile.\n"
-"Each painted tile has associated atlas coords, so changing this property may "
-"cause your TileMaps to not display properly."
-msgstr ""
-"ទីតាំងនៃជ្រុងខាងឆ្វេងខាងលើរបស់ Tile នៅក្នុង Atlas។ ទីតាំង និងទំហំត្រូវតែស្ថិតនៅក្នុង Atlas "
-"ហើយមិនអាចត្រួតស៊ីគ្នាជាមួយ Tile ផ្សេងទៀតបានទេ។\n"
-"Tile នីមួយៗដែលបានលាបមាន Atlas Coords ដែលទាក់ទង ដូច្នេះការផ្លាស់ប្តូរលក្ខណៈនេះអាចធ្វើឱ្យ "
-"TileMaps របស់អ្នកមិនបង្ហាញត្រឹមត្រូវ។"
-
-msgid "The unit size of the tile."
-msgstr "ទំហំ Unit របស់ Tile។"
-
-msgid ""
-"Number of columns for the animation grid. If number of columns is lower than "
-"number of frames, the animation will automatically adjust row count."
-msgstr ""
-"ចំនួន Columns សម្រាប់ Animation Grid។ ប្រសិនបើចំនួន Columns តិចជាងចំនួន Frames Animation "
-"នឹងកែសម្រួលចំនួន Rows ដោយស្វ័យប្រវត្តិ។"
-
-msgid "The space (in tiles) between each frame of the animation."
-msgstr "ចន្លោះ (គិតជា Tiles) រវាង Frame នីមួយៗនៃ Animation។"
-
-msgid "Animation speed in frames per second."
-msgstr "ល្បឿន Animation គិតជា Frames ក្នុងមួយវិនាទី។"
-
-msgid ""
-"Determines how animation will start. In \"Default\" mode all tiles start "
-"animating at the same frame. In \"Random Start Times\" mode, each tile starts "
-"animation with a random offset."
-msgstr ""
-"កំណត់របៀបដែល Animation នឹងចាប់ផ្តើម។ ក្នុងរបៀប \"Default\" Tiles ទាំងអស់ចាប់ផ្តើម "
-"Animate នៅ Frame ដូចគ្នា។ ក្នុងរបៀប \"Random Start Times\" Tile នីមួយៗចាប់ផ្តើម "
-"Animation ដោយមាន Offset ចៃដន្យ។"
-
-msgid "If [code]true[/code], the tile is horizontally flipped."
-msgstr "ប្រសិនបើ [code]true[/code] Tile ត្រូវបានត្រឡប់ផ្តេក។"
-
-msgid "If [code]true[/code], the tile is vertically flipped."
-msgstr "ប្រសិនបើ [code]true[/code] Tile ត្រូវបានត្រឡប់បញ្ឈរ។"
-
-msgid ""
-"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
-"and then flipped vertically. In practice, this means that to rotate a tile by "
-"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
-"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
-"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
-"[b]Flip V[/b] and [b]Transpose[/b]."
-msgstr ""
-"ប្រសិនបើ [code]true[/code] Tile ត្រូវបានបង្វិល 90 ដឺក្រេ [i]Counter-clockwise[/i] "
-"ហើយបន្ទាប់មកត្រឡប់បញ្ឈរ។ ក្នុងការអនុវត្ត នេះមានន័យថា ដើម្បីបង្វិល Tile 90 ដឺក្រេ Clockwise "
-"ដោយមិនត្រឡប់វា អ្នកគួរតែបើក [b]Flip H[/b] និង [b]Transpose[/b]។ ដើម្បីបង្វិល Tile 180 "
-"ដឺក្រេ Clockwise សូមបើក [b]Flip H[/b] និង [b]Flip V[/b]។ ដើម្បីបង្វិល Tile 270 ដឺក្រេ "
-"Clockwise សូមបើក [b]Flip V[/b] និង [b]Transpose[/b]។"
-
-msgid ""
-"The origin to use for drawing the tile. This can be used to visually offset "
-"the tile compared to the base tile."
-msgstr ""
-"Origin ដែលត្រូវប្រើសម្រាប់គូរ Tile។ នេះអាចត្រូវបានប្រើដើម្បី Offset Tile ជាលក្ខណៈ Visual "
-"បើធៀបនឹង Base Tile។"
-
-msgid "The color multiplier to use when rendering the tile."
-msgstr "Color Multiplier ដែលត្រូវប្រើនៅពេល Render Tile។"
-
-msgid ""
-"The material to use for this tile. This can be used to apply a different "
-"blend mode or custom shaders to a single tile."
-msgstr ""
-"Material ដែលត្រូវប្រើសម្រាប់ Tile នេះ។ នេះអាចត្រូវបានប្រើដើម្បីអនុវត្ត Blend Mode ផ្សេងគ្នា "
-"ឬ Custom Shaders ទៅ Tile តែមួយ។"
-
-msgid ""
-"The sorting order for this tile. Higher values will make the tile render in "
-"front of others on the same layer. The index is relative to the TileMap's own "
-"Z index."
-msgstr ""
-"Sorting Order សម្រាប់ Tile នេះ។ តម្លៃខ្ពស់ជាងនឹងធ្វើឱ្យ Tile Render នៅពីមុខគេនៅលើ Layer "
-"ដូចគ្នា។ Index គឺ Relative ទៅនឹង Z Index របស់ TileMap ខ្លួនឯង។"
-
-msgid ""
-"The vertical offset to use for tile sorting based on its Y coordinate (in "
-"pixels). This allows using layers as if they were on different height for top-"
-"down games. Adjusting this can help alleviate issues with sorting certain "
-"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
-"is placed on."
-msgstr ""
-"Vertical Offset ដែលត្រូវប្រើសម្រាប់ Tile Sorting ផ្អែកលើ Y Coordinate របស់វា (គិតជា "
-"Pixels)។ នេះអនុញ្ញាតឱ្យប្រើ Layers ហាក់ដូចជាវានៅកម្ពស់ខុសគ្នាសម្រាប់ហ្គេម Top-down។ "
-"ការកែសម្រួលវាអាចជួយកាត់បន្ថយបញ្ហាក្នុងការ Sort Tiles មួយចំនួន។ មានប្រសិទ្ធភាពតែប្រសិនបើ Y "
-"Sort Enabled គឺ True នៅលើ TileMap Layer ដែល Tile ត្រូវបានដាក់។"
-
-msgid ""
-"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
-"will not be used in terrains."
-msgstr ""
-"Index នៃ Terrain Set ដែល Tile នេះជាកម្មសិទ្ធិ។ [code]-1[/code] "
-"មានន័យថាវានឹងមិនត្រូវបានប្រើក្នុង Terrains ទេ។"
-
-msgid ""
-"The index of the terrain inside the terrain set this tile belongs to. "
-"[code]-1[/code] means it will not be used in terrains."
-msgstr ""
-"Index នៃ Terrain នៅក្នុង Terrain Set ដែល Tile នេះជាកម្មសិទ្ធិ។ [code]-1[/code] "
-"មានន័យថាវានឹងមិនត្រូវបានប្រើក្នុង Terrains ទេ។"
-
-msgid ""
-"The relative probability of this tile appearing when painting with \"Place "
-"Random Tile\" enabled."
-msgstr ""
-"Relative Probability ដែល Tile នេះនឹងលេចឡើងនៅពេលលាបដោយបើក \"Place Random Tile\"។"
-
-msgid ""
-"The current atlas source has tiles outside the texture.\n"
-"You can clear it using \"%s\" option in the 3 dots menu."
-msgstr ""
-"Atlas Source បច្ចុប្បន្នមាន Tiles នៅខាងក្រៅ Texture។\n"
-"អ្នកអាចសម្អាតវាដោយប្រើជម្រើស \"%s\" នៅក្នុងម៉ឺនុយ 3 ចំណុច។"
-
-msgid "Setup"
-msgstr "Setup"
-
-msgid ""
-"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
-"control for rectangle editing)."
-msgstr ""
-"Atlas Setup។ ឧបករណ៍បន្ថែម/លុប Tiles (ប្រើគ្រាប់ចុច Shift ដើម្បីបង្កើត Tiles ធំ, Control "
-"សម្រាប់ការកែសម្រួល Rectangle)។"
-
-msgid "Select tiles."
-msgstr "ជ្រើសរើស Tiles។"
-
-msgid "Paint"
-msgstr "លាប"
-
-msgid ""
-"No tiles selected.\n"
-"Select one or more tiles from the palette to edit its properties."
-msgstr ""
-"មិនបានជ្រើសរើស Tiles ទេ។\n"
-"ជ្រើសរើស Tile មួយ ឬច្រើនពី Palette ដើម្បីកែសម្រួលលក្ខណៈរបស់វា។"
-
-msgid "Paint Properties:"
-msgstr "លក្ខណៈលាប:"
-
-msgid "Create Tiles in Non-Transparent Texture Regions"
-msgstr "បង្កើត Tiles នៅក្នុង Texture Regions ដែលមិនថ្លា"
-
-msgid "Remove Tiles in Fully Transparent Texture Regions"
-msgstr "លុប Tiles នៅក្នុង Texture Regions ដែលថ្លាទាំងស្រុង"
-
-msgid "Create an Alternative Tile"
-msgstr "បង្កើត Alternative Tile"
-
-msgid "Create a Tile"
-msgstr "បង្កើត Tile"
-
-msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
-msgstr "បង្កើត Tiles ដោយស្វ័យប្រវត្តិនៅក្នុង Texture Regions ដែលមិនថ្លាឬ?"
-
-msgid ""
-"The atlas's texture was modified.\n"
-"Would you like to automatically create tiles in the atlas?"
-msgstr ""
-"Texture របស់ Atlas ត្រូវបានកែប្រែ។\n"
-"តើអ្នកចង់បង្កើត Tiles នៅក្នុង Atlas ដោយស្វ័យប្រវត្តិឬ?"
-
-msgid "Yes"
-msgstr "បាទ/ចាស"
-
-msgid "No"
-msgstr "ទេ"
-
-msgid "Invalid texture selected."
-msgstr "Texture ដែលបានជ្រើសរើសមិនត្រឹមត្រូវទេ។"
-
-msgid "Add a new atlas source"
-msgstr "បន្ថែម Atlas Source ថ្មី"
-
-msgid "Remove source"
-msgstr "លុប Source"
-
-msgid "Add atlas source"
-msgstr "បន្ថែម Atlas Source"
-
-msgid "TileSet"
-msgstr "TileSet"
-
-msgid "Open TileSet Dock"
-msgstr "បើក TileSet Dock"
-
-msgid "Tile Sources"
-msgstr "ប្រភព Tile"
-
-msgid "Sort Sources"
-msgstr "តម្រៀបប្រភព"
-
-msgid "A palette of tiles made from a texture."
-msgstr "Palette នៃ Tiles ដែលធ្វើពី Texture។"
-
-msgid "Scenes Collection"
-msgstr "ការប្រមូលផ្តុំ Scene"
-
-msgid "A collection of scenes that can be instantiated and placed as tiles."
-msgstr "Collection នៃឈុតឆាក (Scene) ដែលអាចត្រូវបាន Instantiate និងដាក់ជា Tiles។"
-
-msgid "Open Atlas Merging Tool"
-msgstr "បើកឧបករណ៍បញ្ចូល Atlas"
-
-msgid "Manage Tile Proxies"
-msgstr "គ្រប់គ្រង Tile Proxies"
-
-msgid ""
-"No TileSet source selected. Select or create a TileSet source.\n"
-"You can create a new source by using the Add button on the left or by "
-"dropping a tileset texture onto the source list."
-msgstr ""
-"មិនបានជ្រើសរើស TileSet Source ទេ។ សូមជ្រើសរើស ឬបង្កើត TileSet Source។\n"
-"អ្នកអាចបង្កើត Source ថ្មីដោយប្រើប៊ូតុង Add នៅខាងឆ្វេង ឬដោយទម្លាក់ Tileset Texture "
-"ទៅលើបញ្ជី Source។"
-
-msgid "Add new patterns in the TileMap editing mode."
-msgstr "បន្ថែម Patterns ថ្មីក្នុងរបៀបកែសម្រួល TileMap។"
-
-msgid ""
-"Warning: Modifying a source ID will result in all TileMaps using that source "
-"to reference an invalid source instead. This may result in unexpected data "
-"loss. Change this ID carefully."
-msgstr ""
-"ការព្រមាន: ការកែប្រែ Source ID នឹងធ្វើឱ្យ TileMaps ទាំងអស់ដែលប្រើ Source នោះ "
-"Reference ទៅ Source ដែលមិនត្រឹមត្រូវជំនួសវិញ។ នេះអាចបណ្តាលឱ្យបាត់បង់ទិន្នន័យដោយមិនរំពឹងទុក។ "
-"សូមផ្លាស់ប្តូរ ID នេះដោយប្រុងប្រយ័ត្ន។"
-
-msgid "Add a Scene Tile"
-msgstr "បន្ថែម Scene Tile"
-
-msgid "Remove a Scene Tile"
-msgstr "លុប Scene Tile"
-
-msgid "Drag and drop scenes here or use the Add button."
-msgstr "អូស និងទម្លាក់ឈុតឆាក (Scene) នៅទីនេះ ឬប្រើប៊ូតុង Add។"
-
-msgid ""
-"The human-readable name for the scene collection. Use a descriptive name here "
-"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
-msgstr ""
-"ឈ្មោះដែលអាចអានបានសម្រាប់ Scene Collection។ ប្រើឈ្មោះដែលពិពណ៌នានៅទីនេះសម្រាប់គោលបំណងរៀបចំ "
-"(ដូចជា \"obstacles\", \"decoration\" ជាដើម)។"
-
-msgid ""
-"ID of the scene tile in the collection. Each painted tile has associated ID, "
-"so changing this property may cause your TileMaps to not display properly."
-msgstr ""
-"ID នៃ Scene Tile នៅក្នុង Collection។ Tile នីមួយៗដែលបានលាបមាន ID ដែលទាក់ទង "
-"ដូច្នេះការផ្លាស់ប្តូរលក្ខណៈនេះអាចធ្វើឱ្យ TileMaps របស់អ្នកមិនបង្ហាញត្រឹមត្រូវ។"
-
-msgid "Absolute path to the scene associated with this tile."
-msgstr "Absolute Path ទៅឈុតឆាក (Scene) ដែលទាក់ទងនឹង Tile នេះ។"
-
-msgid ""
-"If [code]true[/code], a placeholder marker will be displayed on top of the "
-"scene's preview. The marker is displayed anyway if the scene has no valid "
-"preview."
-msgstr ""
-"ប្រសិនបើ [code]true[/code] Placeholder Marker នឹងត្រូវបានបង្ហាញនៅពីលើ Preview "
-"របស់ឈុតឆាក (Scene)។ Marker នឹងត្រូវបានបង្ហាញដដែល ប្រសិនបើឈុតឆាក (Scene) គ្មាន Preview "
-"ត្រឹមត្រូវ។"
-
-msgid "Scenes collection properties:"
-msgstr "លក្ខណៈ Scenes Collection:"
-
-msgid "Tile properties:"
-msgstr "លក្ខណៈ Tile:"
-
-msgid "Eraser Tool"
-msgstr "ឧបករណ៍លុប"
-
-msgid "Picker Tool"
-msgstr "ឧបករណ៍ជ្រើសរើស"
-
-msgid ""
-"Source ID: %d\n"
-"Texture path: %s"
-msgstr ""
-"Source ID: %d\n"
-"Texture Path: %s"
-
-msgid "Source ID: %d"
-msgstr "Source ID: %d"
 
 msgid "Bone Picker:"
 msgstr "កម្មវិធីជ្រើសរើសឆ្អឹង:"
@@ -11683,53 +10535,6 @@ msgid "Filter Meshes"
 msgstr "ច្រោះ Meshes"
 
 msgid ""
-"The item's name, shown in the editor. It can also be used to look up the item "
-"later using [method MeshLibrary.find_item_by_name]."
-msgstr ""
-"ឈ្មោះរបស់ធាតុ ដែលបង្ហាញក្នុង editor។ អ្នកក៏អាចប្រើវាដើម្បីស្វែងរកធាតុនោះនៅពេលក្រោយ ដោយប្រើ "
-"[method MeshLibrary.find_item_by_name] ផងដែរ។"
-
-msgid ""
-"The item's mesh. Used by other parts of the engine (e.g. [GridMap], which "
-"displays them in a 3D tile)."
-msgstr ""
-"Mesh របស់ធាតុ។ ត្រូវបានប្រើដោយផ្នែកផ្សេងៗនៃ engine (ឧទាហរណ៍ [GridMap] ដែលបង្ហាញវានៅក្នុង "
-"3D tile)។"
-
-msgid "The transform to apply to the item's mesh."
-msgstr "Transform ដែលត្រូវអនុវត្តលើ mesh របស់ធាតុ។"
-
-msgid ""
-"The shadow casting mode used by the item's mesh. See [enum "
-"RenderingServer.ShadowCastingSetting]."
-msgstr ""
-"របៀបបង្កើតស្រមោលដែលប្រើដោយ mesh របស់ធាតុ។ សូមមើល [enum "
-"RenderingServer.ShadowCastingSetting]។"
-
-msgid ""
-"The item's collision shapes.\n"
-"The array should consist of [Shape3D] objects, each followed by a "
-"[Transform3D] that will be applied to it. For shapes that should not have a "
-"transform, use [constant Transform3D.IDENTITY]."
-msgstr ""
-"រាងប៉ះទង្គិចរបស់ធាតុ។\n"
-"Array គួរតែមានវត្ថុ [Shape3D] ហើយតាមពីក្រោយនីមួយៗដោយ [Transform3D] "
-"ដែលនឹងត្រូវអនុវត្តលើវា។ សម្រាប់រាងដែលមិនគួរមាន transform សូមប្រើ [constant "
-"Transform3D.IDENTITY]។"
-
-msgid "The item's navigation mesh."
-msgstr "Navigation mesh របស់ធាតុ។"
-
-msgid "The transform to apply to the item's navigation mesh."
-msgstr "Transform ដែលត្រូវអនុវត្តលើ navigation mesh របស់ធាតុ។"
-
-msgid "The item's navigation layers bitmask."
-msgstr "Bitmask នៃ navigation layers របស់ធាតុ។"
-
-msgid "The texture to use as the item's preview icon in the editor."
-msgstr "Texture ដែលត្រូវប្រើជារូបតំណាង preview របស់ធាតុនៅក្នុង editor។"
-
-msgid ""
 "No items found inside the MeshLibrary.\n"
 "You can add some by using the Add button on the left, or by importing them "
 "from a scene file via the Import menu."
@@ -11810,14 +10615,508 @@ msgstr "បំពេញ"
 msgid "Unnamed Gizmo"
 msgstr "Gizmo គ្មានឈ្មោះ"
 
-msgid "Transform Aborted."
-msgstr "Transform ត្រូវបានបោះបង់។"
+msgid ""
+"Hold %s to highlight a vertex on the currently selected node,\n"
+"then drag to move the node and snap it to vertices on neighboring nodes.\n"
+"\n"
+"For nodes without a vertex-based representation,\n"
+"Snap Origin to Vertex is always used instead."
+msgstr ""
+"ចុច %s ជាប់ ដើម្បីបន្លេច Vertex នៅលើណូតដែលកំពុងជ្រើសរើស\n"
+"បន្ទាប់មកអូសដើម្បីផ្លាស់ទីណូត និង Snap វាទៅ Vertices នៅលើណូតជិតខាង។\n"
+"\n"
+"សម្រាប់ណូតដែលគ្មានតំណាងផ្អែកលើ Vertex\n"
+"Snap Origin to Vertex នឹងត្រូវបានប្រើជំនួសវិញជានិច្ច។"
+
+msgid ""
+"Hold %s to highlight another node's vertex,\n"
+"then click to teleport the selected node to the highlighted vertex."
+msgstr ""
+"ចុច %s ជាប់ ដើម្បីបន្លេច Vertex របស់ណូតផ្សេងទៀត\n"
+"បន្ទាប់មកចុចដើម្បី Teleport ណូតដែលបានជ្រើសរើសទៅកាន់ Vertex ដែលបានបន្លេច។"
+
+msgid ""
+"Snap to vertices of visual meshes.\n"
+"Hold Shift while vertex snapping to temporarily snap to collision shapes "
+"instead."
+msgstr ""
+"Snap ទៅ Vertices នៃ Visual Meshes។\n"
+"ចុច Shift ជាប់ពេល Vertex Snapping ដើម្បី Snap ទៅ Collision Shapes "
+"ជាបណ្ដោះអាសន្នជំនួសវិញ។"
+
+msgid ""
+"Snap to vertices of collision shapes.\n"
+"Hold Shift while vertex snapping to temporarily snap to mesh vertices instead."
+msgstr ""
+"Snap ទៅ Vertices នៃ Collision Shapes។\n"
+"ចុច Shift ជាប់ពេល Vertex Snapping ដើម្បី Snap ទៅ Mesh Vertices ជាបណ្ដោះអាសន្នជំនួសវិញ។"
+
+msgid "XForm Dialog"
+msgstr "ផ្ទាំង XForm"
+
+msgid "Lock Selected"
+msgstr "ចាក់សោការជ្រើសរើស"
+
+msgid "Unlock Selected"
+msgstr "ដោះសោការជ្រើសរើស"
+
+msgid "Group Selected"
+msgstr "ដាក់ជាក្រុមការជ្រើសរើស"
+
+msgid "Ungroup Selected"
+msgstr "ដកចេញពីក្រុមការជ្រើសរើស"
+
+msgid ""
+"Click to toggle between visibility states.\n"
+"\n"
+"Open eye: Gizmo is visible.\n"
+"Closed eye: Gizmo is hidden.\n"
+"Half-open eye: Gizmo is also visible through opaque surfaces (\"x-ray\")."
+msgstr ""
+"ចុចដើម្បីបិទ/បើកស្ថានភាពមើលឃើញ។\n"
+"\n"
+"ភ្នែកបើក: Gizmo មើលឃើញ។\n"
+"ភ្នែកបិទ: Gizmo ត្រូវបានលាក់។\n"
+"ភ្នែកបើកពាក់កណ្ដាល: Gizmo ក៏មើលឃើញតាមរយៈផ្ទៃដែលមើលមិនធ្លុះផងដែរ (\"x-ray\")។"
+
+msgid "Snap Nodes to Floor"
+msgstr "Snap ណូត (Node) ទៅកម្រាល"
+
+msgid "Couldn't find a solid floor to snap the selection to."
+msgstr "រកមិនឃើញកម្រាលរឹងដើម្បី Snap ការជ្រើសរើសទេ។"
+
+msgid "Add Preview Sun to Scene"
+msgstr "បន្ថែម Preview Sun ទៅឈុតឆាក (Scene)"
+
+msgid "Add Preview Environment to Scene"
+msgstr "បន្ថែម Preview Environment ទៅឈុតឆាក (Scene)"
+
+msgid "%s+Drag: Use snap."
+msgstr "%s+Drag: ប្រើ Snap។"
+
+msgid "LMB+Drag: Measure the distance between two points in 3D space."
+msgstr "LMB+Drag: វាស់ចម្ងាយរវាងចំណុចពីរក្នុងលំហ 3D។"
+
+msgid "Shift+LMB+Drag: Show component measurements."
+msgstr "Shift+LMB+Drag: បង្ហាញការវាស់វែង Component។"
+
+msgid ""
+"Scene contains\n"
+"DirectionalLight3D.\n"
+"Preview disabled."
+msgstr ""
+"ឈុតឆាកមាន \n"
+"DirectionalLight3D។\n"
+"បានបិទ Preview។"
+
+msgid "Preview disabled."
+msgstr "បានបិទ Preview។"
+
+msgid ""
+"Scene contains\n"
+"WorldEnvironment.\n"
+"Preview disabled."
+msgstr ""
+"ឈុតឆាកមាន \n"
+"WorldEnvironment។\n"
+"បានបិទ Preview។"
+
+msgid "Set Preview Sun Direction"
+msgstr "កំណត់ទិសដៅ Preview Sun"
+
+msgid "Set Preview Sun Altitude"
+msgstr "កំណត់កម្ពស់ Preview Sun"
+
+msgid "Set Preview Sun Azimuth"
+msgstr "កំណត់ Azimuth Preview Sun"
+
+msgid "Set Preview Sun Color"
+msgstr "កំណត់ពណ៌ Preview Sun"
+
+msgid "Set Preview Sun Energy"
+msgstr "កំណត់ថាមពល Preview Sun"
+
+msgid "Set Preview Sun Max Shadow Distance"
+msgstr "កំណត់ចម្ងាយស្រមោលអតិបរមា Preview Sun"
+
+msgid "Set Preview Environment Sky Color"
+msgstr "កំណត់ពណ៌មេឃ Preview Environment"
+
+msgid "Set Preview Environment Ground Color"
+msgstr "កំណត់ពណ៌ដី Preview Environment"
+
+msgid "Set Preview Environment Energy"
+msgstr "កំណត់ថាមពល Preview Environment"
+
+msgid "Set Preview Environment Ambient Occlusion"
+msgstr "កំណត់ Ambient Occlusion Preview Environment"
+
+msgid "Set Preview Environment Glow"
+msgstr "កំណត់ Glow Preview Environment"
+
+msgid "Set Preview Environment Tonemap"
+msgstr "កំណត់ Tonemap Preview Environment"
+
+msgid "Set Preview Environment Global Illumination"
+msgstr "កំណត់ Global Illumination Preview Environment"
+
+msgid "Transform Mode"
+msgstr "របៀប Transform"
+
+msgid "Move Mode"
+msgstr "របៀបផ្លាស់ទី"
+
+msgid "Rotate Mode"
+msgstr "របៀបបង្វិល"
+
+msgid "Scale Mode"
+msgstr "របៀបផ្លាស់ប្តូរមាត្រដ្ឋាន"
+
+msgid "Select Mode"
+msgstr "របៀបជ្រើសរើស"
+
+msgid "Show List of Selectable Nodes"
+msgstr "បង្ហាញបញ្ជីណូត (Node) ដែលអាចជ្រើសរើសបាន"
+
+msgid "Ruler Mode"
+msgstr "របៀបបន្ទាត់"
+
+msgid "Lock selected node, preventing selection and movement."
+msgstr "ចាក់សោណូតដែលបានជ្រើសរើស ដើម្បីការពារការជ្រើសរើស និងការផ្លាស់ទី។"
+
+msgid "Lock"
+msgstr "ចាក់សោ"
+
+msgid "Unlock selected node, allowing selection and movement."
+msgstr "ដោះសោណូតដែលបានជ្រើសរើស ដើម្បីអនុញ្ញាតឱ្យជ្រើសរើស និងផ្លាស់ទី។"
+
+msgid "Unlock"
+msgstr "ដោះសោ"
+
+msgid ""
+"Groups the selected node with its children. This selects the parent when any "
+"child node is clicked in 2D and 3D view."
+msgstr ""
+"ដាក់ណូតដែលបានជ្រើសរើសជាក្រុមជាមួយ Children របស់វា។ វានឹងជ្រើសរើស Parent នៅពេលចុចលើ "
+"Child Node ណាមួយក្នុងទិដ្ឋភាព 2D និង 3D។"
+
+msgid "Group"
+msgstr "ដាក់ជាក្រុម"
+
+msgid ""
+"Ungroups the selected node from its children. Child nodes will be individual "
+"items in 2D and 3D view."
+msgstr ""
+"ដកណូតដែលបានជ្រើសរើសចេញពីក្រុម Children របស់វា។ Child Nodes "
+"នឹងក្លាយជាធាតុដាច់ដោយឡែកក្នុងទិដ្ឋភាព 2D និង 3D។"
+
+msgid "Ungroup"
+msgstr "ដកចេញពីក្រុម"
+
+msgid "Use Local Space"
+msgstr "ប្រើ Local Space"
+
+msgid "Use Trackball"
+msgstr "ប្រើ Trackball"
+
+msgid "Preserve Children Transform"
+msgstr "រក្សា Transform របស់ Children"
+
+msgid ""
+"When enabled, transforming a node will preserve the global transform of its "
+"children.\n"
+"This also applies when editing transform properties in the Inspector."
+msgstr ""
+"នៅពេលបើក ការ Transform ណូតនឹងរក្សា Global Transform របស់ Children របស់វា។\n"
+"វាក៏អនុវត្តផងដែរនៅពេលកែសម្រួលលក្ខណៈ Transform ក្នុង Inspector។"
+
+msgid "Use Snap"
+msgstr "ប្រើ Snap"
+
+msgid "Snap Vertex to Vertex"
+msgstr "Snap Vertex ទៅ Vertex"
+
+msgid "Snap Origin to Vertex"
+msgstr "Snap Origin ទៅ Vertex"
+
+msgid "Snap to Mesh Vertices"
+msgstr "Snap ទៅ Mesh Vertices"
+
+msgid "Snap to Collision Vertices"
+msgstr "Snap ទៅ Collision Vertices"
+
+msgid "Configure Snap..."
+msgstr "កំណត់ Snap..."
+
+msgid ""
+"Toggle preview sunlight.\n"
+"If a DirectionalLight3D node is added to the scene, preview sunlight is "
+"disabled."
+msgstr ""
+"បិទ/បើក Preview Sunlight។\n"
+"ប្រសិនបើណូត DirectionalLight3D ត្រូវបានបន្ថែមទៅឈុតឆាក Preview Sunlight នឹងត្រូវបានបិទ។"
+
+msgid "Toggle preview sunlight."
+msgstr "បិទ/បើក Preview Sunlight។"
+
+msgid ""
+"Toggle preview environment.\n"
+"If a WorldEnvironment node is added to the scene, preview environment is "
+"disabled."
+msgstr ""
+"បិទ/បើក Preview Environment។\n"
+"ប្រសិនបើណូត WorldEnvironment ត្រូវបានបន្ថែមទៅឈុតឆាក Preview Environment នឹងត្រូវបានបិទ។"
+
+msgid "Toggle preview environment."
+msgstr "បិទ/បើក Preview Environment។"
+
+msgid "Edit Sun and Environment settings."
+msgstr "កែសម្រួលការកំណត់ Sun និង Environment។"
+
+msgid "Bottom View"
+msgstr "ទិដ្ឋភាពខាងក្រោម"
+
+msgid "Top View"
+msgstr "ទិដ្ឋភាពខាងលើ"
+
+msgid "Rear View"
+msgstr "ទិដ្ឋភាពខាងក្រោយ"
+
+msgid "Front View"
+msgstr "ទិដ្ឋភាពខាងមុខ"
+
+msgid "Left View"
+msgstr "ទិដ្ឋភាពខាងឆ្វេង"
+
+msgid "Right View"
+msgstr "ទិដ្ឋភាពខាងស្តាំ"
+
+msgid "Orbit View Down"
+msgstr "Orbit View ចុះក្រោម"
+
+msgid "Orbit View Left"
+msgstr "Orbit View ទៅឆ្វេង"
+
+msgid "Orbit View Right"
+msgstr "Orbit View ទៅស្តាំ"
+
+msgid "Orbit View Up"
+msgstr "Orbit View ឡើងលើ"
+
+msgid "Orbit View 180"
+msgstr "ទិដ្ឋភាព Orbit 180"
+
+msgid "Switch Perspective/Orthogonal View"
+msgstr "ប្តូរទិដ្ឋភាព Perspective/Orthogonal"
+
+msgid "Insert Animation Key"
+msgstr "បញ្ចូល Animation Key"
+
+msgid "Focus Origin"
+msgstr "ផ្ដោតលើ Origin"
+
+msgid "Focus Selection"
+msgstr "ផ្ដោតលើការជ្រើសរើស"
+
+msgid "Align Transform with View"
+msgstr "តម្រង់ Transform ជាមួយទិដ្ឋភាព"
+
+msgid "Align Rotation with View"
+msgstr "តម្រង់ការបង្វិលជាមួយទិដ្ឋភាព"
+
+msgid "Toggle Freelook"
+msgstr "បិទ/បើក Freelook"
+
+msgid "Decrease Field of View"
+msgstr "បន្ថយ Field of View"
+
+msgid "Increase Field of View"
+msgstr "បង្កើន Field of View"
+
+msgid "Reset Field of View to Default"
+msgstr "កំណត់ Field of View ទៅលំនាំដើម"
+
+msgid "Transform"
+msgstr "Transform (ការផ្លាស់ប្តូរ)"
+
+msgid "Snap Object to Floor"
+msgstr "Snap វត្ថុទៅកម្រាល"
+
+msgid "Transform Dialog..."
+msgstr "ប្រអប់បម្លែង..."
 
 msgid "Vertex Snap"
 msgstr "Snap Vertex"
 
-msgid "Vertex Snap Canceled."
-msgstr "Vertex Snap ត្រូវបានបោះបង់។"
+msgid "View"
+msgstr "មើល"
+
+msgid "1 Viewport"
+msgstr "1 Viewport (ផ្ទៃមើល ១)"
+
+msgid "2 Viewports"
+msgstr "2 Viewports (ផ្ទៃមើល ២)"
+
+msgid "2 Viewports (Alt)"
+msgstr "2 Viewports (Alt) (ផ្ទៃមើល ២ ជម្រើស)"
+
+msgid "3 Viewports"
+msgstr "3 Viewports (ផ្ទៃមើល ៣)"
+
+msgid "3 Viewports (Alt)"
+msgstr "3 Viewports (Alt) (ផ្ទៃមើល ៣ ជម្រើស)"
+
+msgid "4 Viewports"
+msgstr "4 Viewports (ផ្ទៃមើល ៤)"
+
+msgid "Gizmos"
+msgstr "Gizmos (ឧបករណ៍ជំនួយ)"
+
+msgid "View Origin"
+msgstr "មើល Origin"
+
+msgid "View Grid"
+msgstr "មើល Grid"
+
+msgid "Preview Translation"
+msgstr "មើលការបកប្រែជាមុន"
+
+msgid "Settings..."
+msgstr "ការកំណត់..."
+
+msgid "Snap Settings"
+msgstr "ការកំណត់ Snap"
+
+msgid "Translate Snap"
+msgstr "Translate Snap (ការកំណត់ជំហានផ្លាស់ទី)"
+
+msgid "Translate Snap:"
+msgstr "Translate Snap (ការកំណត់ជំហានផ្លាស់ទី):"
+
+msgid "Rotate Snap"
+msgstr "Rotate Snap (ការកំណត់ជំហ៊ានបង្វិល)"
+
+msgid "Rotate Snap:"
+msgstr "Rotate Snap (ការកំណត់ជំហ៊ានបង្វិល):"
+
+msgid "Scale Snap"
+msgstr "Scale Snap (ការកំណត់ជំហ៊ានពង្រីក)"
+
+msgid "Scale Snap:"
+msgstr "Scale Snap (ការកំណត់ជំហ៊ានពង្រីក) :"
+
+msgid "Viewport Settings"
+msgstr "ការកំណត់ Viewport"
+
+msgid ""
+"FOV is defined as a vertical value, as the editor camera always uses the Keep "
+"Height aspect mode."
+msgstr ""
+"FOV ត្រូវបានកំណត់ជាតម្លៃបញ្ឈរ ព្រោះកាមេរ៉ា Editor តែងតែប្រើរបៀប Keep Height Aspect។"
+
+msgid "Perspective VFOV (deg.):"
+msgstr "Perspective VFOV (deg.) (មុំមើលបញ្ឈរ):"
+
+msgid "View Z-Near:"
+msgstr "View Z-Near (ចម្ងាយ Z ជិត):"
+
+msgid "View Z-Far:"
+msgstr "View Z-Far:"
+
+msgid "Transform Change"
+msgstr "ការផ្លាស់ប្តូរ Transform"
+
+msgid "Translate:"
+msgstr "ផ្លាស់ទី:"
+
+msgid "Rotate (deg.):"
+msgstr "បង្វិល (deg.):"
+
+msgid "Scale (ratio):"
+msgstr "មាត្រដ្ឋាន (ratio):"
+
+msgid "Transform Type"
+msgstr "ប្រភេទ Transform"
+
+msgid "Pre"
+msgstr "Pre"
+
+msgid "Post"
+msgstr "Post"
+
+msgid "Preview Sun"
+msgstr "មើលព្រះអាទិត្យជាមុន"
+
+msgid "Sun Direction"
+msgstr "ទិសដៅ Sun"
+
+msgid "Angular Altitude"
+msgstr "កម្ពស់មុំ"
+
+msgid "Azimuth"
+msgstr "អាស៊ីមុត"
+
+msgid "Sun Color"
+msgstr "ពណ៌ Sun"
+
+msgid "Sun Energy"
+msgstr "ថាមពល Sun"
+
+msgid "Shadow Max Distance"
+msgstr "ចម្ងាយស្រមោលអតិបរមា"
+
+msgid "Add Sun to Scene"
+msgstr "បន្ថែម Sun ទៅឈុតឆាក (Scene)"
+
+msgid ""
+"Adds a DirectionalLight3D node matching the preview sun settings to the "
+"current scene.\n"
+"Hold Shift while clicking to also add the preview environment to the current "
+"scene."
+msgstr ""
+"បន្ថែមណូត DirectionalLight3D ដែលត្រូវនឹងការកំណត់ Preview Sun ទៅឈុតឆាកបច្ចុប្បន្ន។\n"
+"ចុច Shift ជាប់ពេលចុច ដើម្បីបន្ថែម Preview Environment ទៅឈុតឆាកបច្ចុប្បន្នផងដែរ។"
+
+msgid "Preview Environment"
+msgstr "មើល Environment ជាមុន"
+
+msgid "Sky Color"
+msgstr "ពណ៌មេឃ"
+
+msgid "Ground Color"
+msgstr "ពណ៌ដី"
+
+msgid "Sky Energy"
+msgstr "ថាមពលមេឃ"
+
+msgid "AO"
+msgstr "AO"
+
+msgid "Glow"
+msgstr "Glow (ពន្លឺភ្លឺផ្លេក)"
+
+msgid "Tonemap"
+msgstr "Tonemap (ការកែតម្រូវពណ៌)"
+
+msgid "GI"
+msgstr "GI"
+
+msgid "Post Process"
+msgstr "Post Process"
+
+msgid "Add Environment to Scene"
+msgstr "បន្ថែម Environment ទៅឈុតឆាក (Scene)"
+
+msgid ""
+"Adds a WorldEnvironment node matching the preview environment settings to the "
+"current scene.\n"
+"Hold Shift while clicking to also add the preview sun to the current scene."
+msgstr ""
+"បន្ថែមណូត WorldEnvironment ដែលត្រូវនឹងការកំណត់ Preview Environment ទៅឈុតឆាកបច្ចុប្បន្ន។\n"
+"ចុច Shift ជាប់ពេលចុច ដើម្បីបន្ថែម Preview Sun ទៅឈុតឆាកបច្ចុប្បន្នផងដែរ។"
+
+msgid "Transform Aborted."
+msgstr "Transform ត្រូវបានបោះបង់។"
 
 msgid "Reset Transform"
 msgstr "កំណត់ Transform ឡើងវិញ"
@@ -11921,12 +11220,6 @@ msgstr "ទិដ្ឋភាពខាងមុខ។"
 msgid "Rear View."
 msgstr "ទិដ្ឋភាពខាងក្រោយ។"
 
-msgid "Align Transform with View"
-msgstr "តម្រង់ Transform ជាមួយទិដ្ឋភាព"
-
-msgid "Align Rotation with View"
-msgstr "តម្រង់ការបង្វិលជាមួយទិដ្ឋភាព"
-
 msgid "Set Surface %d Override Material"
 msgstr "កំណត់ Surface %d Override Material"
 
@@ -11935,10 +11228,6 @@ msgstr "កំណត់ Material Override"
 
 msgid "Error instantiating scene from %s."
 msgstr "កំហុសក្នុងការ Instantiate ឈុតឆាកពី %s។"
-
-msgid "Can't drop the file..."
-msgid_plural "Can't drop the files..."
-msgstr[0] "មិនអាចទម្លាក់ឯកសារបានទេ..."
 
 msgid "Circular dependency found at %s."
 msgstr "រកឃើញ Circular Dependency នៅ %s។"
@@ -12032,9 +11321,6 @@ msgstr "គ្រាប់ចុចកែប្រែល្បឿន Freelook"
 
 msgid "Freelook Slow Modifier"
 msgstr "គ្រាប់ចុចកែប្រែបន្ថយល្បឿន Freelook"
-
-msgid "View"
-msgstr "មើល"
 
 msgid "Perspective"
 msgstr "Perspective (ទិដ្ឋភាពជ្រៅ)"
@@ -12261,9 +11547,6 @@ msgstr "មើល Gizmos"
 msgid "View Transform Gizmo"
 msgstr "មើល Transform Gizmo"
 
-msgid "View Grid"
-msgstr "មើល Grid"
-
 msgid "View Information"
 msgstr "មើលព័ត៌មាន"
 
@@ -12355,497 +11638,6 @@ msgid ""
 "To zoom further, change the camera's clipping planes (View → Settings...)"
 msgstr ""
 "ដើម្បី zoom ឱ្យកាន់តែជិត សូមផ្លាស់ប្តូរ clipping planes របស់កាមេរ៉ា (View → Settings...)"
-
-msgid ""
-"Hold %s to highlight a vertex on the currently selected node,\n"
-"then drag to move the node and snap it to vertices on neighboring nodes.\n"
-"\n"
-"For nodes without a vertex-based representation,\n"
-"Snap Origin to Vertex is always used instead."
-msgstr ""
-"ចុច %s ជាប់ ដើម្បីបន្លេច Vertex នៅលើណូតដែលកំពុងជ្រើសរើស\n"
-"បន្ទាប់មកអូសដើម្បីផ្លាស់ទីណូត និង Snap វាទៅ Vertices នៅលើណូតជិតខាង។\n"
-"\n"
-"សម្រាប់ណូតដែលគ្មានតំណាងផ្អែកលើ Vertex\n"
-"Snap Origin to Vertex នឹងត្រូវបានប្រើជំនួសវិញជានិច្ច។"
-
-msgid ""
-"Hold %s to highlight another node's vertex,\n"
-"then click to teleport the selected node to the highlighted vertex."
-msgstr ""
-"ចុច %s ជាប់ ដើម្បីបន្លេច Vertex របស់ណូតផ្សេងទៀត\n"
-"បន្ទាប់មកចុចដើម្បី Teleport ណូតដែលបានជ្រើសរើសទៅកាន់ Vertex ដែលបានបន្លេច។"
-
-msgid ""
-"Snap to vertices of visual meshes.\n"
-"Hold Shift while vertex snapping to temporarily snap to collision shapes "
-"instead."
-msgstr ""
-"Snap ទៅ Vertices នៃ Visual Meshes។\n"
-"ចុច Shift ជាប់ពេល Vertex Snapping ដើម្បី Snap ទៅ Collision Shapes "
-"ជាបណ្ដោះអាសន្នជំនួសវិញ។"
-
-msgid ""
-"Snap to vertices of collision shapes.\n"
-"Hold Shift while vertex snapping to temporarily snap to mesh vertices instead."
-msgstr ""
-"Snap ទៅ Vertices នៃ Collision Shapes។\n"
-"ចុច Shift ជាប់ពេល Vertex Snapping ដើម្បី Snap ទៅ Mesh Vertices ជាបណ្ដោះអាសន្នជំនួសវិញ។"
-
-msgid "XForm Dialog"
-msgstr "ផ្ទាំង XForm"
-
-msgid "Lock Selected"
-msgstr "ចាក់សោការជ្រើសរើស"
-
-msgid "Unlock Selected"
-msgstr "ដោះសោការជ្រើសរើស"
-
-msgid "Group Selected"
-msgstr "ដាក់ជាក្រុមការជ្រើសរើស"
-
-msgid "Ungroup Selected"
-msgstr "ដកចេញពីក្រុមការជ្រើសរើស"
-
-msgid ""
-"Click to toggle between visibility states.\n"
-"\n"
-"Open eye: Gizmo is visible.\n"
-"Closed eye: Gizmo is hidden.\n"
-"Half-open eye: Gizmo is also visible through opaque surfaces (\"x-ray\")."
-msgstr ""
-"ចុចដើម្បីបិទ/បើកស្ថានភាពមើលឃើញ។\n"
-"\n"
-"ភ្នែកបើក: Gizmo មើលឃើញ។\n"
-"ភ្នែកបិទ: Gizmo ត្រូវបានលាក់។\n"
-"ភ្នែកបើកពាក់កណ្ដាល: Gizmo ក៏មើលឃើញតាមរយៈផ្ទៃដែលមើលមិនធ្លុះផងដែរ (\"x-ray\")។"
-
-msgid "Snap Nodes to Floor"
-msgstr "Snap ណូត (Node) ទៅកម្រាល"
-
-msgid "Couldn't find a solid floor to snap the selection to."
-msgstr "រកមិនឃើញកម្រាលរឹងដើម្បី Snap ការជ្រើសរើសទេ។"
-
-msgid "Add Preview Sun to Scene"
-msgstr "បន្ថែម Preview Sun ទៅឈុតឆាក (Scene)"
-
-msgid "Add Preview Environment to Scene"
-msgstr "បន្ថែម Preview Environment ទៅឈុតឆាក (Scene)"
-
-msgid "Alt+RMB: Show list of all nodes at position clicked, including locked."
-msgstr "Alt+RMB: បង្ហាញបញ្ជីណូតទាំងអស់នៅទីតាំងដែលបានចុច រួមទាំងណូតដែលចាក់សោផងដែរ។"
-
-msgid "%s+Drag: Rotate selected node around pivot."
-msgstr "%s+Drag: បង្វិលណូតដែលបានជ្រើសរើសជុំវិញ Pivot។"
-
-msgid "%s+Drag: Use snap."
-msgstr "%s+Drag: ប្រើ Snap។"
-
-msgid "LMB+Drag: Measure the distance between two points in 3D space."
-msgstr "LMB+Drag: វាស់ចម្ងាយរវាងចំណុចពីរក្នុងលំហ 3D។"
-
-msgid "Shift+LMB+Drag: Show component measurements."
-msgstr "Shift+LMB+Drag: បង្ហាញការវាស់វែង Component។"
-
-msgid ""
-"Scene contains\n"
-"DirectionalLight3D.\n"
-"Preview disabled."
-msgstr ""
-"ឈុតឆាកមាន \n"
-"DirectionalLight3D។\n"
-"បានបិទ Preview។"
-
-msgid "Preview disabled."
-msgstr "បានបិទ Preview។"
-
-msgid ""
-"Scene contains\n"
-"WorldEnvironment.\n"
-"Preview disabled."
-msgstr ""
-"ឈុតឆាកមាន \n"
-"WorldEnvironment។\n"
-"បានបិទ Preview។"
-
-msgid "Set Preview Sun Direction"
-msgstr "កំណត់ទិសដៅ Preview Sun"
-
-msgid "Set Preview Sun Altitude"
-msgstr "កំណត់កម្ពស់ Preview Sun"
-
-msgid "Set Preview Sun Azimuth"
-msgstr "កំណត់ Azimuth Preview Sun"
-
-msgid "Set Preview Sun Color"
-msgstr "កំណត់ពណ៌ Preview Sun"
-
-msgid "Set Preview Sun Energy"
-msgstr "កំណត់ថាមពល Preview Sun"
-
-msgid "Set Preview Sun Max Shadow Distance"
-msgstr "កំណត់ចម្ងាយស្រមោលអតិបរមា Preview Sun"
-
-msgid "Set Preview Environment Sky Color"
-msgstr "កំណត់ពណ៌មេឃ Preview Environment"
-
-msgid "Set Preview Environment Ground Color"
-msgstr "កំណត់ពណ៌ដី Preview Environment"
-
-msgid "Set Preview Environment Energy"
-msgstr "កំណត់ថាមពល Preview Environment"
-
-msgid "Set Preview Environment Ambient Occlusion"
-msgstr "កំណត់ Ambient Occlusion Preview Environment"
-
-msgid "Set Preview Environment Glow"
-msgstr "កំណត់ Glow Preview Environment"
-
-msgid "Set Preview Environment Tonemap"
-msgstr "កំណត់ Tonemap Preview Environment"
-
-msgid "Set Preview Environment Global Illumination"
-msgstr "កំណត់ Global Illumination Preview Environment"
-
-msgid "Transform Mode"
-msgstr "របៀប Transform"
-
-msgid "Move Mode"
-msgstr "របៀបផ្លាស់ទី"
-
-msgid "Rotate Mode"
-msgstr "របៀបបង្វិល"
-
-msgid "Scale Mode"
-msgstr "របៀបផ្លាស់ប្តូរមាត្រដ្ឋាន"
-
-msgid "Select Mode"
-msgstr "របៀបជ្រើសរើស"
-
-msgid "Show List of Selectable Nodes"
-msgstr "បង្ហាញបញ្ជីណូត (Node) ដែលអាចជ្រើសរើសបាន"
-
-msgid "Lock selected node, preventing selection and movement."
-msgstr "ចាក់សោណូតដែលបានជ្រើសរើស ដើម្បីការពារការជ្រើសរើស និងការផ្លាស់ទី។"
-
-msgid "Lock"
-msgstr "ចាក់សោ"
-
-msgid "Unlock selected node, allowing selection and movement."
-msgstr "ដោះសោណូតដែលបានជ្រើសរើស ដើម្បីអនុញ្ញាតឱ្យជ្រើសរើស និងផ្លាស់ទី។"
-
-msgid "Unlock"
-msgstr "ដោះសោ"
-
-msgid ""
-"Groups the selected node with its children. This selects the parent when any "
-"child node is clicked in 2D and 3D view."
-msgstr ""
-"ដាក់ណូតដែលបានជ្រើសរើសជាក្រុមជាមួយ Children របស់វា។ វានឹងជ្រើសរើស Parent នៅពេលចុចលើ "
-"Child Node ណាមួយក្នុងទិដ្ឋភាព 2D និង 3D។"
-
-msgid "Group"
-msgstr "ដាក់ជាក្រុម"
-
-msgid ""
-"Ungroups the selected node from its children. Child nodes will be individual "
-"items in 2D and 3D view."
-msgstr ""
-"ដកណូតដែលបានជ្រើសរើសចេញពីក្រុម Children របស់វា។ Child Nodes "
-"នឹងក្លាយជាធាតុដាច់ដោយឡែកក្នុងទិដ្ឋភាព 2D និង 3D។"
-
-msgid "Ungroup"
-msgstr "ដកចេញពីក្រុម"
-
-msgid "Ruler Mode"
-msgstr "របៀបបន្ទាត់"
-
-msgid "Use Local Space"
-msgstr "ប្រើ Local Space"
-
-msgid "Use Snap"
-msgstr "ប្រើ Snap"
-
-msgid "Use Trackball"
-msgstr "ប្រើ Trackball"
-
-msgid "Preserve Children Transform"
-msgstr "រក្សា Transform របស់ Children"
-
-msgid ""
-"When enabled, transforming a node will preserve the global transform of its "
-"children.\n"
-"This also applies when editing transform properties in the Inspector."
-msgstr ""
-"នៅពេលបើក ការ Transform ណូតនឹងរក្សា Global Transform របស់ Children របស់វា។\n"
-"វាក៏អនុវត្តផងដែរនៅពេលកែសម្រួលលក្ខណៈ Transform ក្នុង Inspector។"
-
-msgid ""
-"Toggle preview sunlight.\n"
-"If a DirectionalLight3D node is added to the scene, preview sunlight is "
-"disabled."
-msgstr ""
-"បិទ/បើក Preview Sunlight។\n"
-"ប្រសិនបើណូត DirectionalLight3D ត្រូវបានបន្ថែមទៅឈុតឆាក Preview Sunlight នឹងត្រូវបានបិទ។"
-
-msgid "Toggle preview sunlight."
-msgstr "បិទ/បើក Preview Sunlight។"
-
-msgid ""
-"Toggle preview environment.\n"
-"If a WorldEnvironment node is added to the scene, preview environment is "
-"disabled."
-msgstr ""
-"បិទ/បើក Preview Environment។\n"
-"ប្រសិនបើណូត WorldEnvironment ត្រូវបានបន្ថែមទៅឈុតឆាក Preview Environment នឹងត្រូវបានបិទ។"
-
-msgid "Toggle preview environment."
-msgstr "បិទ/បើក Preview Environment។"
-
-msgid "Edit Sun and Environment settings."
-msgstr "កែសម្រួលការកំណត់ Sun និង Environment។"
-
-msgid "Bottom View"
-msgstr "ទិដ្ឋភាពខាងក្រោម"
-
-msgid "Top View"
-msgstr "ទិដ្ឋភាពខាងលើ"
-
-msgid "Rear View"
-msgstr "ទិដ្ឋភាពខាងក្រោយ"
-
-msgid "Front View"
-msgstr "ទិដ្ឋភាពខាងមុខ"
-
-msgid "Left View"
-msgstr "ទិដ្ឋភាពខាងឆ្វេង"
-
-msgid "Right View"
-msgstr "ទិដ្ឋភាពខាងស្តាំ"
-
-msgid "Orbit View Down"
-msgstr "Orbit View ចុះក្រោម"
-
-msgid "Orbit View Left"
-msgstr "Orbit View ទៅឆ្វេង"
-
-msgid "Orbit View Right"
-msgstr "Orbit View ទៅស្តាំ"
-
-msgid "Orbit View Up"
-msgstr "Orbit View ឡើងលើ"
-
-msgid "Orbit View 180"
-msgstr "ទិដ្ឋភាព Orbit 180"
-
-msgid "Switch Perspective/Orthogonal View"
-msgstr "ប្តូរទិដ្ឋភាព Perspective/Orthogonal"
-
-msgid "Insert Animation Key"
-msgstr "បញ្ចូល Animation Key"
-
-msgid "Focus Origin"
-msgstr "ផ្ដោតលើ Origin"
-
-msgid "Focus Selection"
-msgstr "ផ្ដោតលើការជ្រើសរើស"
-
-msgid "Toggle Freelook"
-msgstr "បិទ/បើក Freelook"
-
-msgid "Decrease Field of View"
-msgstr "បន្ថយ Field of View"
-
-msgid "Increase Field of View"
-msgstr "បង្កើន Field of View"
-
-msgid "Reset Field of View to Default"
-msgstr "កំណត់ Field of View ទៅលំនាំដើម"
-
-msgid "Transform"
-msgstr "Transform (ការផ្លាស់ប្តូរ)"
-
-msgid "Snap Object to Floor"
-msgstr "Snap វត្ថុទៅកម្រាល"
-
-msgid "Transform Dialog..."
-msgstr "ប្រអប់បម្លែង..."
-
-msgid "Snap Vertex to Vertex"
-msgstr "Snap Vertex ទៅ Vertex"
-
-msgid "Snap Origin to Vertex"
-msgstr "Snap Origin ទៅ Vertex"
-
-msgid "Snap to Mesh Vertices"
-msgstr "Snap ទៅ Mesh Vertices"
-
-msgid "Snap to Collision Vertices"
-msgstr "Snap ទៅ Collision Vertices"
-
-msgid "Configure Snap..."
-msgstr "កំណត់ Snap..."
-
-msgid "1 Viewport"
-msgstr "1 Viewport (ផ្ទៃមើល ១)"
-
-msgid "2 Viewports"
-msgstr "2 Viewports (ផ្ទៃមើល ២)"
-
-msgid "2 Viewports (Alt)"
-msgstr "2 Viewports (Alt) (ផ្ទៃមើល ២ ជម្រើស)"
-
-msgid "3 Viewports"
-msgstr "3 Viewports (ផ្ទៃមើល ៣)"
-
-msgid "3 Viewports (Alt)"
-msgstr "3 Viewports (Alt) (ផ្ទៃមើល ៣ ជម្រើស)"
-
-msgid "4 Viewports"
-msgstr "4 Viewports (ផ្ទៃមើល ៤)"
-
-msgid "Gizmos"
-msgstr "Gizmos (ឧបករណ៍ជំនួយ)"
-
-msgid "View Origin"
-msgstr "មើល Origin"
-
-msgid "Preview Translation"
-msgstr "មើលការបកប្រែជាមុន"
-
-msgid "Settings..."
-msgstr "ការកំណត់..."
-
-msgid "Snap Settings"
-msgstr "ការកំណត់ Snap"
-
-msgid "Translate Snap"
-msgstr "Translate Snap (ការកំណត់ជំហានផ្លាស់ទី)"
-
-msgid "Translate Snap:"
-msgstr "Translate Snap (ការកំណត់ជំហានផ្លាស់ទី):"
-
-msgid "Rotate Snap"
-msgstr "Rotate Snap (ការកំណត់ជំហ៊ានបង្វិល)"
-
-msgid "Rotate Snap:"
-msgstr "Rotate Snap (ការកំណត់ជំហ៊ានបង្វិល):"
-
-msgid "Scale Snap"
-msgstr "Scale Snap (ការកំណត់ជំហ៊ានពង្រីក)"
-
-msgid "Scale Snap:"
-msgstr "Scale Snap (ការកំណត់ជំហ៊ានពង្រីក) :"
-
-msgid "Viewport Settings"
-msgstr "ការកំណត់ Viewport"
-
-msgid ""
-"FOV is defined as a vertical value, as the editor camera always uses the Keep "
-"Height aspect mode."
-msgstr ""
-"FOV ត្រូវបានកំណត់ជាតម្លៃបញ្ឈរ ព្រោះកាមេរ៉ា Editor តែងតែប្រើរបៀប Keep Height Aspect។"
-
-msgid "Perspective VFOV (deg.):"
-msgstr "Perspective VFOV (deg.) (មុំមើលបញ្ឈរ):"
-
-msgid "View Z-Near:"
-msgstr "View Z-Near (ចម្ងាយ Z ជិត):"
-
-msgid "View Z-Far:"
-msgstr "View Z-Far:"
-
-msgid "Transform Change"
-msgstr "ការផ្លាស់ប្តូរ Transform"
-
-msgid "Translate:"
-msgstr "ផ្លាស់ទី:"
-
-msgid "Rotate (deg.):"
-msgstr "បង្វិល (deg.):"
-
-msgid "Scale (ratio):"
-msgstr "មាត្រដ្ឋាន (ratio):"
-
-msgid "Transform Type"
-msgstr "ប្រភេទ Transform"
-
-msgid "Pre"
-msgstr "Pre"
-
-msgid "Post"
-msgstr "Post"
-
-msgid "Preview Sun"
-msgstr "មើលព្រះអាទិត្យជាមុន"
-
-msgid "Sun Direction"
-msgstr "ទិសដៅ Sun"
-
-msgid "Angular Altitude"
-msgstr "កម្ពស់មុំ"
-
-msgid "Azimuth"
-msgstr "អាស៊ីមុត"
-
-msgid "Sun Color"
-msgstr "ពណ៌ Sun"
-
-msgid "Sun Energy"
-msgstr "ថាមពល Sun"
-
-msgid "Shadow Max Distance"
-msgstr "ចម្ងាយស្រមោលអតិបរមា"
-
-msgid "Add Sun to Scene"
-msgstr "បន្ថែម Sun ទៅឈុតឆាក (Scene)"
-
-msgid ""
-"Adds a DirectionalLight3D node matching the preview sun settings to the "
-"current scene.\n"
-"Hold Shift while clicking to also add the preview environment to the current "
-"scene."
-msgstr ""
-"បន្ថែមណូត DirectionalLight3D ដែលត្រូវនឹងការកំណត់ Preview Sun ទៅឈុតឆាកបច្ចុប្បន្ន។\n"
-"ចុច Shift ជាប់ពេលចុច ដើម្បីបន្ថែម Preview Environment ទៅឈុតឆាកបច្ចុប្បន្នផងដែរ។"
-
-msgid "Preview Environment"
-msgstr "មើល Environment ជាមុន"
-
-msgid "Sky Color"
-msgstr "ពណ៌មេឃ"
-
-msgid "Ground Color"
-msgstr "ពណ៌ដី"
-
-msgid "Sky Energy"
-msgstr "ថាមពលមេឃ"
-
-msgid "AO"
-msgstr "AO"
-
-msgid "Glow"
-msgstr "Glow (ពន្លឺភ្លឺផ្លេក)"
-
-msgid "Tonemap"
-msgstr "Tonemap (ការកែតម្រូវពណ៌)"
-
-msgid "GI"
-msgstr "GI"
-
-msgid "Post Process"
-msgstr "Post Process"
-
-msgid "Add Environment to Scene"
-msgstr "បន្ថែម Environment ទៅឈុតឆាក (Scene)"
-
-msgid ""
-"Adds a WorldEnvironment node matching the preview environment settings to the "
-"current scene.\n"
-"Hold Shift while clicking to also add the preview sun to the current scene."
-msgstr ""
-"បន្ថែមណូត WorldEnvironment ដែលត្រូវនឹងការកំណត់ Preview Environment ទៅឈុតឆាកបច្ចុប្បន្ន។\n"
-"ចុច Shift ជាប់ពេលចុច ដើម្បីបន្ថែម Preview Sun ទៅឈុតឆាកបច្ចុប្បន្នផងដែរ។"
 
 msgid ""
 "Can't determine a save path for the occluder.\n"
@@ -13160,9 +11952,6 @@ msgstr "បន្ទាត់ Primary រៀងរាល់:"
 msgid "X Primary Step"
 msgstr "ជំហាន X ចម្បង"
 
-msgid "steps"
-msgstr "Steps"
-
 msgid "Y Primary Step"
 msgstr "ជំហាន Y ចម្បង"
 
@@ -13174,42 +11963,6 @@ msgstr "ជំហានការបង្វិល:"
 
 msgid "Scale Step:"
 msgstr "ជំហាន Scale:"
-
-msgid ""
-"Children of a container get their position and size determined only by their "
-"parent."
-msgstr "Children នៃ Container ទទួលបានទីតាំង និងទំហំរបស់វា ដែលកំណត់ដោយ Parent របស់វាប៉ុណ្ណោះ។"
-
-msgid "Move Node(s) to Position"
-msgstr "ផ្លាស់ទីណូត (Node) ទៅទីតាំង"
-
-msgid "Move Vertical Guide"
-msgstr "ផ្លាស់ទី Vertical Guide"
-
-msgid "Create Vertical Guide"
-msgstr "បង្កើត Vertical Guide"
-
-msgid "Remove Vertical Guide"
-msgstr "លុប Vertical Guide"
-
-msgid "Move Horizontal Guide"
-msgstr "ផ្លាស់ទី Horizontal Guide"
-
-msgid "Create Horizontal Guide"
-msgstr "បង្កើត Horizontal Guide"
-
-msgid "Remove Horizontal Guide"
-msgstr "លុប Horizontal Guide"
-
-msgid "Create Horizontal and Vertical Guides"
-msgstr "បង្កើត Horizontal និង Vertical Guides"
-
-msgid ""
-"Can't modify anchor offsets when the parent has a size of 0. Disable the "
-"anchors mode in the toolbar."
-msgstr ""
-"មិនអាចកែប្រែ Anchor Offsets បានទេ នៅពេល Parent មានទំហំ 0។ សូមបិទរបៀប Anchors នៅក្នុង "
-"Toolbar។"
 
 msgid "Add 2D Node Here..."
 msgstr "បន្ថែម 2D Node នៅទីនេះ..."
@@ -13223,35 +11976,8 @@ msgstr "Paste ណូត (Node) នៅទីនេះ"
 msgid "Move Node(s) Here"
 msgstr "ផ្លាស់ទីណូត (Node) មកទីនេះ"
 
-msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
-msgstr "កំណត់ CanvasItem \"%s\" Pivot Offset ទៅ (%d, %d)"
-
-msgid "Rotate %d CanvasItems"
-msgstr "បង្វិល %d CanvasItems"
-
-msgid "Rotate CanvasItem \"%s\" to %d degrees"
-msgstr "បង្វិល CanvasItem \"%s\" ទៅ %d ដឺក្រេ"
-
-msgid "Move CanvasItem \"%s\" Anchor"
-msgstr "ផ្លាស់ទី CanvasItem \"%s\" Anchor"
-
-msgid "Scale Node2D \"%s\" to (%s, %s)"
-msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន Node2D \"%s\" ទៅ (%s, %s)"
-
-msgid "Resize Control \"%s\" to (%d, %d)"
-msgstr "ផ្លាស់ប្តូរទំហំ Control \"%s\" ទៅ (%d, %d)"
-
-msgid "Scale %d CanvasItems"
-msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន %d CanvasItems"
-
-msgid "Scale CanvasItem \"%s\" to (%s, %s)"
-msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន CanvasItem \"%s\" ទៅ (%s, %s)"
-
-msgid "Move %d CanvasItems"
-msgstr "ផ្លាស់ទី %d CanvasItems"
-
-msgid "Move CanvasItem \"%s\" to (%d, %d)"
-msgstr "ផ្លាស់ទី CanvasItem \"%s\" ទៅ (%d, %d)"
+msgid "Move Node(s) to Position"
+msgstr "ផ្លាស់ទីណូត (Node) ទៅទីតាំង"
 
 msgid "px"
 msgstr "px"
@@ -13268,37 +11994,8 @@ msgstr "កំពុងបង្វិល:"
 msgid "Scaling:"
 msgstr "កំពុងផ្លាស់ប្តូរមាត្រដ្ឋាន:"
 
-msgid "Alt+Drag: Move selected node."
-msgstr "Alt+Drag: ផ្លាស់ទីណូតដែលបានជ្រើសរើស។"
-
-msgid "%s+Alt+Drag: Scale selected node."
-msgstr "%s+Alt+Drag: ផ្លាស់ប្ដូរមាត្រដ្ឋានណូតដែលបានជ្រើសរើស។"
-
-msgid "V: Set selected node's pivot position."
-msgstr "V: កំណត់ទីតាំង Pivot របស់ណូតដែលបានជ្រើសរើស។"
-
 msgid "RMB: Add node at position clicked."
 msgstr "RMB: បន្ថែមណូតនៅទីតាំងដែលបានចុច។"
-
-msgid "Shift: Scale proportionally."
-msgstr "Shift: ផ្លាស់ប្ដូរមាត្រដ្ឋានសមាមាត្រ។"
-
-msgid "Click to change object's pivot."
-msgstr "ចុចដើម្បីផ្លាស់ប្ដូរ Pivot របស់វត្ថុ។"
-
-msgid "Shift: Set temporary pivot."
-msgstr "Shift: កំណត់ Pivot បណ្ដោះអាសន្ន។"
-
-msgid ""
-"Click this button while holding Shift to put the temporary pivot in the "
-"center of the selected nodes."
-msgstr ""
-"ចុចប៊ូតុងនេះខណៈពេលចុច Shift ជាប់ ដើម្បីដាក់ Pivot បណ្ដោះអាសន្ននៅចំកណ្ដាលនៃណូតដែលបានជ្រើសរើស។"
-
-msgid ""
-"You can also use Pan View shortcut (Space by default) to pan in any mode."
-msgstr ""
-"អ្នកក៏អាចប្រើ Shortcut Pan View (Space ជាលំនាំដើម) ដើម្បី Pan ក្នុងរបៀបណាមួយផងដែរ។"
 
 msgid "LMB+Drag: Measure the distance between two points in 2D space."
 msgstr "LMB+Drag: វាស់ចម្ងាយរវាងចំណុចពីរក្នុងលំហ 2D។"
@@ -13342,6 +12039,9 @@ msgstr "Zoom ទៅ 800%"
 msgid "Zoom to 1600%"
 msgstr "Zoom ទៅ 1600%"
 
+msgid "Center View"
+msgstr "ទិដ្ឋភាពកណ្តាល"
+
 msgid "Scene Paint Mode"
 msgstr "របៀប Scene Paint"
 
@@ -13353,6 +12053,13 @@ msgstr "ផ្លាស់ប្តូរ Pivot"
 
 msgid "Pan Mode"
 msgstr "របៀប Pan"
+
+msgid ""
+"Groups the selected node with its children. This causes the parent to be "
+"selected when any child node is clicked in 2D and 3D view."
+msgstr ""
+"ដាក់ណូតដែលបានជ្រើសរើសជាក្រុមជាមួយ Children របស់វា។ វានឹងធ្វើឱ្យ Parent "
+"ត្រូវបានជ្រើសរើសនៅពេលចុចលើ Child Node ណាមួយក្នុងទិដ្ឋភាព 2D និង 3D។"
 
 msgid "Use Smart Snap"
 msgstr "ប្រើ Smart Snap"
@@ -13395,13 +12102,6 @@ msgstr "ជាប់ទៅនឹង បន្ទាត់ណែនាំ"
 
 msgid "Smart Snapping"
 msgstr "ការជាប់ ឆ្លាតវៃ"
-
-msgid ""
-"Groups the selected node with its children. This causes the parent to be "
-"selected when any child node is clicked in 2D and 3D view."
-msgstr ""
-"ដាក់ណូតដែលបានជ្រើសរើសជាក្រុមជាមួយ Children របស់វា។ វានឹងធ្វើឱ្យ Parent "
-"ត្រូវបានជ្រើសរើសនៅពេលចុចលើ Child Node ណាមួយក្នុងទិដ្ឋភាព 2D និង 3D។"
 
 msgid "Skeleton Options"
 msgstr "ជម្រើស គ្រោងឆ្អឹង"
@@ -13515,16 +12215,6 @@ msgstr "កំពុងចាប់ផ្តើមដំណើរការបង
 msgid "Dropping a Texture file as a %s node..."
 msgstr "កំពុងទម្លាក់ឯកសារ Texture ជាណូត (Node) %s..."
 
-msgid "[b]Hold Alt + Shift:[/b] Add Texture as a different node type."
-msgstr "[b]ចុច Alt + Shift ជាប់:[/b] បន្ថែម Texture ជាប្រភេទណូតផ្សេង។"
-
-msgid ""
-"All selected CanvasItems are either invisible or locked in some way and can't "
-"be transformed."
-msgstr ""
-"CanvasItems ដែលបានជ្រើសរើសទាំងអស់ មើលមិនឃើញ ឬត្រូវបានចាក់សោក្នុងវិធីណាមួយ ហើយមិនអាច "
-"Transform បានទេ។"
-
 msgid "Method in target node must be specified."
 msgstr "តម្រូវឱ្យកំណត់ Method នៅក្នុង Target Node។"
 
@@ -13587,6 +12277,12 @@ msgstr "Method អ្នកទទួល:"
 
 msgid "Receiver Method"
 msgstr "Method អ្នកទទួល"
+
+msgid "Pick"
+msgstr "ជ្រើសរើស"
+
+msgid "Advanced"
+msgstr "កម្រិតខ្ពស់"
 
 msgid "Deferred"
 msgstr "ពន្យារពេល"
@@ -13696,6 +12392,9 @@ msgstr "ចេញរលូន"
 
 msgid "Smoothstep"
 msgstr "Smoothstep (ជំហានរលូន)"
+
+msgid "Toggle Grid Snap"
+msgstr "បិទ/បើក Grid Snap"
 
 msgid "Snap Step"
 msgstr "Snap Step (ជំហាន Snap)"
@@ -13973,51 +12672,23 @@ msgstr "បិទ/បើក Margins Preview Grid។"
 msgid "Styleboxes"
 msgstr "Styleboxes (ប្រអប់រចនាប័ទ្ម)"
 
-msgid "1 color"
-msgid_plural "{num} colors"
-msgstr[0] "{num} ពណ៌"
-
 msgid "No colors found."
 msgstr "រកមិនឃើញពណ៌ទេ។"
-
-msgid "1 constant"
-msgid_plural "{num} constants"
-msgstr[0] "{num} Constants"
 
 msgid "No constants found."
 msgstr "រកមិនឃើញ Constants ទេ។"
 
-msgid "1 font"
-msgid_plural "{num} fonts"
-msgstr[0] "{num} Fonts"
-
 msgid "No fonts found."
 msgstr "រកមិនឃើញ Fonts ទេ។"
-
-msgid "1 font size"
-msgid_plural "{num} font sizes"
-msgstr[0] "{num} Font Sizes"
 
 msgid "No font sizes found."
 msgstr "រកមិនឃើញ Font Sizes ទេ។"
 
-msgid "1 icon"
-msgid_plural "{num} icons"
-msgstr[0] "{num} icons"
-
 msgid "No icons found."
 msgstr "រកមិនឃើញ Icons ទេ។"
 
-msgid "1 stylebox"
-msgid_plural "{num} styleboxes"
-msgstr[0] "{num} Styleboxes"
-
 msgid "No styleboxes found."
 msgstr "រកមិនឃើញ Styleboxes ទេ។"
-
-msgid "{num} currently selected"
-msgid_plural "{num} currently selected"
-msgstr[0] "{num} កំពុងជ្រើសរើស"
 
 msgid "Nothing was selected for the import."
 msgstr "គ្មានអ្វីត្រូវបានជ្រើសរើសសម្រាប់ Import ទេ។"
@@ -14770,10 +13441,6 @@ msgid "Node has one connection."
 msgid_plural "Node has {num} connections."
 msgstr[0] "ណូតមាន {num} Connections។"
 
-msgid "Node is in this group:"
-msgid_plural "Node is in the following groups:"
-msgstr[0] "ណូត (Node) ស្ថិតនៅក្នុងក្រុមខាងក្រោម:"
-
 msgid "Click to show signals dock."
 msgstr "ចុចដើម្បីបង្ហាញ Signals Dock។"
 
@@ -14936,6 +13603,9 @@ msgstr "ធនធាននេះមិនមាន Animation ទេ។"
 msgid "Animation Frames:"
 msgstr "ផ្ទៃរូបភាពនៃចលនា:"
 
+msgid "Load"
+msgstr "ផ្ទុក"
+
 msgid "Load Sheet"
 msgstr "ផ្ទុកតារាងរូបភាព (Sheet)"
 
@@ -15092,6 +13762,9 @@ msgstr "របៀប Snap:"
 msgid "Pixel Snap"
 msgstr "Snap តាមភីកសែល"
 
+msgid "Grid Snap"
+msgstr "Grid Snap (ស្អិតជាប់ក្រឡា)"
+
 msgid "Offset X"
 msgstr "ការរំកិល X"
 
@@ -15122,53 +13795,17 @@ msgstr "កែសម្រួលតំបន់"
 msgid "Write your logic in the _run() method."
 msgstr "សរសេរ Logic របស់អ្នកនៅក្នុង Method _run()។"
 
-msgid "Replace in Files"
-msgstr "ជំនួសនៅក្នុងឯកសារ"
-
 msgid "Find in Files"
 msgstr "ស្វែងរកនៅក្នុងឯកសារ"
-
-msgid "Find:"
-msgstr "ស្វែងរក:"
-
-msgid "Folder:"
-msgstr "ថត:"
 
 msgid "Select Folder"
 msgstr "ជ្រើសរើសថត"
 
-msgid "Includes:"
-msgstr "រួមបញ្ចូល:"
-
-msgid "Include the files with the following expressions. Use \",\" to separate."
-msgstr "រួមបញ្ចូលឯកសារដែលមាន Expressions ដូចខាងក្រោម។ ប្រើ \",\" ដើម្បីបំបែក។"
-
-msgid "example: scripts,scenes/*/test.gd"
-msgstr "ឧទាហរណ៍: scripts,scenes/*/test.gd"
-
-msgid "Excludes:"
-msgstr "ដកចេញ:"
-
 msgid "Exclude the files with the following expressions. Use \",\" to separate."
 msgstr "ដកឯកសារដែលមាន Expressions ដូចខាងក្រោមចេញ។ ប្រើ \",\" ដើម្បីបំបែក។"
 
-msgid "example: res://addons,scenes/test/*.gd"
-msgstr "ឧទាហរណ៍: res://addons,scenes/test/*.gd"
-
-msgid "Filters:"
-msgstr "តម្រង:"
-
-msgid ""
-"Include the files with the following extensions. Add or remove them in "
-"ProjectSettings."
-msgstr ""
-"រួមបញ្ចូលឯកសារដែលមាន Extensions ដូចខាងក្រោម។ បន្ថែម ឬលុបវានៅក្នុង ProjectSettings។"
-
-msgid "Find..."
-msgstr "ស្វែងរក..."
-
-msgid "Replace..."
-msgstr "ជំនួស..."
+msgid "Include the files with the following expressions. Use \",\" to separate."
+msgstr "រួមបញ្ចូលឯកសារដែលមាន Expressions ដូចខាងក្រោម។ ប្រើ \",\" ដើម្បីបំបែក។"
 
 msgid "Searching..."
 msgstr "កំពុងស្វែងរក..."
@@ -15188,17 +13825,8 @@ msgstr "រកឃើញ %d នៅក្នុង %d ឯកសារ"
 msgid "%d matches in %d files"
 msgstr "រកឃើញ %d នៅក្នុង %d ឯកសារ"
 
-msgid "Keep Results"
-msgstr "រក្សាលទ្ធផល"
-
-msgid "Keep these results and show subsequent results in a new window"
-msgstr "រក្សាលទ្ធផលទាំងនេះ ហើយបង្ហាញលទ្ធផលបន្ទាប់នៅក្នុងបង្អួចថ្មី"
-
-msgid "Replace all (no undo)"
-msgstr "ជំនួសទាំងអស់ (មិនអាចត្រឡប់វិញបានទេ)"
-
-msgid "Toggle Search Results Bottom Panel"
-msgstr "បិទ/បើកផ្ទាំងលទ្ធផលស្វែងរកខាងក្រោម"
+msgid "Find:"
+msgstr "ស្វែងរក:"
 
 msgid "Path is empty."
 msgstr "ផ្លូវ (Path) ទទេ។"
@@ -15214,9 +13842,6 @@ msgstr "ឈ្មោះចាប់ផ្ដើមដោយចំណុច។"
 
 msgid "Path is not local."
 msgstr "ផ្លូវមិនមែនជា Local ទេ។"
-
-msgid "Base path is invalid."
-msgstr "ផ្លូវគោលមិនត្រឹមត្រូវ។"
 
 msgid "A directory with the same name exists."
 msgstr "មាន Directory ដែលមានឈ្មោះដូចគ្នារួចហើយ។"
@@ -15345,6 +13970,21 @@ msgstr "ចំណាំ (Bookmark)"
 msgid "Emoji & Symbols"
 msgstr "Emoji និងនិមិត្តសញ្ញា"
 
+msgid "Open File in Inspector"
+msgstr "បើកឯកសារក្នុង Inspector"
+
+msgid "Inspect Native Shader Code..."
+msgstr "ត្រួតពិនិត្យ Native Shader Code..."
+
+msgid "Unsaved file."
+msgstr "ឯកសារមិនទាន់បានរក្សាទុក។"
+
+msgid "%s Class Reference"
+msgstr "ឯកសារយោង Class %s"
+
+msgid "Toggle alphabetical sorting of the method list."
+msgstr "បិទ/បើកការតម្រៀបតាមអក្ខរក្រមនៃបញ្ជី Method។"
+
 msgid "(truncated)"
 msgstr "(ត្រូវបានកាត់)"
 
@@ -15411,9 +14051,6 @@ msgstr "នាំចូល Theme"
 msgid "Save Theme As..."
 msgstr "រក្សាទុក Theme ជា..."
 
-msgid "Make the script editor floating."
-msgstr "ធ្វើឱ្យ Script Editor Floating។"
-
 msgid "Open '%s' in Godot online documentation."
 msgstr "បើក '%s' នៅក្នុងឯកសារ Godot អនឡាញ។"
 
@@ -15426,11 +14063,8 @@ msgstr "ឯកសារអនឡាញ"
 msgid "Open Godot online documentation."
 msgstr "បើកឯកសារ Godot អនឡាញ។"
 
-msgid "Unsaved file."
-msgstr "ឯកសារមិនទាន់បានរក្សាទុក។"
-
-msgid "%s Class Reference"
-msgstr "ឯកសារយោង Class %s"
+msgid "Find..."
+msgstr "ស្វែងរក..."
 
 msgid "Find Next"
 msgstr "ស្វែងរកបន្ទាប់"
@@ -15438,23 +14072,11 @@ msgstr "ស្វែងរកបន្ទាប់"
 msgid "Find Previous"
 msgstr "ស្វែងរកមុន"
 
-msgid "Filter Scripts"
-msgstr "តម្រងស្គ្រីប"
-
-msgid "Toggle alphabetical sorting of the method list."
-msgstr "បិទ/បើកការតម្រៀបតាមអក្ខរក្រមនៃបញ្ជី Method។"
-
-msgid "Sort"
-msgstr "តម្រៀប"
-
 msgid "Next Script"
 msgstr "ស្គ្រីបបន្ទាប់"
 
 msgid "Previous Script"
 msgstr "ស្គ្រីបមុន"
-
-msgid "Open..."
-msgstr "បើក..."
 
 msgid "Save All"
 msgstr "រក្សាទុកទាំងអស់"
@@ -15474,12 +14096,6 @@ msgstr "ប្រវត្តិមុន"
 msgid "History Next"
 msgstr "ប្រវត្តិបន្ទាប់"
 
-msgid "Import Theme..."
-msgstr "នាំចូល Theme..."
-
-msgid "Reload Theme"
-msgstr "ផ្ទុក Theme ឡើងវិញ"
-
 msgid "Close All"
 msgstr "បិទទាំងអស់"
 
@@ -15489,8 +14105,26 @@ msgstr "បិទ Tab ខាងក្រោម"
 msgid "Close Docs"
 msgstr "បិទឯកសារ"
 
-msgid "Navigate to script list."
-msgstr "រុករកទៅបញ្ជី Script។"
+msgid "Toggle Files Panel"
+msgstr "បិទ/បើកផ្ទាំង Files"
+
+msgid "Import Theme..."
+msgstr "នាំចូល Theme..."
+
+msgid "Reload Theme"
+msgstr "ផ្ទុក Theme ឡើងវិញ"
+
+msgid "Open..."
+msgstr "បើក..."
+
+msgid "New Shader Include..."
+msgstr "Shader Include ថ្មី..."
+
+msgid "Load Shader File..."
+msgstr "ផ្ទុកឯកសារ Shader..."
+
+msgid "Load Shader Include File..."
+msgstr "ផ្ទុកឯកសារ Shader Include..."
 
 msgid "Site Search"
 msgstr "ស្វែងរកក្នុងគេហទំព័រ"
@@ -15507,23 +14141,11 @@ msgstr "ទៅកាន់ឯកសារដែលបានកែសម្រួ
 msgid "Discard"
 msgstr "បោះបង់"
 
-msgid "Script Editor"
-msgstr "កម្មវិធីកែសម្រួលស្គ្រីប"
-
-msgid "There are unsaved changes in the following built-in script(s):"
-msgstr "មានការផ្លាស់ប្តូរដែលមិនទាន់បានរក្សាទុកនៅក្នុងស្គ្រីប Built-in ខាងក្រោម:"
-
-msgid "Save changes to the following script(s) before quitting?"
-msgstr "រក្សាទុកការផ្លាស់ប្តូរទៅស្គ្រីបខាងក្រោមមុនពេលបិទឬ?"
-
 msgid "Reopen Closed Script"
 msgstr "បើកស្គ្រីបដែលបានបិទឡើងវិញ"
 
 msgid "Clear Recent Scripts"
 msgstr "សម្អាតស្គ្រីបថ្មីៗ"
-
-msgid "Replace in Files..."
-msgstr "ជំនួសនៅក្នុងឯកសារ..."
 
 msgid "Uppercase"
 msgstr "អក្សរធំ"
@@ -15567,34 +14189,6 @@ msgstr "ផ្លូវ UID"
 
 msgid "file path"
 msgstr "ផ្លូវឯកសារ"
-
-msgid "Drop file path."
-msgid_plural "Drop file paths."
-msgstr[0] "ទម្លាក់ផ្លូវឯកសារ។"
-
-msgid "Hold %s: Add const preload by %s."
-msgid_plural "Hold %s: Add const preloads by %s."
-msgstr[0] "ចុច %s ឱ្យជាប់: បន្ថែម Const Preload ដោយ %s។"
-
-msgid "Hold %s+Shift: Add const preload by %s."
-msgid_plural "Hold %s+Shift: Add const preloads by %s."
-msgstr[0] "ចុច %s+Shift ឱ្យជាប់: បន្ថែម Const Preload ដោយ %s។"
-
-msgid "Hold Alt: Add @export var pointing to the resource."
-msgid_plural "Hold Alt: Add @export vars pointing to the resources."
-msgstr[0] "ចុច Alt ឱ្យជាប់: បន្ថែម @export Var ដែលចង្អុលទៅធនធាន។"
-
-msgid "Drop node path."
-msgid_plural "Drop node paths."
-msgstr[0] "ទម្លាក់ផ្លូវណូត។"
-
-msgid "Hold %s: Add @onready var pointing to the node path."
-msgid_plural "Hold %s: Add @onready vars pointing to the node paths."
-msgstr[0] "ចុច %s ឱ្យជាប់: បន្ថែម @onready Var ដែលចង្អុលទៅផ្លូវណូត។"
-
-msgid "Hold Alt: Add @export var pointing to the node."
-msgid_plural "Hold Alt: Add @export vars pointing to the nodes."
-msgstr[0] "ចុច Alt ឱ្យជាប់: បន្ថែម @export Var ដែលចង្អុលទៅណូត។"
 
 msgid "Drop property path."
 msgstr "ទម្លាក់ផ្លូវលក្ខណៈ (Property)។"
@@ -15668,6 +14262,9 @@ msgstr "ប្តូរការចូលបន្ទាត់ទៅជា Tab"
 
 msgid "Auto Indent"
 msgstr "ចូលបន្ទាត់ដោយស្វ័យប្រវត្តិ"
+
+msgid "Replace..."
+msgstr "ជំនួស..."
 
 msgid "Show Tooltip"
 msgstr "បង្ហាញ Tooltip"
@@ -16076,9 +14673,6 @@ msgstr "កំណត់ប្រវត្តិរូបឡើងវិញ?"
 msgid "File saving failed."
 msgstr "ការរក្សាទុកឯកសារបរាជ័យ។"
 
-msgid "Create a new profile?"
-msgstr "បង្កើតប្រវត្តិរូបថ្មី?"
-
 msgid ""
 "This will scan all files in the current project to detect used classes.\n"
 "Note that the first scan may take a while, specially in larger projects."
@@ -16173,6 +14767,9 @@ msgstr "សម្អាតតម្រងស្វែងរកទាំងអស
 
 msgid "3D Editor"
 msgstr "កម្មវិធីកែសម្រួល 3D"
+
+msgid "Script Editor"
+msgstr "កម្មវិធីកែសម្រួលស្គ្រីប"
 
 msgid "Scene Tree Editing"
 msgstr "ការកែសម្រួល Scene Tree"
@@ -16651,9 +15248,6 @@ msgstr "បើក Shader / ជ្រើសរើសទីតាំង"
 msgid "Invalid shader type selected."
 msgstr "បានជ្រើសរើសប្រភេទ Shader មិនត្រឹមត្រូវ។"
 
-msgid "Invalid base path."
-msgstr "Base Path មិនត្រឹមត្រូវ។"
-
 msgid "Invalid extension for selected shader type."
 msgstr "Extension មិនត្រឹមត្រូវសម្រាប់ប្រភេទ Shader ដែលបានជ្រើសរើស។"
 
@@ -16683,30 +15277,6 @@ msgstr "Shader ភ្ជាប់មកជាមួយ:"
 
 msgid "Create Shader"
 msgstr "បង្កើត Shader"
-
-msgid "Save changes to the following shaders(s) before quitting?"
-msgstr "រក្សាទុកការផ្លាស់ប្តូរទៅ Shader ខាងក្រោមមុនពេលបិទឬ?"
-
-msgid "There are unsaved changes in the following built-in shaders(s):"
-msgstr "មានការផ្លាស់ប្តូរដែលមិនទាន់បានរក្សាទុកនៅក្នុង Shader Built-in ខាងក្រោម:"
-
-msgid "New Shader Include..."
-msgstr "Shader Include ថ្មី..."
-
-msgid "Load Shader File..."
-msgstr "ផ្ទុកឯកសារ Shader..."
-
-msgid "Load Shader Include File..."
-msgstr "ផ្ទុកឯកសារ Shader Include..."
-
-msgid "Open File in Inspector"
-msgstr "បើកឯកសារក្នុង Inspector"
-
-msgid "Inspect Native Shader Code..."
-msgstr "ត្រួតពិនិត្យ Native Shader Code..."
-
-msgid "Copy Shader Path"
-msgstr "ចម្លងផ្លូវ Shader"
 
 msgid "Shader Editor"
 msgstr "កម្មវិធីកែសម្រួល Shader"
@@ -16766,14 +15336,14 @@ msgstr "បន្ទាត់ដែល Preview ត្រូវតែមាន As
 msgid "Preview only available for bool, int, float, vec2, vec3, vec4."
 msgstr "Preview មានតែសម្រាប់ bool, int, float, vec2, vec3, vec4 ប៉ុណ្ណោះ។"
 
+msgid "Warnings should be fixed to prevent errors."
+msgstr "គួរតែដោះស្រាយ Warning ដើម្បីការពារកំហុស។"
+
 msgid "Error at line %d:"
 msgstr "កំហុសនៅបន្ទាត់ %d:"
 
 msgid "Error at line %d in include %s:%d:"
 msgstr "កំហុសនៅបន្ទាត់ %d ក្នុង Include %s:%d:"
-
-msgid "Warnings should be fixed to prevent errors."
-msgstr "គួរតែដោះស្រាយ Warning ដើម្បីការពារកំហុស។"
 
 msgid "Toggle Shader Preview"
 msgstr "បិទ/បើកការមើល Shader ជាមុន"
@@ -16787,9 +15357,6 @@ msgstr "ទៅកាន់ការមើល Shader ជាមុនបន្ទ�
 msgid "Go to Previous Shader Preview"
 msgstr "ទៅកាន់ការមើល Shader ជាមុនមុន"
 
-msgid "Shader Previews"
-msgstr "ការមើល Shader ជាមុន"
-
 msgid "Update Parameters"
 msgstr "ធ្វើបច្ចុប្បន្នភាពប៉ារ៉ាម៉ែត្រ"
 
@@ -16802,16 +15369,6 @@ msgstr ""
 
 msgid "Remove all line shader previews."
 msgstr "ដក Line Shader Preview ទាំងអស់ចេញ។"
-
-msgid ""
-"This shader has been modified on disk.\n"
-"What action should be taken?"
-msgstr ""
-"Shader នេះត្រូវបានកែប្រែនៅលើ Disk\n"
-"តើគួរធ្វើសកម្មភាពអ្វី?"
-
-msgid "Resave"
-msgstr "រក្សាទុកឡើងវិញ"
 
 msgctxt "Locale"
 msgid "Script:"
@@ -17209,71 +15766,6 @@ msgstr "ប្តូរកាំខាងក្នុង Torus"
 msgid "Change Torus Outer Radius"
 msgstr "ប្តូរកាំខាងក្រៅ Torus"
 
-msgid "Invalid type argument to convert(), use TYPE_* constants."
-msgstr "Argument ប្រភេទមិនត្រឹមត្រូវសម្រាប់ convert(), សូមប្រើ Constant TYPE_*។"
-
-msgid "Expected an integer between 0 and 2^32 - 1."
-msgstr "រំពឹងថានឹងមានចំនួនគត់រវាង 0 និង 2^32 - 1។"
-
-msgid "Expected a string of length 1 (a character)."
-msgstr "រំពឹងថានឹងមាន String ប្រវែង 1 (មួយតួអក្សរ)។"
-
-msgid "Range too big."
-msgstr "Range ធំពេក។"
-
-msgid "Cannot resize array."
-msgstr "មិនអាច Resize Array បានទេ។"
-
-msgid "Step argument is zero!"
-msgstr "Argument Step គឺសូន្យ!"
-
-msgid "Not a script with an instance."
-msgstr "មិនមែនជា Script ដែលមាន Instance ទេ។"
-
-msgid "Not based on a script."
-msgstr "មិនផ្អែកលើ Script ទេ។"
-
-msgid "Not based on a resource file."
-msgstr "មិនផ្អែកលើឯកសារធនធានទេ។"
-
-msgid "Invalid instance dictionary format (missing @path)."
-msgstr "ទម្រង់ Instance Dictionary មិនត្រឹមត្រូវ (បាត់ @path)។"
-
-msgid "Invalid instance dictionary format (can't load script at @path)."
-msgstr "ទម្រង់ Instance Dictionary មិនត្រឹមត្រូវ (មិនអាចផ្ទុក Script នៅ @path បានទេ)។"
-
-msgid "Invalid instance dictionary format (invalid script at @path)."
-msgstr "ទម្រង់ Instance Dictionary មិនត្រឹមត្រូវ (Script នៅ @path មិនត្រឹមត្រូវ)។"
-
-msgid "Invalid instance dictionary (invalid subclasses)."
-msgstr "Instance Dictionary មិនត្រឹមត្រូវ (Subclass មិនត្រឹមត្រូវ)។"
-
-msgid "Cannot instantiate GDScript class."
-msgstr "មិនអាច Instantiate GDScript Class បានទេ។"
-
-msgid "Value of type '%s' can't provide a length."
-msgstr "តម្លៃប្រភេទ '%s' មិនអាចផ្តល់ប្រវែងបានទេ។"
-
-msgid ""
-"Invalid type argument for is_instance_of(), use TYPE_* constants for built-in "
-"types."
-msgstr ""
-"Argument ប្រភេទមិនត្រឹមត្រូវសម្រាប់ is_instance_of(), សូមប្រើ Constant TYPE_* សម្រាប់ "
-"Built-in Types។"
-
-msgid "Type argument is a previously freed instance."
-msgstr "Argument ប្រភេទគឺជា Instance ដែលបាន Freed ពីមុន។"
-
-msgid ""
-"Invalid type argument for is_instance_of(), should be a TYPE_* constant, a "
-"class or a script."
-msgstr ""
-"Argument ប្រភេទមិនត្រឹមត្រូវសម្រាប់ is_instance_of(), គួរតែជា Constant TYPE_*, Class ឬ "
-"Script។"
-
-msgid "Value argument is a previously freed instance."
-msgstr "Argument តម្លៃគឺជា Instance ដែលបាន Freed ពីមុន។"
-
 msgid "Export Scene to glTF 2.0 File"
 msgstr "នាំចេញឈុតឆាកទៅជាឯកសារ glTF 2.0"
 
@@ -17361,15 +15853,6 @@ msgstr "គូស GridMap"
 msgid "GridMap Selection"
 msgstr "ការជ្រើសរើស GridMap"
 
-msgid ""
-"Change Grid Floor:\n"
-"Previous Plane (%s)\n"
-"Next Plane (%s)"
-msgstr ""
-"ប្តូរ Grid Floor:\n"
-"Plane មុន (%s)\n"
-"Plane បន្ទាប់ (%s)"
-
 msgid "GridMap"
 msgstr "GridMap"
 
@@ -17405,6 +15888,12 @@ msgstr "ជ្រើសរើសចម្ងាយ:"
 
 msgid "Selection"
 msgstr "ការជ្រើសរើស"
+
+msgid "Erase"
+msgstr "លុប"
+
+msgid "Paint"
+msgstr "លាប"
 
 msgid "Cursor Rotate X"
 msgstr "បង្វិល Cursor X"
@@ -17586,18 +16075,6 @@ msgstr "ឈ្មោះ Class ត្រូវតែជា Identifier ដែល�
 msgid "Not enough bytes for decoding bytes, or invalid format."
 msgstr "Bytes មិនគ្រប់គ្រាន់សម្រាប់ Decoding Bytes ឬទម្រង់មិនត្រឹមត្រូវ។"
 
-msgid ""
-"Unable to load .NET runtime, no compatible version was found.\n"
-"Attempting to create/edit a project will lead to a crash.\n"
-"\n"
-"Please install the .NET SDK 8.0 or later from https://get.dot.net and restart "
-"Godot."
-msgstr ""
-"មិនអាចផ្ទុក .NET Runtime បានទេ រកមិនឃើញ Version ដែលត្រូវគ្នាទេ។\n"
-"ការព្យាយាមបង្កើត/កែសម្រួលគម្រោងនឹងធ្វើឱ្យ Crash។\n"
-"\n"
-"សូមដំឡើង .NET SDK 8.0 ឬថ្មីជាងនេះពី https://get.dot.net ហើយ Restart Godot។"
-
 msgid "Failed to load .NET runtime"
 msgstr "បរាជ័យក្នុងការផ្ទុក .NET Runtime"
 
@@ -17610,18 +16087,6 @@ msgstr ""
 
 msgid ".NET assemblies not found"
 msgstr "រកមិនឃើញ .NET Assemblies ទេ"
-
-msgid ""
-"Unable to load .NET runtime, specifically hostfxr.\n"
-"Attempting to create/edit a project will lead to a crash.\n"
-"\n"
-"Please install the .NET SDK 8.0 or later from https://get.dot.net and restart "
-"Godot."
-msgstr ""
-"មិនអាចផ្ទុក .NET Runtime បានទេ ជាពិសេស hostfxr។\n"
-"ការព្យាយាមបង្កើត/កែសម្រួលគម្រោងនឹងធ្វើឱ្យ Crash។\n"
-"\n"
-"សូមដំឡើង .NET SDK 8.0 ឬថ្មីជាងនេះពី https://get.dot.net ហើយ Restart Godot។"
 
 msgctxt "Network"
 msgid "Down"
@@ -18039,6 +16504,12 @@ msgid ""
 "Was the same reference returned by multiple getters on the source object?"
 msgstr "តើ Reference ដូចគ្នាត្រូវបានត្រឡប់ដោយ Getter ច្រើននៅលើ Source Object ឬ?"
 
+msgid "Yes"
+msgstr "បាទ/ចាស"
+
+msgid "No"
+msgstr "ទេ"
+
 msgid "Sort By %s (Ascending)"
 msgstr "តម្រៀបតាម %s (លំដាប់ឡើង)"
 
@@ -18352,6 +16823,917 @@ msgstr "មុខងារ Hole punching នឹងមិនដំណើរកា
 msgid "OpenXR visibility mask must have an XRCamera3D node as their parent."
 msgstr "OpenXR visibility mask ត្រូវតែមានណូត XRCamera3D ជាមេរបស់វា។"
 
+msgid "Merge TileSetAtlasSource"
+msgstr "បញ្ចូល TileSetAtlasSource"
+
+msgid "%s (ID: %d)"
+msgstr "%s (ID: %d)"
+
+msgid "Atlas Merging"
+msgstr "ការបញ្ចូល Atlas"
+
+msgid "Merge (Keep original Atlases)"
+msgstr "បញ្ចូល (រក្សា Atlases ដើម)"
+
+msgid "Merge"
+msgstr "បញ្ចូល"
+
+msgid "Next Line After Column"
+msgstr "បន្ទាត់បន្ទាប់បន្ទាប់ពី Column"
+
+msgid "Please select two atlases or more."
+msgstr "សូមជ្រើសរើស Atlases ពីរ ឬច្រើនជាងនេះ។"
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: 0"
+msgstr ""
+"Source: %d\n"
+"Atlas Coordinates: %s\n"
+"Alternative: 0"
+
+msgid ""
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"Source: %d\n"
+"Atlas Coordinates: %s\n"
+"Alternative: %d"
+
+msgid ""
+"The selected atlas source has no valid texture. Assign a texture in the "
+"TileSet bottom tab."
+msgstr ""
+"Atlas Source ដែលបានជ្រើសរើសគ្មាន Texture ត្រឹមត្រូវទេ។ សូមកំណត់ Texture នៅក្នុង Tab "
+"ខាងក្រោមនៃ TileSet។"
+
+msgid "Base Tiles"
+msgstr "Base Tiles (ក្បឿងគោល)"
+
+msgid "Alternative Tiles"
+msgstr "Alternative Tiles (ក្បឿងជំនួស)"
+
+msgid "Reset Polygons"
+msgstr "កំណត់ Polygons ឡើងវិញ"
+
+msgid "Clear Polygons"
+msgstr "សម្អាត Polygons"
+
+msgid "Rotate Polygons Right"
+msgstr "បង្វិល Polygons ទៅស្តាំ"
+
+msgid "Rotate Polygons Left"
+msgstr "បង្វិល Polygons ទៅឆ្វេង"
+
+msgid "Flip Polygons Horizontally"
+msgstr "ត្រឡប់ Polygons ផ្តេក"
+
+msgid "Flip Polygons Vertically"
+msgstr "ត្រឡប់ Polygons បញ្ឈរ"
+
+msgid "Edit Polygons"
+msgstr "កែសម្រួល Polygons"
+
+msgid "Expand editor"
+msgstr "ពង្រីក Editor"
+
+msgid "Add polygon tool"
+msgstr "ឧបករណ៍បន្ថែម Polygon"
+
+msgid "Edit points tool"
+msgstr "ឧបករណ៍កែសម្រួល Points"
+
+msgid "Delete points tool"
+msgstr "ឧបករណ៍លុប Points"
+
+msgid "Reset to default tile shape"
+msgstr "កំណត់ទៅរាង Tile លំនាំដើមឡើងវិញ"
+
+msgid "Rotate Right"
+msgstr "បង្វិលទៅស្តាំ"
+
+msgid "Rotate Left"
+msgstr "បង្វិលទៅឆ្វេង"
+
+msgid "Flip Horizontally"
+msgstr "ត្រឡប់ផ្តេក"
+
+msgid "Flip Vertically"
+msgstr "ត្រឡប់បញ្ឈរ"
+
+msgid "Disable Snap"
+msgstr "បិទ Snap"
+
+msgid "Half-Pixel Snap"
+msgstr "Snap ពាក់កណ្តាលភីកសែល"
+
+msgid "Subdivision"
+msgstr "ការបែងចែករង"
+
+msgid "Painting Tiles Property"
+msgstr "កំពុងលាបលក្ខណៈ Tiles"
+
+msgid "Painting:"
+msgstr "កំពុងលាប:"
+
+msgid "Polygon %d"
+msgstr "Polygon %d"
+
+msgid "One Way"
+msgstr "ទិសដៅតែមួយ"
+
+msgid "One Way Margin"
+msgstr "រឹមទិសដៅតែមួយ"
+
+msgid "Linear Velocity"
+msgstr "ល្បឿនលីនេអ៊ែរ"
+
+msgid "Angular Velocity"
+msgstr "ល្បឿនមុំ"
+
+msgid "No terrains"
+msgstr "គ្មាន Terrains"
+
+msgid "No terrain"
+msgstr "គ្មាន Terrain"
+
+msgid "Painting Terrain Set"
+msgstr "កំពុងលាប Terrain Set"
+
+msgid "Painting Terrain"
+msgstr "កំពុងលាប Terrain"
+
+msgid "Drawing Rect:"
+msgstr "ចតុកោណគូរ:"
+
+msgid "Can't rotate patterns when using non-square tile grid."
+msgstr "មិនអាចបង្វិល Patterns បានទេ នៅពេលប្រើ Tile Grid ដែលមិនមែនជាការ៉េ។"
+
+msgid "Shift: Draw line."
+msgstr "Shift: គូរបន្ទាត់។"
+
+msgid "%s+Shift: Draw rectangle."
+msgstr "%s+Shift: គូរចតុកោណកែង។"
+
+msgid "No Texture Atlas Source (ID: %d)"
+msgstr "គ្មាន Texture Atlas Source (ID: %d)"
+
+msgid "Scene Collection Source (ID: %d)"
+msgstr "ប្រភព Scene Collection (ID: %d)"
+
+msgid "Empty Scene Collection Source (ID: %d)"
+msgstr "ប្រភព Scene Collection ទទេ (ID: %d)"
+
+msgid "Unknown Type Source (ID: %d)"
+msgstr "ប្រភពប្រភេទមិនស្គាល់ (ID: %d)"
+
+msgid "Add TileSet pattern"
+msgstr "បន្ថែម TileSet Pattern"
+
+msgid "Remove TileSet patterns"
+msgstr "លុប TileSet Patterns"
+
+msgid "Index: %d"
+msgstr "Index: %d"
+
+msgid "Tile with Invalid Scene"
+msgstr "Tile ដែលមានឈុតឆាក (Scene) មិនត្រឹមត្រូវ"
+
+msgid ""
+"The selected scene collection source has no scenes. Add scenes in the TileSet "
+"bottom tab."
+msgstr ""
+"Scene Collection Source ដែលបានជ្រើសរើសគ្មានឈុតឆាក (Scene) ទេ។ សូមបន្ថែមឈុតឆាក "
+"(Scene) នៅក្នុង Tab ខាងក្រោមនៃ TileSet។"
+
+msgid "Delete tiles"
+msgstr "លុប Tiles"
+
+msgid "Change selection"
+msgstr "ផ្លាស់ប្តូរការជ្រើសរើស"
+
+msgid "Move tiles"
+msgstr "ផ្លាស់ទី Tiles"
+
+msgid "Paint tiles"
+msgstr "លាប Tiles"
+
+msgid "Paste tiles"
+msgstr "Paste Tiles"
+
+msgid "Selection Tool"
+msgstr "ឧបករណ៍ជ្រើសរើស"
+
+msgid "Paint Tool"
+msgstr "ឧបករណ៍លាប"
+
+msgid "Line Tool"
+msgstr "ឧបករណ៍បន្ទាត់"
+
+msgid "Rect Tool"
+msgstr "ឧបករណ៍ចតុកោណកែង"
+
+msgid "Bucket Tool"
+msgstr "ឧបករណ៍ Bucket"
+
+msgid "Alternatively hold %s with other tools to pick tile."
+msgstr "ជាជម្រើសមួយទៀត ចុច %s ជាប់ជាមួយឧបករណ៍ផ្សេងទៀត ដើម្បីជ្រើសរើស Tile។"
+
+msgid "Alternatively use RMB to erase tiles."
+msgstr "ជាជម្រើសមួយទៀត ប្រើ RMB ដើម្បីលុប Tiles។"
+
+msgid "Rotate Tile Left"
+msgstr "បង្វិល Tile ទៅឆ្វេង"
+
+msgid "Rotate Tile Right"
+msgstr "បង្វិល Tile ទៅស្តាំ"
+
+msgid "Flip Tile Horizontally"
+msgstr "ត្រឡប់ Tile ផ្តេក"
+
+msgid "Flip Tile Vertically"
+msgstr "ត្រឡប់ Tile បញ្ឈរ"
+
+msgid "Contiguous"
+msgstr "ជាប់គ្នា"
+
+msgid "Place Random Tile"
+msgstr "ដាក់ Tile ចៃដន្យ"
+
+msgid ""
+"Modifies the chance of painting nothing instead of a randomly selected tile."
+msgstr "កែប្រែឱកាសនៃការមិនលាបអ្វីសោះ ជំនួសឱ្យការលាប Tile ដែលបានជ្រើសរើសដោយចៃដន្យ។"
+
+msgid "Scattering:"
+msgstr "ការបាចសាច:"
+
+msgid "Tiles"
+msgstr "Tiles (ក្បឿង)"
+
+msgid ""
+"This TileMap's TileSet has no Tile Source configured. Go to the TileSet "
+"bottom panel to add one."
+msgstr ""
+"TileSet របស់ TileMap នេះមិនបានកំណត់ Tile Source ទេ។ សូមទៅកាន់ Panel ខាងក្រោមនៃ "
+"TileSet ដើម្បីបន្ថែម។"
+
+msgid "Sort sources"
+msgstr "តម្រៀបប្រភព"
+
+msgid "Sort by ID (Ascending)"
+msgstr "តម្រៀបតាម ID (ឡើង)"
+
+msgid "Sort by ID (Descending)"
+msgstr "តម្រៀបតាម ID (ចុះ)"
+
+msgid "Invalid source selected."
+msgstr "Source ដែលបានជ្រើសរើសមិនត្រឹមត្រូវទេ។"
+
+msgid "Patterns"
+msgstr "លំនាំ"
+
+msgid "Drag and drop or paste a TileMap selection here to store a pattern."
+msgstr "អូស និងទម្លាក់ ឬ Paste ការជ្រើសរើស TileMap នៅទីនេះ ដើម្បីរក្សាទុក Pattern។"
+
+msgid "Paint terrain"
+msgstr "លាប Terrain"
+
+msgid "Matches Corners and Sides"
+msgstr "ផ្គូផ្គង Corners និង Sides"
+
+msgid "Matches Corners Only"
+msgstr "ផ្គូផ្គងតែ Corners ប៉ុណ្ណោះ"
+
+msgid "Matches Sides Only"
+msgstr "ផ្គូផ្គងតែ Sides ប៉ុណ្ណោះ"
+
+msgid "Terrain Set %d (%s)"
+msgstr "Terrain Set %d (%s) (សំណុំភូមិសាស្ត្រ)"
+
+msgid ""
+"Connect mode: paints a terrain, then connects it with the surrounding tiles "
+"with the same terrain."
+msgstr ""
+"របៀប Connect: លាប Terrain បន្ទាប់មក Connect វាជាមួយ Tiles ជុំវិញដែលមាន Terrain "
+"ដូចគ្នា។"
+
+msgid ""
+"Path mode: paints a terrain, then connects it to the previous tile painted "
+"within the same stroke."
+msgstr ""
+"របៀប Path: លាប Terrain បន្ទាប់មក Connect វាទៅ Tile មុនដែលបានលាបក្នុង Stroke តែមួយ។"
+
+msgid "Terrains"
+msgstr "Terrains (ភូមិសាស្ត្រ)"
+
+msgid "No Layers"
+msgstr "គ្មាន Layers"
+
+msgid "Replace Tiles with Proxies"
+msgstr "ជំនួស Tiles ដោយ Proxies"
+
+msgid "Extract TileMap layers as individual TileMapLayer nodes"
+msgstr "Extract TileMap Layers ជាណូត (Node) TileMapLayer ដាច់ដោយឡែក"
+
+msgid "Can't edit multiple layers at once."
+msgstr "មិនអាចកែសម្រួល Layers ច្រើនក្នុងពេលតែមួយបានទេ។"
+
+msgid "The selected TileMap has no layer to edit."
+msgstr "TileMap ដែលបានជ្រើសរើសគ្មាន Layer ដើម្បីកែសម្រួលទេ។"
+
+msgid "The edited layer is disabled or invisible"
+msgstr "Layer ដែលកំពុងកែសម្រួលត្រូវបានបិទ ឬមើលមិនឃើញ"
+
+msgid ""
+"The edited TileMap or TileMapLayer node has no TileSet resource.\n"
+"Create or load a TileSet resource in the Tile Set property in the inspector."
+msgstr ""
+"ណូត (Node) TileMap ឬ TileMapLayer ដែលកំពុងកែសម្រួលគ្មានធនធាន TileSet ទេ។\n"
+"បង្កើត ឬ Load ធនធាន TileSet នៅក្នុងលក្ខណៈ Tile Set ក្នុង Inspector។"
+
+msgid "TileMap"
+msgstr "TileMap"
+
+msgid "Open TileMap Dock"
+msgstr "បើក TileMap Dock"
+
+msgid "Select Next Tile Map Layer"
+msgstr "ជ្រើសរើស Tile Map Layer បន្ទាប់"
+
+msgid "Select Previous Tile Map Layer"
+msgstr "ជ្រើសរើស Tile Map Layer មុន"
+
+msgid "TileMap Layers"
+msgstr "TileMap Layers (ស្រទាប់ TileMap)"
+
+msgid "Select previous layer"
+msgstr "ជ្រើសរើស Layer មុន"
+
+msgid "Select next layer"
+msgstr "ជ្រើសរើស Layer បន្ទាប់"
+
+msgid "Select all TileMapLayers in scene"
+msgstr "ជ្រើសរើស TileMapLayers ទាំងអស់ក្នុងឈុតឆាក (Scene)"
+
+msgid "Highlight Selected TileMap Layer"
+msgstr "បន្លេច TileMap Layer ដែលបានជ្រើសរើស"
+
+msgid "Toggle grid visibility."
+msgstr "បិទ/បើកការមើលឃើញ Grid។"
+
+msgid "Advanced settings."
+msgstr "ការកំណត់កម្រិតខ្ពស់។"
+
+msgid "Automatically Replace Tiles with Proxies"
+msgstr "ជំនួស Tiles ដោយ Proxies ដោយស្វ័យប្រវត្តិ"
+
+msgid "Remove Tile Proxies"
+msgstr "លុប Tile Proxies"
+
+msgid "Create Alternative-level Tile Proxy"
+msgstr "បង្កើត Alternative-level Tile Proxy"
+
+msgid "Create Coords-level Tile Proxy"
+msgstr "បង្កើត Coords-level Tile Proxy"
+
+msgid "Create source-level Tile Proxy"
+msgstr "បង្កើត Source-level Tile Proxy"
+
+msgid "Delete All Invalid Tile Proxies"
+msgstr "លុប Tile Proxies ដែលមិនត្រឹមត្រូវទាំងអស់"
+
+msgid "Delete All Tile Proxies"
+msgstr "លុប Tile Proxies ទាំងអស់"
+
+msgid "Tile Proxies Management"
+msgstr "ការគ្រប់គ្រង Tile Proxies"
+
+msgid "Source-level proxies"
+msgstr "Source-level Proxies"
+
+msgid "Coords-level proxies"
+msgstr "Coords-level Proxies"
+
+msgid "Alternative-level proxies"
+msgstr "Alternative-level Proxies"
+
+msgid "Add a new tile proxy:"
+msgstr "បន្ថែម Tile Proxy ថ្មី:"
+
+msgid "From Source"
+msgstr "ពី Source"
+
+msgid "From Coords"
+msgstr "ពី Coords"
+
+msgid "From Alternative"
+msgstr "ពី Alternative"
+
+msgid "To Source"
+msgstr "ទៅ Source"
+
+msgid "To Coords"
+msgstr "ទៅ Coords"
+
+msgid "To Alternative"
+msgstr "ទៅ Alternative"
+
+msgid "Global actions:"
+msgstr "សកម្មភាព Global:"
+
+msgid "Clear Invalid"
+msgstr "សម្អាតអ្វីដែលមិនត្រឹមត្រូវ"
+
+msgid "Atlas"
+msgstr "Atlas"
+
+msgid "Base Tile"
+msgstr "Base Tile (ក្បឿងគោល)"
+
+msgid "Alternative Tile"
+msgstr "Alternative Tile (ក្បឿងជំនួស)"
+
+msgid ""
+"Selected tile:\n"
+"Source: %d\n"
+"Atlas coordinates: %s\n"
+"Alternative: %d"
+msgstr ""
+"Tile ដែលបានជ្រើសរើស:\n"
+"Source: %d\n"
+"Atlas Coordinates: %s\n"
+"Alternative: %d"
+
+msgid "Rendering"
+msgstr "ការបង្ហាញ"
+
+msgid "Occlusion Layer %d"
+msgstr "Occlusion Layer %d (ស្រទាប់បិទបាំង)"
+
+msgid "Physics"
+msgstr "រូបវិទ្យា"
+
+msgid "Physics Layer %d"
+msgstr "Physics Layer %d (ស្រទាប់រូបវិទ្យា)"
+
+msgid "No physics layers"
+msgstr "គ្មាន Physics Layers"
+
+msgid ""
+"Create and customize physics layers in the inspector of the TileSet resource."
+msgstr "បង្កើត និងកែសម្រួល Physics Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Navigation Layer %d"
+msgstr "Navigation Layer %d (ស្រទាប់ផ្លូវ)"
+
+msgid "No navigation layers"
+msgstr "គ្មាន Navigation Layers"
+
+msgid ""
+"Create and customize navigation layers in the inspector of the TileSet "
+"resource."
+msgstr "បង្កើត និងកែសម្រួល Navigation Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
+
+msgid "Custom Data"
+msgstr "ទិន្នន័យផ្ទាល់ខ្លួន"
+
+msgid "Custom Data %d"
+msgstr "ទិន្នន័យផ្ទាល់ខ្លួន %d"
+
+msgid "No custom data layers"
+msgstr "គ្មាន Custom Data Layers"
+
+msgid ""
+"Create and customize custom data layers in the inspector of the TileSet "
+"resource."
+msgstr "បង្កើត និងកែសម្រួល Custom Data Layers នៅក្នុង Inspector នៃធនធាន TileSet។"
+
+msgid "Select a property editor"
+msgstr "ជ្រើសរើស Property Editor"
+
+msgid ""
+"TileSet is in read-only mode. Make the resource unique to edit TileSet "
+"properties."
+msgstr ""
+"TileSet ស្ថិតក្នុង Read-only Mode។ សូមធ្វើឱ្យធនធាន Unique ដើម្បីកែសម្រួលលក្ខណៈ TileSet។"
+
+msgid "Paint properties."
+msgstr "លាបលក្ខណៈ។"
+
+msgid "Create tiles"
+msgstr "បង្កើត Tiles"
+
+msgid "Create a tile"
+msgstr "បង្កើត Tile"
+
+msgid "Remove tiles"
+msgstr "លុប Tiles"
+
+msgid "Move a tile"
+msgstr "ផ្លាស់ទី Tile"
+
+msgid "Resize a tile"
+msgstr "ផ្លាស់ប្តូរទំហំ Tile"
+
+msgid "Remove tile"
+msgstr "លុប Tile"
+
+msgid "Create tile alternatives"
+msgstr "បង្កើត Tile Alternatives"
+
+msgid "Remove Tiles Outside the Texture"
+msgstr "លុប Tiles នៅខាងក្រៅ Texture"
+
+msgid "Create tiles in non-transparent texture regions"
+msgstr "បង្កើត Tiles នៅក្នុង Texture Regions ដែលមិនថ្លា"
+
+msgid "Remove tiles in fully transparent texture regions"
+msgstr "លុប Tiles នៅក្នុង Texture Regions ដែលថ្លាទាំងស្រុង"
+
+msgid ""
+"The tile's unique identifier within this TileSet. Each tile stores its source "
+"ID, so changing one may make tiles invalid."
+msgstr ""
+"Unique Identifier របស់ Tile នៅក្នុង TileSet នេះ។ Tile នីមួយៗរក្សាទុក Source ID របស់វា "
+"ដូច្នេះការផ្លាស់ប្តូរមួយអាចធ្វើឱ្យ Tiles មិនត្រឹមត្រូវ។"
+
+msgid ""
+"The human-readable name for the atlas. Use a descriptive name here for "
+"organizational purposes (such as \"terrain\", \"decoration\", etc.)."
+msgstr ""
+"ឈ្មោះដែលអាចអានបានសម្រាប់ Atlas។ ប្រើឈ្មោះដែលពិពណ៌នានៅទីនេះសម្រាប់គោលបំណងរៀបចំ (ដូចជា "
+"\"terrain\", \"decoration\" ជាដើម)។"
+
+msgid "The image from which the tiles will be created."
+msgstr "រូបភាពដែល Tiles នឹងត្រូវបានបង្កើតពី។"
+
+msgid ""
+"The margins on the image's edges that should not be selectable as tiles (in "
+"pixels). Increasing this can be useful if you download a tilesheet image that "
+"has margins on the edges (e.g. for attribution)."
+msgstr ""
+"Margins នៅគែមរូបភាពដែលមិនគួរជ្រើសរើសជា Tiles (គិតជា Pixels)។ "
+"ការបង្កើនវាអាចមានប្រយោជន៍ ប្រសិនបើអ្នក Download រូបភាព Tilesheet ដែលមាន Margins "
+"នៅគែម (ឧ. សម្រាប់ Attribution)។"
+
+msgid ""
+"The separation between each tile on the atlas in pixels. Increasing this can "
+"be useful if the tilesheet image you're using contains guides (such as "
+"outlines between every tile)."
+msgstr ""
+"ការបំបែករវាង Tile នីមួយៗនៅលើ Atlas គិតជា Pixels។ ការបង្កើនវាអាចមានប្រយោជន៍ "
+"ប្រសិនបើរូបភាព Tilesheet ដែលអ្នកកំពុងប្រើមាន Guides (ដូចជា Outlines រវាង Tile នីមួយៗ)។"
+
+msgid ""
+"The size of each tile on the atlas in pixels. In most cases, this should "
+"match the tile size defined in the TileMap property (although this is not "
+"strictly necessary)."
+msgstr ""
+"ទំហំនៃ Tile នីមួយៗនៅលើ Atlas គិតជា Pixels។ ក្នុងករណីភាគច្រើន វាគួរតែត្រូវនឹងទំហំ Tile "
+"ដែលបានកំណត់នៅក្នុងលក្ខណៈ TileMap (ទោះបីជាវាមិនចាំបាច់ក៏ដោយ)។"
+
+msgid ""
+"If checked, adds a 1-pixel transparent edge around each tile to prevent "
+"texture bleeding when filtering is enabled. It's recommended to leave this "
+"enabled unless you're running into rendering issues due to texture padding."
+msgstr ""
+"ប្រសិនបើបានធីក វានឹងបន្ថែមគែមថ្លា 1 Pixel នៅជុំវិញ Tile នីមួយៗ ដើម្បីការពារ Texture "
+"Bleeding នៅពេល Filtering ត្រូវបានបើក។ វាត្រូវបានណែនាំឱ្យបើកវា លើកលែងតែអ្នកជួបបញ្ហា "
+"Rendering ដោយសារ Texture Padding។"
+
+msgid ""
+"The position of the tile's top-left corner in the atlas. The position and "
+"size must be within the atlas and can't overlap another tile.\n"
+"Each painted tile has associated atlas coords, so changing this property may "
+"cause your TileMaps to not display properly."
+msgstr ""
+"ទីតាំងនៃជ្រុងខាងឆ្វេងខាងលើរបស់ Tile នៅក្នុង Atlas។ ទីតាំង និងទំហំត្រូវតែស្ថិតនៅក្នុង Atlas "
+"ហើយមិនអាចត្រួតស៊ីគ្នាជាមួយ Tile ផ្សេងទៀតបានទេ។\n"
+"Tile នីមួយៗដែលបានលាបមាន Atlas Coords ដែលទាក់ទង ដូច្នេះការផ្លាស់ប្តូរលក្ខណៈនេះអាចធ្វើឱ្យ "
+"TileMaps របស់អ្នកមិនបង្ហាញត្រឹមត្រូវ។"
+
+msgid "The unit size of the tile."
+msgstr "ទំហំ Unit របស់ Tile។"
+
+msgid ""
+"Number of columns for the animation grid. If number of columns is lower than "
+"number of frames, the animation will automatically adjust row count."
+msgstr ""
+"ចំនួន Columns សម្រាប់ Animation Grid។ ប្រសិនបើចំនួន Columns តិចជាងចំនួន Frames Animation "
+"នឹងកែសម្រួលចំនួន Rows ដោយស្វ័យប្រវត្តិ។"
+
+msgid "The space (in tiles) between each frame of the animation."
+msgstr "ចន្លោះ (គិតជា Tiles) រវាង Frame នីមួយៗនៃ Animation។"
+
+msgid "Animation speed in frames per second."
+msgstr "ល្បឿន Animation គិតជា Frames ក្នុងមួយវិនាទី។"
+
+msgid ""
+"Determines how animation will start. In \"Default\" mode all tiles start "
+"animating at the same frame. In \"Random Start Times\" mode, each tile starts "
+"animation with a random offset."
+msgstr ""
+"កំណត់របៀបដែល Animation នឹងចាប់ផ្តើម។ ក្នុងរបៀប \"Default\" Tiles ទាំងអស់ចាប់ផ្តើម "
+"Animate នៅ Frame ដូចគ្នា។ ក្នុងរបៀប \"Random Start Times\" Tile នីមួយៗចាប់ផ្តើម "
+"Animation ដោយមាន Offset ចៃដន្យ។"
+
+msgid "If [code]true[/code], the tile is horizontally flipped."
+msgstr "ប្រសិនបើ [code]true[/code] Tile ត្រូវបានត្រឡប់ផ្តេក។"
+
+msgid "If [code]true[/code], the tile is vertically flipped."
+msgstr "ប្រសិនបើ [code]true[/code] Tile ត្រូវបានត្រឡប់បញ្ឈរ។"
+
+msgid ""
+"If [code]true[/code], the tile is rotated 90 degrees [i]counter-clockwise[/i] "
+"and then flipped vertically. In practice, this means that to rotate a tile by "
+"90 degrees clockwise without flipping it, you should enable [b]Flip H[/b] and "
+"[b]Transpose[/b]. To rotate a tile by 180 degrees clockwise, enable [b]Flip "
+"H[/b] and [b]Flip V[/b]. To rotate a tile by 270 degrees clockwise, enable "
+"[b]Flip V[/b] and [b]Transpose[/b]."
+msgstr ""
+"ប្រសិនបើ [code]true[/code] Tile ត្រូវបានបង្វិល 90 ដឺក្រេ [i]Counter-clockwise[/i] "
+"ហើយបន្ទាប់មកត្រឡប់បញ្ឈរ។ ក្នុងការអនុវត្ត នេះមានន័យថា ដើម្បីបង្វិល Tile 90 ដឺក្រេ Clockwise "
+"ដោយមិនត្រឡប់វា អ្នកគួរតែបើក [b]Flip H[/b] និង [b]Transpose[/b]។ ដើម្បីបង្វិល Tile 180 "
+"ដឺក្រេ Clockwise សូមបើក [b]Flip H[/b] និង [b]Flip V[/b]។ ដើម្បីបង្វិល Tile 270 ដឺក្រេ "
+"Clockwise សូមបើក [b]Flip V[/b] និង [b]Transpose[/b]។"
+
+msgid ""
+"The origin to use for drawing the tile. This can be used to visually offset "
+"the tile compared to the base tile."
+msgstr ""
+"Origin ដែលត្រូវប្រើសម្រាប់គូរ Tile។ នេះអាចត្រូវបានប្រើដើម្បី Offset Tile ជាលក្ខណៈ Visual "
+"បើធៀបនឹង Base Tile។"
+
+msgid "The color multiplier to use when rendering the tile."
+msgstr "Color Multiplier ដែលត្រូវប្រើនៅពេល Render Tile។"
+
+msgid ""
+"The material to use for this tile. This can be used to apply a different "
+"blend mode or custom shaders to a single tile."
+msgstr ""
+"Material ដែលត្រូវប្រើសម្រាប់ Tile នេះ។ នេះអាចត្រូវបានប្រើដើម្បីអនុវត្ត Blend Mode ផ្សេងគ្នា "
+"ឬ Custom Shaders ទៅ Tile តែមួយ។"
+
+msgid ""
+"The sorting order for this tile. Higher values will make the tile render in "
+"front of others on the same layer. The index is relative to the TileMap's own "
+"Z index."
+msgstr ""
+"Sorting Order សម្រាប់ Tile នេះ។ តម្លៃខ្ពស់ជាងនឹងធ្វើឱ្យ Tile Render នៅពីមុខគេនៅលើ Layer "
+"ដូចគ្នា។ Index គឺ Relative ទៅនឹង Z Index របស់ TileMap ខ្លួនឯង។"
+
+msgid ""
+"The vertical offset to use for tile sorting based on its Y coordinate (in "
+"pixels). This allows using layers as if they were on different height for top-"
+"down games. Adjusting this can help alleviate issues with sorting certain "
+"tiles. Only effective if Y Sort Enabled is true on the TileMap layer the tile "
+"is placed on."
+msgstr ""
+"Vertical Offset ដែលត្រូវប្រើសម្រាប់ Tile Sorting ផ្អែកលើ Y Coordinate របស់វា (គិតជា "
+"Pixels)។ នេះអនុញ្ញាតឱ្យប្រើ Layers ហាក់ដូចជាវានៅកម្ពស់ខុសគ្នាសម្រាប់ហ្គេម Top-down។ "
+"ការកែសម្រួលវាអាចជួយកាត់បន្ថយបញ្ហាក្នុងការ Sort Tiles មួយចំនួន។ មានប្រសិទ្ធភាពតែប្រសិនបើ Y "
+"Sort Enabled គឺ True នៅលើ TileMap Layer ដែល Tile ត្រូវបានដាក់។"
+
+msgid ""
+"The index of the terrain set this tile belongs to. [code]-1[/code] means it "
+"will not be used in terrains."
+msgstr ""
+"Index នៃ Terrain Set ដែល Tile នេះជាកម្មសិទ្ធិ។ [code]-1[/code] "
+"មានន័យថាវានឹងមិនត្រូវបានប្រើក្នុង Terrains ទេ។"
+
+msgid ""
+"The index of the terrain inside the terrain set this tile belongs to. "
+"[code]-1[/code] means it will not be used in terrains."
+msgstr ""
+"Index នៃ Terrain នៅក្នុង Terrain Set ដែល Tile នេះជាកម្មសិទ្ធិ។ [code]-1[/code] "
+"មានន័យថាវានឹងមិនត្រូវបានប្រើក្នុង Terrains ទេ។"
+
+msgid ""
+"The relative probability of this tile appearing when painting with \"Place "
+"Random Tile\" enabled."
+msgstr ""
+"Relative Probability ដែល Tile នេះនឹងលេចឡើងនៅពេលលាបដោយបើក \"Place Random Tile\"។"
+
+msgid ""
+"The current atlas source has tiles outside the texture.\n"
+"You can clear it using \"%s\" option in the 3 dots menu."
+msgstr ""
+"Atlas Source បច្ចុប្បន្នមាន Tiles នៅខាងក្រៅ Texture។\n"
+"អ្នកអាចសម្អាតវាដោយប្រើជម្រើស \"%s\" នៅក្នុងម៉ឺនុយ 3 ចំណុច។"
+
+msgid "Setup"
+msgstr "Setup"
+
+msgid ""
+"Atlas setup. Add/Remove tiles tool (use the shift key to create big tiles, "
+"control for rectangle editing)."
+msgstr ""
+"Atlas Setup។ ឧបករណ៍បន្ថែម/លុប Tiles (ប្រើគ្រាប់ចុច Shift ដើម្បីបង្កើត Tiles ធំ, Control "
+"សម្រាប់ការកែសម្រួល Rectangle)។"
+
+msgid "Select tiles."
+msgstr "ជ្រើសរើស Tiles។"
+
+msgid ""
+"No tiles selected.\n"
+"Select one or more tiles from the palette to edit its properties."
+msgstr ""
+"មិនបានជ្រើសរើស Tiles ទេ។\n"
+"ជ្រើសរើស Tile មួយ ឬច្រើនពី Palette ដើម្បីកែសម្រួលលក្ខណៈរបស់វា។"
+
+msgid "Paint Properties:"
+msgstr "លក្ខណៈលាប:"
+
+msgid "Create Tiles in Non-Transparent Texture Regions"
+msgstr "បង្កើត Tiles នៅក្នុង Texture Regions ដែលមិនថ្លា"
+
+msgid "Remove Tiles in Fully Transparent Texture Regions"
+msgstr "លុប Tiles នៅក្នុង Texture Regions ដែលថ្លាទាំងស្រុង"
+
+msgid "Create an Alternative Tile"
+msgstr "បង្កើត Alternative Tile"
+
+msgid "Create a Tile"
+msgstr "បង្កើត Tile"
+
+msgid "Auto Create Tiles in Non-Transparent Texture Regions?"
+msgstr "បង្កើត Tiles ដោយស្វ័យប្រវត្តិនៅក្នុង Texture Regions ដែលមិនថ្លាឬ?"
+
+msgid ""
+"The atlas's texture was modified.\n"
+"Would you like to automatically create tiles in the atlas?"
+msgstr ""
+"Texture របស់ Atlas ត្រូវបានកែប្រែ។\n"
+"តើអ្នកចង់បង្កើត Tiles នៅក្នុង Atlas ដោយស្វ័យប្រវត្តិឬ?"
+
+msgid "Invalid texture selected."
+msgstr "Texture ដែលបានជ្រើសរើសមិនត្រឹមត្រូវទេ។"
+
+msgid "Add a new atlas source"
+msgstr "បន្ថែម Atlas Source ថ្មី"
+
+msgid "Remove source"
+msgstr "លុប Source"
+
+msgid "Add atlas source"
+msgstr "បន្ថែម Atlas Source"
+
+msgid "TileSet"
+msgstr "TileSet"
+
+msgid "Open TileSet Dock"
+msgstr "បើក TileSet Dock"
+
+msgid "Tile Sources"
+msgstr "ប្រភព Tile"
+
+msgid "Sort Sources"
+msgstr "តម្រៀបប្រភព"
+
+msgid "A palette of tiles made from a texture."
+msgstr "Palette នៃ Tiles ដែលធ្វើពី Texture។"
+
+msgid "Scenes Collection"
+msgstr "ការប្រមូលផ្តុំ Scene"
+
+msgid "A collection of scenes that can be instantiated and placed as tiles."
+msgstr "Collection នៃឈុតឆាក (Scene) ដែលអាចត្រូវបាន Instantiate និងដាក់ជា Tiles។"
+
+msgid "Open Atlas Merging Tool"
+msgstr "បើកឧបករណ៍បញ្ចូល Atlas"
+
+msgid "Manage Tile Proxies"
+msgstr "គ្រប់គ្រង Tile Proxies"
+
+msgid ""
+"No TileSet source selected. Select or create a TileSet source.\n"
+"You can create a new source by using the Add button on the left or by "
+"dropping a tileset texture onto the source list."
+msgstr ""
+"មិនបានជ្រើសរើស TileSet Source ទេ។ សូមជ្រើសរើស ឬបង្កើត TileSet Source។\n"
+"អ្នកអាចបង្កើត Source ថ្មីដោយប្រើប៊ូតុង Add នៅខាងឆ្វេង ឬដោយទម្លាក់ Tileset Texture "
+"ទៅលើបញ្ជី Source។"
+
+msgid "Add new patterns in the TileMap editing mode."
+msgstr "បន្ថែម Patterns ថ្មីក្នុងរបៀបកែសម្រួល TileMap។"
+
+msgid ""
+"Warning: Modifying a source ID will result in all TileMaps using that source "
+"to reference an invalid source instead. This may result in unexpected data "
+"loss. Change this ID carefully."
+msgstr ""
+"ការព្រមាន: ការកែប្រែ Source ID នឹងធ្វើឱ្យ TileMaps ទាំងអស់ដែលប្រើ Source នោះ "
+"Reference ទៅ Source ដែលមិនត្រឹមត្រូវជំនួសវិញ។ នេះអាចបណ្តាលឱ្យបាត់បង់ទិន្នន័យដោយមិនរំពឹងទុក។ "
+"សូមផ្លាស់ប្តូរ ID នេះដោយប្រុងប្រយ័ត្ន។"
+
+msgid "Add a Scene Tile"
+msgstr "បន្ថែម Scene Tile"
+
+msgid "Remove a Scene Tile"
+msgstr "លុប Scene Tile"
+
+msgid "Drag and drop scenes here or use the Add button."
+msgstr "អូស និងទម្លាក់ឈុតឆាក (Scene) នៅទីនេះ ឬប្រើប៊ូតុង Add។"
+
+msgid ""
+"The human-readable name for the scene collection. Use a descriptive name here "
+"for organizational purposes (such as \"obstacles\", \"decoration\", etc.)."
+msgstr ""
+"ឈ្មោះដែលអាចអានបានសម្រាប់ Scene Collection។ ប្រើឈ្មោះដែលពិពណ៌នានៅទីនេះសម្រាប់គោលបំណងរៀបចំ "
+"(ដូចជា \"obstacles\", \"decoration\" ជាដើម)។"
+
+msgid ""
+"ID of the scene tile in the collection. Each painted tile has associated ID, "
+"so changing this property may cause your TileMaps to not display properly."
+msgstr ""
+"ID នៃ Scene Tile នៅក្នុង Collection។ Tile នីមួយៗដែលបានលាបមាន ID ដែលទាក់ទង "
+"ដូច្នេះការផ្លាស់ប្តូរលក្ខណៈនេះអាចធ្វើឱ្យ TileMaps របស់អ្នកមិនបង្ហាញត្រឹមត្រូវ។"
+
+msgid "Absolute path to the scene associated with this tile."
+msgstr "Absolute Path ទៅឈុតឆាក (Scene) ដែលទាក់ទងនឹង Tile នេះ។"
+
+msgid ""
+"If [code]true[/code], a placeholder marker will be displayed on top of the "
+"scene's preview. The marker is displayed anyway if the scene has no valid "
+"preview."
+msgstr ""
+"ប្រសិនបើ [code]true[/code] Placeholder Marker នឹងត្រូវបានបង្ហាញនៅពីលើ Preview "
+"របស់ឈុតឆាក (Scene)។ Marker នឹងត្រូវបានបង្ហាញដដែល ប្រសិនបើឈុតឆាក (Scene) គ្មាន Preview "
+"ត្រឹមត្រូវ។"
+
+msgid "Scenes collection properties:"
+msgstr "លក្ខណៈ Scenes Collection:"
+
+msgid "Tile properties:"
+msgstr "លក្ខណៈ Tile:"
+
+msgid "Eraser Tool"
+msgstr "ឧបករណ៍លុប"
+
+msgid "Picker Tool"
+msgstr "ឧបករណ៍ជ្រើសរើស"
+
+msgid ""
+"Source ID: %d\n"
+"Texture path: %s"
+msgstr ""
+"Source ID: %d\n"
+"Texture Path: %s"
+
+msgid "Source ID: %d"
+msgstr "Source ID: %d"
+
+msgid ""
+"The TileMap node is deprecated as it is superseded by the use of multiple "
+"TileMapLayer nodes.\n"
+"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
+"panel with this node selected, click the toolbox icon in the top-right corner "
+"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
+msgstr ""
+"ណូត TileMap ត្រូវបានលុបបំបាត់ ព្រោះវាត្រូវបានជំនួសដោយការប្រើប្រាស់ណូត TileMapLayer ច្រើន។\n"
+"ដើម្បីបំប្លែង TileMap ទៅជាសំណុំណូត TileMapLayer សូមបើកផ្ទាំងខាងក្រោម TileMap "
+"ដោយជ្រើសរើសណូតនេះ ចុចលើរូបតំណាង toolbox នៅជ្រុងខាងស្តាំខាងលើ ហើយជ្រើសរើស \"Extract "
+"TileMap layers as individual TileMapLayer nodes\"។"
+
+msgid ""
+"A Y-sorted layer has the same Z-index value as a not Y-sorted layer.\n"
+"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
+"Y-sorted as a whole with tiles from Y-sorted layers."
+msgstr ""
+"Layer ដែល Y-sorted មានតម្លៃ Z-index ដូចគ្នានឹង layer ដែលមិន Y-sorted។\n"
+"នេះអាចនាំឱ្យមានឥរិយាបថដែលមិនចង់បាន ព្រោះ layer ដែលមិន Y-sorted នឹងត្រូវបាន Y-sorted "
+"ទាំងមូលជាមួយ tiles ពី layer ដែល Y-sorted។"
+
+msgid ""
+"A TileMap layer is set as Y-sorted, but Y-sort is not enabled on the TileMap "
+"node itself."
+msgstr ""
+"Layer TileMap ត្រូវបានកំណត់ជា Y-sorted ប៉ុន្តែ Y-sort មិនត្រូវបានបើកនៅលើណូត TileMap "
+"ខ្លួនឯងទេ។"
+
+msgid ""
+"The TileMap node is set as Y-sorted, but Y-sort is not enabled on any of the "
+"TileMap's layers.\n"
+"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
+"Y-sorted as a whole."
+msgstr ""
+"ណូត TileMap ត្រូវបានកំណត់ជា Y-sorted ប៉ុន្តែ Y-sort មិនត្រូវបានបើកនៅលើ layer ណាមួយរបស់ "
+"TileMap ទេ។\n"
+"នេះអាចនាំឱ្យមានឥរិយាបថដែលមិនចង់បាន ព្រោះ layer ដែលមិន Y-sorted នឹងត្រូវបាន Y-sorted "
+"ទាំងមូល។"
+
+msgid ""
+"Isometric TileSet will likely not look as intended without Y-sort enabled for "
+"the TileMap and all of its layers."
+msgstr ""
+"Isometric TileSet ទំនងជាមិនមើលទៅដូចការរំពឹងទុកទេ ប្រសិនបើមិនបានបើក Y-sort សម្រាប់ "
+"TileMap និង layer ទាំងអស់របស់វា។"
+
 msgid "E constant (2.718282). Represents the base of the natural logarithm."
 msgstr "ថេរ E (2.718282)។ តំណាងឱ្យគោលនៃលោការីតធម្មជាតិ។"
 
@@ -18376,15 +17758,6 @@ msgstr "ថេរ Tau (6.283185) ឬ 360 ដឺក្រេ។"
 msgid "Sqrt2 constant (1.414214). Square root of 2."
 msgstr "ថេរ Sqrt2 (1.414214)។ ឫសការ៉េនៃ 2។"
 
-msgid "Drag and drop nodes here to attach them."
-msgstr "អូស និងទម្លាក់ណូតនៅទីនេះ ដើម្បីភ្ជាប់វា។"
-
-msgid "Add Input"
-msgstr "បន្ថែម Input"
-
-msgid "Add Output"
-msgstr "បន្ថែម Output"
-
 msgid "Int"
 msgstr "Int"
 
@@ -18399,6 +17772,15 @@ msgstr "Vector4"
 
 msgid "Sampler"
 msgstr "Sampler (អ្នកសំណាក)"
+
+msgid "Drag and drop nodes here to attach them."
+msgstr "អូស និងទម្លាក់ណូតនៅទីនេះ ដើម្បីភ្ជាប់វា។"
+
+msgid "Add Input"
+msgstr "បន្ថែម Input"
+
+msgid "Add Output"
+msgstr "បន្ថែម Output"
 
 msgid "[default]"
 msgstr "[លំនាំដើម]"
@@ -18853,18 +18235,6 @@ msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់រ
 msgid "'%s' input parameter for vertex shader mode."
 msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់របៀប vertex shader។"
 
-msgid "'%s' input parameter for start shader mode."
-msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់របៀប start shader។"
-
-msgid "'%s' input parameter for process shader mode."
-msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់របៀប process shader។"
-
-msgid "'%s' input parameter for start and process shader modes."
-msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់របៀប start និង process shader។"
-
-msgid "'%s' input parameter for process and collide shader modes."
-msgstr "ប៉ារ៉ាម៉ែត្រ input '%s' សម្រាប់របៀប process និង collide shader។"
-
 msgid ""
 "A node for help to multiply a position input vector by rotation using "
 "specific axis. Intended to work with emitters."
@@ -19208,9 +18578,6 @@ msgstr "ត្រឡប់តម្លៃ depth ដែលទទួលបាន�
 msgid "Reconstructs the World Position of the Node from the depth texture."
 msgstr "បង្កើត World Position របស់ណូតឡើងវិញពី depth texture។"
 
-msgid "Unpacks the Screen Normal Texture in World Space"
-msgstr "Unpack Screen Normal Texture នៅក្នុង World Space"
-
 msgid "Perform the 2D texture lookup."
 msgstr "ធ្វើការ lookup texture 2D។"
 
@@ -19325,13 +18692,6 @@ msgstr ""
 
 msgid "Returns a random value between the minimum and maximum input values."
 msgstr "ត្រឡប់តម្លៃចៃដន្យរវាងតម្លៃ input អប្បបរមា និងអតិបរមា។"
-
-msgid ""
-"Builds a rotation matrix from the given axis and angle, multiply the input "
-"vector by it and returns both this vector and a matrix."
-msgstr ""
-"បង្កើត rotation matrix ពីអ័ក្ស និងមុំដែលបានផ្តល់ឱ្យ គុណវ៉ិចទ័រ input ជាមួយវា "
-"ហើយត្រឡប់ទាំងវ៉ិចទ័រនេះ និង matrix។"
 
 msgid "Vector function."
 msgstr "អនុគមន៍ Vector។"
@@ -19732,9 +19092,6 @@ msgstr "តួអក្សរ '%s' មិនអាចជាតួអក្សរ
 msgid "The package must have at least one '.' separator."
 msgstr "កញ្ចប់កម្មវិធីត្រូវតែមានយ៉ាងហោចណាស់សញ្ញា '.' មួយ។"
 
-msgid "Error creating keystores directory:"
-msgstr "កំហុសក្នុងការបង្កើតថត keystores:"
-
 msgid "Invalid package name:"
 msgstr "ឈ្មោះកញ្ចប់កម្មវិធីមិនត្រឹមត្រូវ:"
 
@@ -19853,11 +19210,6 @@ msgid "Custom Android source template not found."
 msgstr "រកមិនឃើញ Android source template ផ្ទាល់ខ្លួនទេ។"
 
 msgid ""
-"Android build template not installed in the project. Install it from the "
-"Project menu."
-msgstr "Android build template មិនទាន់បានដំឡើងនៅក្នុងគម្រោងទេ។ សូមដំឡើងវាពីម៉ឺនុយ Project។"
-
-msgid ""
 "Either Debug Keystore, Debug User AND Debug Password settings must be "
 "configured OR none of them."
 msgstr ""
@@ -19877,51 +19229,11 @@ msgstr ""
 msgid "Release keystore incorrectly configured in the export preset."
 msgstr "Release keystore ត្រូវបានកំណត់មិនត្រឹមត្រូវនៅក្នុង export preset។"
 
-msgid "A valid Java SDK path is required in Editor Settings."
-msgstr "Java SDK path ដែលត្រឹមត្រូវត្រូវបានទាមទារនៅក្នុង Editor Settings។"
-
-msgid "Invalid Java SDK path in Editor Settings."
-msgstr "Java SDK path មិនត្រឹមត្រូវនៅក្នុង Editor Settings។"
-
-msgid "Missing 'bin' directory!"
-msgstr "បាត់ថត 'bin'!"
-
-msgid "Unable to find 'java' command using the Java SDK path."
-msgstr "មិនអាចរកឃើញពាក្យបញ្ជា 'java' ដោយប្រើ Java SDK path បានទេ។"
-
-msgid "Please check the Java SDK directory specified in Editor Settings."
-msgstr "សូមពិនិត្យមើលថត Java SDK ដែលបានបញ្ជាក់នៅក្នុង Editor Settings។"
-
-msgid "A valid Android SDK path is required in Editor Settings."
-msgstr "Android SDK path ដែលត្រឹមត្រូវត្រូវបានទាមទារនៅក្នុង Editor Settings។"
-
-msgid "Invalid Android SDK path in Editor Settings."
-msgstr "Android SDK path មិនត្រឹមត្រូវនៅក្នុង Editor Settings។"
-
-msgid "Missing 'platform-tools' directory!"
-msgstr "បាត់ថត 'platform-tools'!"
-
-msgid "Unable to find Android SDK platform-tools' adb command."
-msgstr "មិនអាចរកឃើញពាក្យបញ្ជា adb របស់ Android SDK platform-tools បានទេ។"
-
-msgid "Please check in the Android SDK directory specified in Editor Settings."
-msgstr "សូមពិនិត្យមើលនៅក្នុងថត Android SDK ដែលបានបញ្ជាក់នៅក្នុង Editor Settings។"
-
-msgid "Missing 'build-tools' directory!"
-msgstr "បាត់ថត 'build-tools'!"
-
 msgid "Unable to find Android SDK build-tools' apksigner command."
 msgstr "មិនអាចរកឃើញពាក្យបញ្ជា apksigner របស់ Android SDK build-tools បានទេ។"
 
-msgid ""
-"ETC2/ASTC texture compression is required for Android export. In Project "
-"Settings, search for 'ETC2' in the search field, or enable 'Advanced "
-"Settings' and go to Rendering > Textures > VRAM Compression to enable 'Import "
-"ETC2 ASTC'."
-msgstr ""
-"ការបង្ហាប់ texture ETC2/ASTC ត្រូវបានទាមទារសម្រាប់ Android export។ នៅក្នុង Project "
-"Settings សូមស្វែងរក 'ETC2' ឬបើក 'Advanced Settings' ហើយចូលទៅកាន់ Rendering > "
-"Textures > VRAM Compression ដើម្បីបើក 'Import ETC2 ASTC'។"
+msgid "Please check in the Android SDK directory specified in Editor Settings."
+msgstr "សូមពិនិត្យមើលនៅក្នុងថត Android SDK ដែលបានបញ្ជាក់នៅក្នុង Editor Settings។"
 
 msgid "\"Use Gradle Build\" is required for transparent background on Android"
 msgstr "\"Use Gradle Build\" ត្រូវបានទាមទារសម្រាប់ផ្ទៃខាងក្រោយថ្លានៅលើ Android"
@@ -19950,9 +19262,6 @@ msgid ""
 msgstr ""
 "ឈ្មោះគម្រោងមិនត្រូវនឹងតម្រូវការសម្រាប់ទម្រង់ឈ្មោះកញ្ចប់កម្មវិធីទេ ហើយនឹងត្រូវបានធ្វើបច្ចុប្បន្នភាពទៅជា "
 "\"%s\"។ សូមបញ្ជាក់ឈ្មោះកញ្ចប់កម្មវិធីឱ្យច្បាស់លាស់ ប្រសិនបើចាំបាច់។"
-
-msgid "AAB signing is not supported"
-msgstr "ការ sign AAB មិនត្រូវបានគាំទ្រទេ"
 
 msgid "Signing debug APK..."
 msgstr "កំពុង sign debug APK..."
@@ -20021,13 +19330,6 @@ msgstr "ឈ្មោះឯកសារមិនត្រឹមត្រូវ! A
 
 msgid "Unsupported export format!"
 msgstr "ទម្រង់ export មិនត្រូវបានគាំទ្រ!"
-
-msgid ""
-"Trying to build from a gradle built template, but no version info for it "
-"exists. Please reinstall from the 'Project' menu."
-msgstr ""
-"កំពុងព្យាយាម build ពី gradle built template ប៉ុន្តែមិនមានព័ត៌មាន version សម្រាប់វាទេ។ "
-"សូមដំឡើងឡើងវិញពីម៉ឺនុយ 'Project'។"
 
 msgid ""
 "Java SDK path must be configured in Editor Settings at 'export/android/"
@@ -20105,12 +19407,6 @@ msgstr "មិនអាច unzip APK បណ្តោះអាសន្នដែ�
 
 msgid "Metal renderer require iOS 14+."
 msgstr "Metal renderer ត្រូវការ iOS 14+។"
-
-msgid "Export Icons"
-msgstr "Export Icons"
-
-msgid "Could not open a directory at path \"%s\"."
-msgstr "មិនអាចបើកថតនៅ path \"%s\" បានទេ។"
 
 msgid "Debug Script Export"
 msgstr "Debug Script Export"
@@ -20355,6 +19651,9 @@ msgstr "មិនអាច sign ថត %s បានទេ។"
 msgid "Cannot sign file %s."
 msgstr "មិនអាច sign ឯកសារ %s បានទេ។"
 
+msgid "Could not open \"%s\"."
+msgstr "មិនអាចបើក \"%s\" បានទេ។"
+
 msgid "Relative symlinks are not supported, exported \"%s\" might be broken!"
 msgstr "Relative symlinks មិនត្រូវបានគាំទ្រទេ \"%s\" ដែលបាន export អាចនឹងខូច!"
 
@@ -20382,6 +19681,12 @@ msgstr "`hdiutil create` បានបរាជ័យ - ឯកសារមាន�
 msgid "`hdiutil create` failed."
 msgstr "`hdiutil create` បានបរាជ័យ។"
 
+msgid "Could not create directory \"%s\"."
+msgstr "មិនអាចបង្កើតថត \"%s\" បានទេ។"
+
+msgid "Could not create directory: \"%s\"."
+msgstr "មិនអាចបង្កើតថត: \"%s\" បានទេ។"
+
 msgid "Exporting for macOS"
 msgstr "កំពុង Export សម្រាប់ macOS"
 
@@ -20393,12 +19698,6 @@ msgstr "រកមិនឃើញ template app ដើម្បី export: \"%s\"�
 
 msgid "Invalid export format."
 msgstr "ទម្រង់ export មិនត្រឹមត្រូវ។"
-
-msgid "Could not create directory: \"%s\"."
-msgstr "មិនអាចបង្កើតថត: \"%s\" បានទេ។"
-
-msgid "Could not create directory \"%s\"."
-msgstr "មិនអាចបង្កើតថត \"%s\" បានទេ។"
 
 msgid ""
 "Relative symlinks are not supported on this OS, the exported project might be "
@@ -20414,9 +19713,6 @@ msgid ""
 msgstr ""
 "មិនអាចកំណត់ Unix permissions សម្រាប់ executable \"%s\" បានទេ។ ប្រើ \"chmod +x\" "
 "ដើម្បីកំណត់វា បន្ទាប់ពីផ្ទេរ .app ដែលបាន export ទៅកាន់ macOS ឬ Linux។"
-
-msgid "Could not open \"%s\"."
-msgstr "មិនអាចបើក \"%s\" បានទេ។"
 
 msgid ""
 "Requested template binary \"%s\" not found. It might be missing from your "
@@ -20916,52 +20212,6 @@ msgid ""
 msgstr "ឆ្អឹងនេះខ្វះ REST pose ដែលត្រឹមត្រូវ។ សូមចូលទៅកាន់ណូត Skeleton2D ហើយកំណត់មួយ។"
 
 msgid ""
-"The TileMap node is deprecated as it is superseded by the use of multiple "
-"TileMapLayer nodes.\n"
-"To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom "
-"panel with this node selected, click the toolbox icon in the top-right corner "
-"and choose \"Extract TileMap layers as individual TileMapLayer nodes\"."
-msgstr ""
-"ណូត TileMap ត្រូវបានលុបបំបាត់ ព្រោះវាត្រូវបានជំនួសដោយការប្រើប្រាស់ណូត TileMapLayer ច្រើន។\n"
-"ដើម្បីបំប្លែង TileMap ទៅជាសំណុំណូត TileMapLayer សូមបើកផ្ទាំងខាងក្រោម TileMap "
-"ដោយជ្រើសរើសណូតនេះ ចុចលើរូបតំណាង toolbox នៅជ្រុងខាងស្តាំខាងលើ ហើយជ្រើសរើស \"Extract "
-"TileMap layers as individual TileMapLayer nodes\"។"
-
-msgid ""
-"A Y-sorted layer has the same Z-index value as a not Y-sorted layer.\n"
-"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
-"Y-sorted as a whole with tiles from Y-sorted layers."
-msgstr ""
-"Layer ដែល Y-sorted មានតម្លៃ Z-index ដូចគ្នានឹង layer ដែលមិន Y-sorted។\n"
-"នេះអាចនាំឱ្យមានឥរិយាបថដែលមិនចង់បាន ព្រោះ layer ដែលមិន Y-sorted នឹងត្រូវបាន Y-sorted "
-"ទាំងមូលជាមួយ tiles ពី layer ដែល Y-sorted។"
-
-msgid ""
-"A TileMap layer is set as Y-sorted, but Y-sort is not enabled on the TileMap "
-"node itself."
-msgstr ""
-"Layer TileMap ត្រូវបានកំណត់ជា Y-sorted ប៉ុន្តែ Y-sort មិនត្រូវបានបើកនៅលើណូត TileMap "
-"ខ្លួនឯងទេ។"
-
-msgid ""
-"The TileMap node is set as Y-sorted, but Y-sort is not enabled on any of the "
-"TileMap's layers.\n"
-"This may lead to unwanted behaviors, as a layer that is not Y-sorted will be "
-"Y-sorted as a whole."
-msgstr ""
-"ណូត TileMap ត្រូវបានកំណត់ជា Y-sorted ប៉ុន្តែ Y-sort មិនត្រូវបានបើកនៅលើ layer ណាមួយរបស់ "
-"TileMap ទេ។\n"
-"នេះអាចនាំឱ្យមានឥរិយាបថដែលមិនចង់បាន ព្រោះ layer ដែលមិន Y-sorted នឹងត្រូវបាន Y-sorted "
-"ទាំងមូល។"
-
-msgid ""
-"Isometric TileSet will likely not look as intended without Y-sort enabled for "
-"the TileMap and all of its layers."
-msgstr ""
-"Isometric TileSet ទំនងជាមិនមើលទៅដូចការរំពឹងទុកទេ ប្រសិនបើមិនបានបើក Y-sort សម្រាប់ "
-"TileMap និង layer ទាំងអស់របស់វា។"
-
-msgid ""
 "Forward axis and primary rotation axis must not be parallel in setting %s."
 msgstr "Forward axis និង primary rotation axis មិនត្រូវតែស្របគ្នាទេ នៅក្នុងការកំណត់ %s។"
 
@@ -20993,9 +20243,6 @@ msgid ""
 msgstr ""
 "Animation CPUParticles3D តម្រូវឱ្យប្រើ StandardMaterial3D ដែល Billboard Mode "
 "ត្រូវបានកំណត់ទៅជា \"Particle Billboard\"។"
-
-msgid "Decals are only available when using the Forward+ or Mobile renderer."
-msgstr "Decals អាចប្រើបានតែនៅពេលប្រើ Forward+ ឬ Mobile renderer ប៉ុណ្ណោះ។"
 
 msgid ""
 "The decal has no textures loaded into any of its texture properties, and will "
@@ -21036,13 +20283,6 @@ msgstr ""
 
 msgid "Nothing is visible because meshes have not been assigned to draw passes."
 msgstr "គ្មានអ្វីមើលឃើញទេ ព្រោះ meshes មិនទាន់ត្រូវបានកំណត់ទៅកាន់ draw passes ទេ។"
-
-msgid ""
-"Particles animation requires the usage of a BaseMaterial3D whose Billboard "
-"Mode is set to \"Particle Billboard\"."
-msgstr ""
-"Animation Particles តម្រូវឱ្យប្រើ BaseMaterial3D ដែល Billboard Mode ត្រូវបានកំណត់ទៅជា "
-"\"Particle Billboard\"។"
 
 msgid ""
 "Using Trail meshes with a skin causes Skin to override Trail poses. Suggest "
@@ -21639,6 +20879,58 @@ msgstr ""
 "ណូត AnimationTree (ឬ ancestor មួយរបស់វា) មាន process mode ត្រូវបានកំណត់ទៅជា "
 "Disabled។\n"
 "សូមផ្លាស់ប្តូរ process mode នៅក្នុង inspector ដើម្បីអនុញ្ញាតឱ្យ playback ដំណើរការ។"
+
+msgid "Create Horizontal and Vertical Guides"
+msgstr "បង្កើត Horizontal និង Vertical Guides"
+
+msgid ""
+"Can't modify anchor offsets when the parent has a size of 0. Disable the "
+"anchors mode in the toolbar."
+msgstr ""
+"មិនអាចកែប្រែ Anchor Offsets បានទេ នៅពេល Parent មានទំហំ 0។ សូមបិទរបៀប Anchors នៅក្នុង "
+"Toolbar។"
+
+msgid "Set CanvasItem \"%s\" Pivot Offset to (%d, %d)"
+msgstr "កំណត់ CanvasItem \"%s\" Pivot Offset ទៅ (%d, %d)"
+
+msgid "Rotate %d CanvasItems"
+msgstr "បង្វិល %d CanvasItems"
+
+msgid "Rotate CanvasItem \"%s\" to %d degrees"
+msgstr "បង្វិល CanvasItem \"%s\" ទៅ %d ដឺក្រេ"
+
+msgid "Move CanvasItem \"%s\" Anchor"
+msgstr "ផ្លាស់ទី CanvasItem \"%s\" Anchor"
+
+msgid "Scale Node2D \"%s\" to (%s, %s)"
+msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន Node2D \"%s\" ទៅ (%s, %s)"
+
+msgid "Resize Control \"%s\" to (%d, %d)"
+msgstr "ផ្លាស់ប្តូរទំហំ Control \"%s\" ទៅ (%d, %d)"
+
+msgid "Scale %d CanvasItems"
+msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន %d CanvasItems"
+
+msgid "Scale CanvasItem \"%s\" to (%s, %s)"
+msgstr "ផ្លាស់ប្តូរមាត្រដ្ឋាន CanvasItem \"%s\" ទៅ (%s, %s)"
+
+msgid "Move %d CanvasItems"
+msgstr "ផ្លាស់ទី %d CanvasItems"
+
+msgid "Move CanvasItem \"%s\" to (%d, %d)"
+msgstr "ផ្លាស់ទី CanvasItem \"%s\" ទៅ (%d, %d)"
+
+msgid ""
+"Children of a container get their position and size determined only by their "
+"parent."
+msgstr "Children នៃ Container ទទួលបានទីតាំង និងទំហំរបស់វា ដែលកំណត់ដោយ Parent របស់វាប៉ុណ្ណោះ។"
+
+msgid ""
+"All selected CanvasItems are either invisible or locked in some way and can't "
+"be transformed."
+msgstr ""
+"CanvasItems ដែលបានជ្រើសរើសទាំងអស់ មើលមិនឃើញ ឬត្រូវបានចាក់សោក្នុងវិធីណាមួយ ហើយមិនអាច "
+"Transform បានទេ។"
 
 msgid "Top Orthogonal"
 msgstr "Top Orthogonal (ទិដ្ឋភាពលើ រាបស្មើ)"
